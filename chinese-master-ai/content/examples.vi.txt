@@ -1,0 +1,2494 @@
+# Bản dịch tiếng Việt của câu ví dụ trong content/source/examples.json
+# <mã câu>|<bản dịch>. Dịch cho ứng dụng này, chưa qua hiệu đính của giáo viên.
+hsk1-0095|Anh ấy thường xuyên lên mạng.
+hsk1-0137|Tôi đói rồi, cũng khát nữa.
+hsk1-0170|Nhà vệ sinh ở đâu?
+hsk1-0177|Sở thích của anh ấy là hát và chơi bóng.
+hsk1-0188|Trang cuối có rất nhiều chữ.
+hsk1-0233|Đây là nơi nào? Chúng ta gặp nhau ở địa điểm này.
+hsk1-0239|Một tệ bằng mười hào.
+hsk1-0269|Cô ơi, cho hỏi bây giờ mấy giờ rồi?
+hsk1-0277|Đông, nam, tây, bắc đều có núi.
+hsk1-0279|Người này là nữ, người kia là nam.
+hsk2-0016|Vợ anh ấy là một họa sĩ.
+hsk2-0028|Trang web này dành cho thanh thiếu niên.
+hsk2-0051|Anh ấy gửi cho tôi một tin nhắn.
+hsk2-0083|Lúc này trên đường rất ít người đi lại.
+hsk2-0087|Bây giờ là ba giờ mười lăm phút.
+hsk2-0093|Cậu ấy lấy vở ra ghi từ mới.
+hsk2-0097|Tôi đẩy cửa bước vào lớp học.
+hsk2-0100|Tôi ngửi thấy mùi cơm.
+hsk2-0113|Đừng làm bẩn quần áo mới.
+hsk2-0118|Việc này chúng mình bàn bạc một chút nhé.
+hsk2-0126|Tôi đang học lớp 11.
+hsk2-0134|Thầy giáo yêu cầu chúng tôi luyện tập lặp lại.
+hsk2-0146|Lớp chúng tôi không đủ chỗ ngồi nữa.
+hsk2-0151|Tôi làm thêm ở một quán ăn.
+hsk2-0152|Cậu ấy đến công ty thực tập rồi.
+hsk2-0163|Đối diện ngân hàng có một hiệu thuốc.
+hsk2-0164|Lối vào siêu thị ở bên trái cổng chính.
+hsk2-0165|Lối ra ở đằng kia, mời đi thẳng về phía trước.
+hsk2-0190|Chuyến du lịch lần này rất thuận lợi.
+hsk2-0200|Xe chạy nhanh quá, sợ thật.
+hsk2-0205|Có thể dùng thẻ tín dụng không?
+hsk2-0223|Cạn ly vì tình bạn của chúng ta!
+hsk2-0235|Trời âm u rồi, có lẽ sắp mưa.
+hsk2-0244|Mắt tôi hơi khó chịu.
+hsk2-0258|Khắp người khó chịu, có lẽ là ốm rồi.
+hsk2-0260|Tôi thích chơi bóng rổ và quần vợt.
+hsk2-0309|Đây là một câu chuyện tình yêu.
+hsk2-0314|Cỏ bên hồ đã xanh rồi.
+hsk2-0329|Điện thoại mất sóng rồi.
+hsk2-0337|Hãy nêu một ví dụ.
+hsk2-0347|Nhìn từ góc độ này thì anh ấy đúng.
+hsk2-0359|Du khách chiếm hơn một nửa.
+hsk2-0372|Đây là một khách sạn cao cấp.
+hsk2-0381|Câu trả lời của bạn rất chính xác.
+hsk2-0399|Có loài vật thích ngủ, ví dụ như mèo.
+hsk2-0433|Đặc điểm của nơi này là yên tĩnh.
+hsk2-0450|Tóc dài quá, tôi muốn cắt ngắn đi một chút.
+hsk2-0459|Lớn lên anh ấy trở thành một bác sĩ.
+hsk2-0492|Tết là ngày lễ lớn nhất trong năm.
+hsk2-0527|Chúng tôi đến cùng lúc.
+hsk3-0005|Chủ nhiệm Lý là một chuyên gia.
+hsk3-0008|Bác sĩ bảo tôi nghỉ ngơi nhiều.
+hsk3-0022|Anh ấy tính tích cực, cá tính rất mạnh.
+hsk3-0024|Đứa trẻ này rất có bản lĩnh.
+hsk3-0025|Anh ấy có bản lĩnh, cũng có tài năng.
+hsk3-0031|Nghe nói họ ly hôn rồi.
+hsk3-0032|Cô ấy vẫn chưa có đối tượng kết hôn.
+hsk3-0039|Phong cảnh quê hương rất đẹp.
+hsk3-0040|Cả nhà cùng nhau dọn dẹp căn phòng.
+hsk3-0049|Loại vấn đề này rất phổ biến.
+hsk3-0051|Anh ấy tặng tôi một bó hoa.
+hsk3-0061|Cả buổi sáng anh ấy đều viết lách.
+hsk3-0062|Số lượng và giá cả hàng hóa đều hợp lý.
+hsk3-0064|Tỷ lệ nam nữ gần bằng nhau.
+hsk3-0073|Lúc đầu tôi không hiểu anh ấy, giờ thì hiểu rồi.
+hsk3-0077|Thế kỷ 21 là thời đại của khoa học công nghệ.
+hsk3-0079|Ông ấy tuổi đã cao nhưng sức khỏe rắn chắc.
+hsk3-0083|Giáo trình của khóa học này hơi khó.
+hsk3-0087|Mời mọi người chuẩn bị trước bài 5.
+hsk3-0093|Anh ấy làm việc rất chủ động, cũng rất tự giác.
+hsk3-0097|Chúng tôi đã thảo luận và thông qua đề nghị này.
+hsk3-0098|Lãnh đạo đồng ý với chủ trương của tôi.
+hsk3-0100|Tiêu đề của tài liệu phải rõ ràng.
+hsk3-0101|Hãy phô tô ba bản tài liệu.
+hsk3-0103|Trên phong bì có một con tem.
+hsk3-0105|Anh ấy có tư cách làm bác sĩ.
+hsk3-0107|Việc làm là một chủ đề xã hội quan trọng.
+hsk3-0111|Lý thuyết phải kết hợp với thực tế.
+hsk3-0117|Anh ấy khởi nghiệp thành công, lập công ty của riêng mình.
+hsk3-0132|Tàu điện ngầm ở thủ đô rất tiện.
+hsk3-0133|Đại sứ quán ở quận này.
+hsk3-0143|Anh ấy đi về phía nhà ga.
+hsk3-0152|Cô ấy mua một chiếc váy và một chiếc quần đùi.
+hsk3-0159|Giá trị của giao dịch lần này rất lớn.
+hsk3-0164|Táo và chuối đều rất bổ dưỡng.
+hsk3-0171|Món ngon địa phương rất đặc sắc.
+hsk3-0173|Trên bầu trời rực rỡ ánh sáng.
+hsk3-0176|Dự báo thời tiết nói ngày mai trời nắng.
+hsk3-0181|Vận động nhiều có thể phòng ngừa bệnh tật.
+hsk3-0185|Nhà vệ sinh phải giữ sạch sẽ.
+hsk3-0189|Đội chúng tôi đã vào chung kết.
+hsk3-0201|Tôi dùng radio nghe đài.
+hsk3-0209|Võ thuật rất thịnh hành trong dân gian.
+hsk3-0214|Tin này bất ngờ quá.
+hsk3-0215|Cậu ấy rất tò mò, cái gì cũng muốn biết.
+hsk3-0218|Trong cuộc sống có niềm vui cũng có nỗi đau.
+hsk3-0219|Tôi cảm nhận được tình cảm của anh ấy.
+hsk3-0221|Lời anh ấy nói khiến người ta cảm thấy ấm áp.
+hsk3-0223|Anh ấy đã hạ quyết tâm rất lớn.
+hsk3-0229|Việc này để lại cho tôi ấn tượng sâu sắc.
+hsk3-0235|Quan điểm của tôi tương tự với anh ấy.
+hsk3-0236|Suy nghĩ của hai người rất giống nhau.
+hsk3-0238|Bạn không thể phủ nhận thành quả của anh ấy.
+hsk3-0240|Lãnh đạo đã phê duyệt thỉnh cầu của tôi.
+hsk3-0245|Làm người phải có lòng yêu thương.
+hsk3-0246|Cụ già qua đời, mọi người đều rất đau buồn.
+hsk3-0250|Đây là nguyện vọng chung của mọi người.
+hsk3-0276|Internet đã thay đổi thế giới.
+hsk3-0278|Đây là một chương trình chuyên đề.
+hsk3-0282|Ngoài ra còn một vấn đề nữa.
+hsk3-0284|Một học sinh nào đó đã hỏi một câu hỏi.
+hsk3-0288|Anh ấy vốn không muốn đi, sau đó lại đi.
+hsk3-0295|Dù sao thì tôi cũng không đi.
+hsk3-0297|Mau lên xe!
+hsk3-0303|Quả thực không dám tin!
+hsk3-0304|Gần một nửa số người đã đến.
+hsk3-0308|Tuyệt đối không được!
+hsk3-0311|Anh ấy vội vàng đứng dậy.
+hsk3-0313|Chẳng lẽ bạn không biết sao?
+hsk3-0318|Trước tiên giới thiệu bản thân, sau đó nói về kế hoạch.
+hsk3-0319|Thông thường tôi dậy lúc bảy giờ.
+hsk3-0330|Cửa sẽ tự động mở.
+hsk3-0341|Vì vậy chúng ta phải chuẩn bị sớm.
+hsk3-0374|Đây chính là ý nghĩa của cuộc đời.
+hsk3-0379|Đoàn đại biểu đã thăm Liên Hợp Quốc.
+hsk3-0382|Ai cũng có ưu điểm và khuyết điểm.
+hsk3-0383|Ưu thế của chúng tôi rất rõ ràng.
+hsk3-0385|Tôi là hội viên của đoàn thể này.
+hsk3-0387|Văn hóa lan truyền trong dân gian.
+hsk3-0390|Tác phẩm thể hiện tư tưởng của tác giả.
+hsk3-0391|Tôi đã trải nghiệm cuộc sống nông thôn.
+hsk3-0394|Hãy giữ gìn cẩn thận giấy tờ của bạn.
+hsk3-0401|Chiếc đồng hồ này trị giá mười nghìn tệ.
+hsk3-0405|Khán giả cả sân nhiệt liệt chào đón các tuyển thủ.
+hsk3-0406|Trước khi xuất phát phải kiểm tra toàn diện.
+hsk3-0416|Lúc chia tay mọi người đều khóc.
+hsk3-0423|Chúng tôi đã có kế hoạch sơ bộ.
+hsk3-0424|Tôi học tiếng Trung ở lớp sơ cấp.
+hsk3-0433|Võ công của anh ấy rất giỏi.
+hsk3-0436|Chế biến thực phẩm phải chú ý vệ sinh.
+hsk3-0441|Hai từ này khác nhau thế nào?
+hsk3-0443|Tôi ở đơn nguyên 2, tòa nhà số 3.
+hsk3-0450|Anh ấy vận động mọi người tham gia hoạt động bảo vệ môi trường.
+hsk3-0462|Không chú ý an toàn thì hậu quả rất nghiêm trọng.
+hsk3-0466|Chúng tôi từ biệt quê hương.
+hsk3-0468|Ai ai cũng yêu hòa bình.
+hsk3-0470|Tôi rất buồn ngủ, muốn đi ngủ.
+hsk3-0476|Ông ấy làm công tác ngoại giao.
+hsk3-0482|Chế độ đang không ngừng hoàn thiện.
+hsk3-0484|Trên đời không có ai hoàn hảo.
+hsk3-0485|Biện pháp mới sẽ được thực hiện vào năm sau.
+hsk3-0487|Các tình nguyện viên tuyên truyền kiến thức bảo vệ môi trường.
+hsk3-0491|Đề này rất dễ.
+hsk3-0492|Nhà anh ấy rất giàu.
+hsk3-0503|Tôi rất may mắn vì đã quen biết các bạn.
+hsk3-0504|Đông đảo độc giả thích cuốn tạp chí này.
+hsk3-0510|Nhà hàng mới ngày mai khai trương.
+hsk3-0511|Nhà trường triển khai hoạt động đọc sách.
+hsk3-0514|Thầy giáo nhấn mạnh trọng điểm này.
+hsk3-0516|Chúng tôi nghe một đoạn ghi âm.
+hsk3-0517|Hình thức hoạt động rất nhiều.
+hsk3-0519|Đám mây có hình dáng giống con ngựa.
+hsk3-0523|Thành công không phải là điều tất nhiên.
+hsk3-0524|Không cần thiết phải sợ.
+hsk3-0526|Mời mọi người đọc đoạn bài khóa này.
+hsk3-0534|Anh ấy chín chắn hơn trước nhiều.
+hsk3-0537|Tôi đi hỏi thăm tin tức một chút.
+hsk3-0554|Hai vị lãnh đạo bắt tay khi gặp mặt.
+hsk3-0561|Bác sĩ đã cứu mạng anh ấy.
+hsk3-0563|Nhìn tổng thể, hiệu quả khá tốt.
+hsk3-0564|Phòng của anh ấy lúc nào cũng gọn gàng.
+hsk3-0572|Rõ ràng là anh ấy sai rồi.
+hsk3-0574|Internet đã phổ cập rồi.
+hsk3-0575|Vận động nhiều có lợi cho sức khỏe.
+hsk3-0588|Anh ấy biến mất trong đám đông.
+hsk3-0592|Tôi rất mãn nguyện với cuộc sống hiện tại.
+hsk3-0602|Chiều nay tôi đi cắt tóc.
+hsk3-0611|Câu chuyện này là có thật.
+hsk3-0614|Quần rách rồi, phải vá lại một chút.
+hsk3-0617|Thời gian vẫn chưa xác định.
+hsk3-0623|Trình độ tiếng Trung của anh ấy rất cao.
+hsk3-0633|Chúng ta kỷ niệm ngày quan trọng này.
+hsk3-0634|Đây là một sự kết hợp mới.
+hsk3-0641|Đây là một thử thách lớn.
+hsk3-0646|Dạo này anh ấy béo lên.
+hsk3-0661|Hãy tính tiền nước tháng này.
+hsk3-0666|Công ty đã thành lập bộ phận mới.
+hsk3-0668|Sự thật chứng minh anh ấy đúng.
+hsk3-0669|Chúng tôi đã làm một thí nghiệm.
+hsk3-0678|Cạnh nhà có một siêu thị lớn.
+hsk3-0682|Thái độ của anh ấy đã thay đổi.
+hsk3-0692|Chó đang đuổi mèo.
+hsk3-0696|Tôi dần dần thích nghi với khí hậu ở đây.
+hsk3-0704|Hồ này là hồ nhân tạo.
+hsk3-0709|Lên lớp phải tập trung tinh thần.
+hsk3-0713|Đội chúng tôi dẫn trước hai điểm.
+hsk3-0722|Đoàn chúng tôi có hai mươi người.
+hsk3-0725|Động vật cần nước mới có thể sinh tồn.
+hsk3-0726|Vàng và bạc đều rất đắt.
+hsk3-0727|Tôi đã mua bảo hiểm cho xe.
+hsk4-0001|Dì và chú đều đến dự đám cưới.
+hsk4-0003|Chú rể và cô dâu đều rất xúc động.
+hsk4-0005|Cặp vợ chồng đó có một em bé.
+hsk4-0009|Vợ anh ấy là kế toán của công ty.
+hsk4-0012|Nhân viên bán hàng giới thiệu sản phẩm với khách.
+hsk4-0015|Tổng thống và thủ tướng đã dự đại hội.
+hsk4-0019|Chàng trai đó rất đẹp trai.
+hsk4-0021|Giá vé của trẻ em và người lớn khác nhau.
+hsk4-0028|Nhiều người nhập cư sinh sống ở đây.
+hsk4-0030|Cô ấy vừa giỏi giang vừa rộng rãi.
+hsk4-0031|Đứa bé này hơi nghịch nhưng rất ngây thơ.
+hsk4-0033|Người ta đều nói anh ấy thật giỏi.
+hsk4-0035|Đừng thấy anh ấy vụng về, thật ra rất thật thà.
+hsk4-0036|Cô ấy là một người nhiệt tình.
+hsk4-0037|Anh ấy làm việc rất bình tĩnh, cũng rất tỉ mỉ.
+hsk4-0038|Cụ già này rất cao thượng.
+hsk4-0043|Mùa đông trong phòng có hệ thống sưởi, rất dễ chịu.
+hsk4-0050|Cuối tuần tôi ở nhà dọn phòng, làm việc nhà.
+hsk4-0055|Tôi nhớ những ngày ở quê.
+hsk4-0059|Một xentimét bằng mười milimét.
+hsk4-0060|Hãy rót hai trăm mililít nước sôi.
+hsk4-0067|Dự án này mất tổng cộng ba năm.
+hsk4-0070|Một ống hút, một cuộn giấy.
+hsk4-0074|Những người còn lại đợi ở bên ngoài.
+hsk4-0078|Huyện này có một trăm nghìn hộ dân.
+hsk4-0079|Cuộc sống ngày nay khác xa trước kia.
+hsk4-0088|Lịch sử cận đại rất quan trọng.
+hsk4-0089|Sau năm 2000, Bắc Kinh từng tổ chức đại hội thể thao.
+hsk4-0095|Xin tập trung ở nhà ăn đúng giờ.
+hsk4-0100|Đường tắc, không kịp nữa rồi.
+hsk4-0106|Đội mũ và đeo găng tay rồi hãy ra ngoài.
+hsk4-0109|Anh ấy tiện tay đóng cửa.
+hsk4-0110|Tôi đi bộ đến bưu điện gửi bưu kiện.
+hsk4-0112|Anh ấy cúi xuống xoa đầu chú chó nhỏ.
+hsk4-0113|Đừng kéo mạnh, sẽ đứt đấy.
+hsk4-0125|Phải nhập mật khẩu mới đăng nhập được mạng.
+hsk4-0127|Hãy sao chép tài liệu thành một bản.
+hsk4-0131|Hệ thống đang thống kê dữ liệu.
+hsk4-0132|Chương trình này rất thông minh.
+hsk4-0135|Chuyên ngành đại học của tôi là y học.
+hsk4-0140|Khẩu ngữ và từ vựng của tôi đều cần nâng cao.
+hsk4-0142|Thi đạt rồi, đáp án đều đúng.
+hsk4-0146|Chiều nay có một buổi tọa đàm học thuật.
+hsk4-0157|Anh ấy thất nghiệp nhưng không thất vọng.
+hsk4-0159|Tin công ty phá sản là thật.
+hsk4-0161|Tôi phải báo cáo công việc với lãnh đạo.
+hsk4-0162|Mời mọi người tham khảo tài liệu này.
+hsk4-0167|Lập kế hoạch theo phương châm.
+hsk4-0173|Nắm bắt cơ hội, đón nhận thử thách.
+hsk4-0176|Nguồn dữ liệu phải đáng tin cậy.
+hsk4-0190|Khi lên bậc thang hãy đi chậm một chút.
+hsk4-0198|Đoàn tàu sắp vào ga.
+hsk4-0199|Tàu thủy chầm chậm chạy trên biển.
+hsk4-0203|Xăng lại giảm giá rồi.
+hsk4-0211|Hãng hàng không tặng món quà nhỏ.
+hsk4-0215|Chất lượng hàng hiệu quả thật là tốt.
+hsk4-0224|Cửa hàng này chủ yếu bán đồ kỹ thuật số.
+hsk4-0226|Chủng loại hàng hóa rất nhiều.
+hsk4-0233|Mùa hè ăn dưa hấu là sảng khoái nhất.
+hsk4-0235|Món ăn cho nhiều muối quá, mặn lắm.
+hsk4-0236|Món này hơi cay, cũng hơi chua.
+hsk4-0237|Thuốc này rất đắng.
+hsk4-0238|Hải sản ở đây rất tươi ngon.
+hsk4-0239|Trẻ con thích ăn vặt và sô cô la.
+hsk4-0243|Khi có sấm chớp thì đừng ra ngoài.
+hsk4-0245|Mùa xuân ở miền Nam rất ẩm ướt.
+hsk4-0248|Mặt hồ rất phẳng lặng, nước hồ rất nông.
+hsk4-0261|Anh ấy kiên trì tập thể hình nên dáng người rất đẹp.
+hsk4-0262|Giảm cân phải khoa học, đừng giảm nhanh quá.
+hsk4-0266|Bác sĩ rất thông cảm với bệnh nhân.
+hsk4-0268|Hàng giảm giá đặc biệt đều không được trả lại.
+hsk4-0271|Lỡ mà mưa thì hôm khác đi.
+hsk4-0276|Sai cũng không sao.
+hsk4-0282|Cá nhân và tập thể đều quan trọng.
+hsk4-0283|Một vài người vẫn chưa đến.
+hsk4-0284|Chúng tôi thuê nhà qua môi giới.
+hsk4-0288|Niềm vui của việc đọc sách có rất nhiều.
+hsk4-0291|Phải chuẩn bị sẵn sàng từ trước.
+hsk4-0296|Ăn nhiều hoa quả vào nhé.
+hsk4-0298|Anh ấy rất giỏi giao tiếp.
+hsk4-0299|Họ là những người bạn đồng hành thân thiết.
+hsk4-0300|Các bạn thân mến, chào mừng!
+hsk4-0303|Thầy cô, học sinh và phụ huynh đều đã đến.
+hsk4-0304|Thành tích của cậu ấy rất xuất sắc.
+hsk4-0305|Phong cảnh nơi đây tươi đẹp.
+hsk4-0309|Đừng làm hại những con vật nhỏ.
+hsk4-0311|Anh ấy cười như một đứa trẻ.
+hsk4-0317|Không thể chỉ dựa vào bố mẹ.
+hsk4-0318|Thất bại thúc đẩy anh ấy suy nghĩ.
+hsk4-0319|Vận động giúp tăng cường sức khỏe.
+hsk4-0320|Suy nghĩ của anh ấy hơi bảo thủ.
+hsk4-0321|Việc này phải giữ bí mật.
+hsk4-0326|Hoan nghênh quý khách!
+hsk4-0327|Chiếc đĩa CD này là đĩa nhạc kinh điển.
+hsk4-0330|Cửa hàng đã đóng cửa.
+hsk4-0331|Bọn trẻ rất phấn khích.
+hsk4-0335|Anh ấy có đủ điều kiện làm huấn luyện viên.
+hsk4-0336|Đây là một ví dụ điển hình.
+hsk4-0337|Anh ấy khám bệnh ở khoa nội.
+hsk4-0338|Bên trong tòa nhà đang sửa sang.
+hsk4-0339|Anh ấy cảm ơn chúng tôi hết lần này đến lần khác.
+hsk4-0348|Họ chia tay rồi.
+hsk4-0349|Đừng phân tán sức lực.
+hsk4-0356|Cá có xương, ăn cẩn thận nhé.
+hsk4-0357|Tin này đã gây sốc cho anh ấy.
+hsk4-0359|Sức anh ấy rất khỏe.
+hsk4-0362|Trẻ con thích xem phim hoạt hình.
+hsk4-0364|Chi phí bao gồm ăn và ở.
+hsk4-0365|Câu này hàm chứa rất nhiều ý.
+hsk4-0367|Tôi muốn nói chuyện riêng.
+hsk4-0369|Cuộc sống hơi đơn điệu.
+hsk4-0371|Cuốn sách này rất dày, cuốn kia rất mỏng.
+hsk4-0372|Làm người phải có nguyên tắc.
+hsk4-0378|Nóng quá, tôi không chịu nổi.
+hsk4-0380|Mùa thu lá đã vàng.
+hsk4-0382|Mọi người đều rất kinh ngạc.
+hsk4-0388|Hàm lượng đường quá cao.
+hsk4-0392|Mau đến đây nào!
+hsk4-0394|Dù khó đến mấy cũng phải làm cho xong.
+hsk4-0395|Anh ấy làm công việc thương mại.
+hsk4-0399|Thời gian cố định vào thứ Sáu.
+hsk4-0401|Trăng rằm rất tròn.
+hsk4-0402|Cuộc họp kết thúc tốt đẹp.
+hsk4-0404|Đừng bận tâm người khác nói gì.
+hsk4-0412|Mời làm câu hỏi điền vào chỗ trống.
+hsk4-0418|Ông Vương và phu nhân đều đã đến.
+hsk4-0422|Tiếng Anh có hai mươi sáu chữ cái.
+hsk4-0426|Anh ấy làm quan rồi mà vẫn rất thân thiện.
+hsk4-0427|Phía chính thức đã công bố tin tức.
+hsk4-0429|Con cái là bảo bối của gia đình.
+hsk4-0431|Thời gian rất quý báu.
+hsk4-0432|Kế hoạch mới bắt đầu được thực hiện.
+hsk4-0435|Quan hệ hai nước mật thiết.
+hsk4-0437|Vấn đề này khó đối phó.
+hsk4-0438|Hãy so sánh hai phương án.
+hsk4-0440|Con đường này đã bị phong tỏa.
+hsk4-0441|Dùng thước để kẻ đường thẳng.
+hsk4-0442|Tôi sẽ cố hết sức.
+hsk4-0444|Con chó đang vẫy đuôi.
+hsk4-0445|Cô giáo đã giao bài tập.
+hsk4-0446|Anh ấy rất đẹp trai.
+hsk4-0447|Đây là kiến thức thường thức trong cuộc sống.
+hsk4-0448|Trung bình mỗi ngày đi mười nghìn bước.
+hsk4-0453|Cuộc họp bị hoãn rồi.
+hsk4-0454|Hoạt động kéo dài đến tối.
+hsk4-0457|Thầy giáo hướng dẫn học sinh suy nghĩ.
+hsk4-0462|Tình hình ngày càng tốt lên.
+hsk4-0463|Cảnh sắc này đẹp không thể tả.
+hsk4-0466|Anh ấy đã chinh phục ngọn núi cao này.
+hsk4-0467|Trưng cầu ý kiến của mọi người.
+hsk4-0468|Anh ấy thắng rồi, rất đắc ý.
+hsk4-0471|Tôi nghi ngờ anh ấy chưa từng đến đây.
+hsk4-0472|Anh ấy vội vàng chạy ra ngoài.
+hsk4-0476|Tôi hơi buồn nôn, không được khỏe.
+hsk4-0477|Cảnh tượng đó rất cảm động.
+hsk4-0478|Tôi nhớ quê hương.
+hsk4-0479|Bạn có thể tưởng tượng thử.
+hsk4-0482|Các chiến sĩ đang chiến đấu.
+hsk4-0493|Sắp đặt đồ nội thất cho ổn thỏa.
+hsk4-0496|Anh ấy đang chịu áp lực rất lớn.
+hsk4-0501|Thời gian gấp lắm, phải tranh thủ.
+hsk4-0506|Ngân hàng bảo lãnh cho khoản vay.
+hsk4-0511|Chỉ huy mọi người xếp hàng.
+hsk4-0514|Sách được sắp xếp theo thứ tự.
+hsk4-0526|Anh ấy rất quan tâm đến chính trị.
+hsk4-0530|Mảnh đất này rất bằng phẳng.
+hsk4-0533|Một mình ở nhà rất buồn chán.
+hsk4-0537|Trên tường treo một cuốn lịch.
+hsk4-0539|Tiến bộ rất rõ rệt.
+hsk4-0540|Trí lực của cậu ấy rất cao.
+hsk4-0541|Anh ấy ra hiệu cho tôi đừng nói.
+hsk4-0543|Ban đầu tôi hoàn toàn không quen anh ấy.
+hsk4-0553|Anh ấy cực kỳ nghiêm túc.
+hsk4-0557|Đèn đỏ là dấu hiệu dừng xe.
+hsk4-0561|Bác sĩ đã xét nghiệm máu của anh ấy.
+hsk4-0564|Ngoài ra, còn có một vấn đề nữa.
+hsk4-0571|Cái vali rất nặng.
+hsk4-0584|Món canh này vị rất đậm.
+hsk4-0585|Nước biển vừa sâu vừa xanh.
+hsk4-0586|Thức ăn giúp tiêu hóa.
+hsk4-0589|Ngủ dậy đầu óc rất tỉnh táo.
+hsk4-0592|Đây là trào lưu của năm nay.
+hsk4-0597|Tuy nhiên, anh ấy vẫn luôn kiên trì.
+hsk4-0598|Kỹ thuật của anh ấy rất thành thạo.
+hsk4-0600|Rác đang cháy.
+hsk4-0602|Phải giữ gìn cơ sở vật chất công cộng.
+hsk4-0603|Cách nhìn này quá phiến diện.
+hsk4-0605|Mỗi loài động vật đều có đặc trưng.
+hsk4-0613|Công cụ này có rất nhiều công dụng.
+hsk4-0614|Hãy tắt nguồn điện.
+hsk4-0615|Nhà vệ sinh này chia nam nữ.
+hsk4-0619|Xin hãy đăng ký họ tên trước.
+hsk4-0623|Họ chung sống với nhau rất tốt.
+hsk4-0624|Không được coi thường người khác.
+hsk4-0628|Nhà bếp cháy rồi!
+hsk4-0635|Điện thoại không thể thiếu sạc.
+hsk4-0638|Thầy giáo đã khen ngợi cậu ấy.
+hsk4-0640|Anh ấy dùng điện thoại để thanh toán di động.
+hsk4-0649|Ký hiệu này có nghĩa là gì?
+hsk4-0653|Anh ấy làm việc rất cẩu thả.
+hsk4-0655|Chúng tôi hẹn hò đi xem phim.
+hsk4-0662|Anh ấy cố gắng duy trì gia đình.
+hsk4-0663|Xét tổng hợp thì phương án không có vấn đề.
+hsk4-0667|Thời gian đã được rút ngắn.
+hsk4-0678|Phông nền của bức ảnh là biển cả.
+hsk4-0688|Đây là tác phẩm nổi tiếng.
+hsk4-0692|Vẻ mặt của anh ấy rất kỳ lạ.
+hsk4-0693|Thầy giáo đã biểu dương tôi.
+hsk4-0696|Trò chơi có luật của trò chơi.
+hsk4-0697|Tự nhiên có quy luật của tự nhiên.
+hsk4-0700|Đừng bàn tán sau lưng người khác.
+hsk4-0703|Hãy cài đặt đồng hồ báo thức.
+hsk4-0706|Biết đâu anh ấy sẽ đến.
+hsk4-0707|Tôi đã thuyết phục được anh ấy.
+hsk4-0708|Đây là tài sản riêng của anh ấy.
+hsk4-0713|Công ty đã tài trợ cho cuộc thi lần này.
+hsk4-0717|Đây là xu thế của tương lai.
+hsk4-0721|Xin hãy chuyển lời cho anh ấy.
+hsk4-0726|Các bạn học sinh đang tranh luận.
+hsk4-0732|Lô hàng này là hàng nhập khẩu.
+hsk4-0733|Tình hình rất cấp bách.
+hsk4-0734|Cả đời ông ấy theo đuổi lý tưởng.
+hsk4-0739|Cuối tuần chúng tôi đi dạo phố.
+hsk4-0743|Đây là di sản ông nội để lại.
+hsk4-0744|Dáng vẻ là do di truyền.
+hsk4-0746|Buổi tối họ đi bar.
+hsk4-0750|Bác sĩ dùng kim tiêm cho anh ấy.
+hsk4-0751|Phương án này có tính nhắm mục tiêu rất cao.
+hsk4-0752|Ống kính hướng vào diễn viên.
+hsk4-0756|Cảnh sát đã ngăn anh ấy lại.
+hsk4-0757|Biển cả và đất liền đều rất đẹp.
+hsk4-0763|Xảy ra sai sót là điều khó tránh.
+hsk4-0764|Tuổi thanh xuân thật tươi đẹp.
+hsk4-0776|Thái độ của anh ấy rất rõ ràng.
+hsk4-0780|Xe kiểu này có rất nhiều.
+hsk4-0784|Tối qua anh ấy nằm mơ.
+hsk4-0789|Miếng nhựa này rất trong suốt.
+hsk5-0002|Biên tập viên đang sửa bài tản văn này.
+hsk5-0004|Trọng tài công bố kết quả thắng thua của trận đấu.
+hsk5-0005|Anh ấy là thần tượng, cũng là người dẫn đường của tôi.
+hsk5-0007|Quân nhân phải phục tùng mệnh lệnh.
+hsk5-0009|Trợ lý và người giúp việc đều đang giúp anh ấy làm việc.
+hsk5-0010|Trưởng đoàn dẫn các đội viên vào hội trường.
+hsk5-0016|Cô ấy tính hoạt bát, cũng rất hài hước.
+hsk5-0017|Anh ấy làm việc táo bạo, không bao giờ do dự.
+hsk5-0018|Anh ấy rất khiêm tốn, cũng rất chăm chỉ.
+hsk5-0019|Người này rất thông minh nhưng hơi chủ quan.
+hsk5-0020|Thái độ của anh ấy chân thành, khiến người ta kính trọng.
+hsk5-0021|Anh ấy là người chính nghĩa, kiên trì chân lý.
+hsk5-0023|Anh ấy có sự tu dưỡng đạo đức rất cao.
+hsk5-0024|Tỷ trọng nam giới và nữ giới gần bằng nhau.
+hsk5-0025|Rất nhiều nhân sĩ đến dự buổi lễ.
+hsk5-0026|Anh ấy có dũng khí, cũng có sức sống.
+hsk5-0027|Anh ấy là quán quân của đại hội thể thao, tôi là á quân.
+hsk5-0028|Người công nhân gương mẫu này được trao danh hiệu.
+hsk5-0030|Bản thân anh ấy hoàn toàn không biết việc này.
+hsk5-0032|Rèm cửa phòng ngủ màu tím.
+hsk5-0035|Hàng xóm bên cạnh rất lịch sự.
+hsk5-0037|Trên tường treo một bức tranh biếm họa.
+hsk5-0050|Cà chua và khoai tây đều là rau củ thường gặp.
+hsk5-0051|Đào, lê, nho đều là hoa quả.
+hsk5-0053|Giăm bông và xúc xích đều là thịt.
+hsk5-0058|Miếng thịt này hỏng rồi, hơi hôi.
+hsk5-0063|Anh ấy học thạc sĩ, sau này muốn học tiến sĩ.
+hsk5-0064|Anh ấy đã lấy được học vị thạc sĩ.
+hsk5-0069|Cô giáo đọc diễn cảm một bài thơ.
+hsk5-0070|Câu thành ngữ này hàm ý rất sâu.
+hsk5-0072|Môn học này thuộc về thiên văn.
+hsk5-0080|Thầy giáo làm mẫu cách làm đúng.
+hsk5-0082|Các bạn học sinh đạt thành tích tốt trong cuộc thi.
+hsk5-0083|Chi phí của công ty giảm, lợi nhuận tăng.
+hsk5-0084|Anh ấy nghỉ việc để lập công ty riêng.
+hsk5-0089|Vốn và tài sản của công ty đều đang tăng.
+hsk5-0093|Công ty đang khuyến mãi, nhiều hàng hóa được ưu đãi.
+hsk5-0098|Nhãn hiệu này rất nổi tiếng.
+hsk5-0103|Công ty phát phúc lợi và trợ cấp cho nhân viên.
+hsk5-0104|Chi tiêu hằng tháng của anh ấy không nhiều.
+hsk5-0108|Công ty ủy thác cho anh ấy xử lý việc này.
+hsk5-0109|Ông chủ khen thưởng những nhân viên làm tốt.
+hsk5-0111|Ông ấy đảm nhiệm vai trò cố vấn của tập đoàn.
+hsk5-0112|Anh ấy đã dặn dò rõ ràng các chi tiết của phương án.
+hsk5-0114|Tính năng của phần mềm này rất tốt.
+hsk5-0115|Phần cứng và phần mềm đều cần cập nhật.
+hsk5-0120|Vệ tinh vận hành trong vũ trụ.
+hsk5-0121|Anh ấy gửi tệp đính kèm đến hộp thư.
+hsk5-0122|Hãy đăng ký một người dùng mới.
+hsk5-0123|Kênh này phát các chương trình khoa học công nghệ.
+hsk5-0128|Anh ấy gửi một bản fax.
+hsk5-0138|Bắc Cực và Nam Cực đều rất lạnh.
+hsk5-0143|Hóa thạch này đã mấy nghìn năm tuổi.
+hsk5-0144|Động đất là một loại thiên tai.
+hsk5-0155|Trong vườn cảnh trồng đủ loại cây.
+hsk5-0159|Hôm nay trời quang đãng.
+hsk5-0161|Đài khí tượng đã phát cảnh báo bão.
+hsk5-0165|Đường rất bằng phẳng, cũng rất rộng.
+hsk5-0166|Anh ấy an ủi người bạn đang đau lòng.
+hsk5-0167|Thất bại cũng đừng tuyệt vọng.
+hsk5-0170|Anh ấy không nhịn được mà bật cười.
+hsk5-0171|Anh ấy khao khát được mọi người công nhận.
+hsk5-0172|Đừng phàn nàn, hãy trân trọng hiện tại.
+hsk5-0173|Tôi rất ngưỡng mộ phong độ của anh ấy.
+hsk5-0175|Ý chí của anh ấy kiên định, không sợ khó khăn.
+hsk5-0176|Đoạn hồi ức này rất quý giá.
+hsk5-0177|Tâm thế của anh ấy rất tốt, không bao giờ tiêu cực.
+hsk5-0178|Đừng làm khó bản thân.
+hsk5-0179|Anh ấy rất xót xa cho cô con gái bị ốm.
+hsk5-0182|Việc này khiến mọi người rất kinh ngạc.
+hsk5-0183|Anh ấy tràn đầy niềm tin vào tương lai.
+hsk5-0184|Anh ấy chịu đựng đau đớn, kiên trì làm việc.
+hsk5-0187|Anh ấy rất tự hào, cũng rất vinh quang.
+hsk5-0190|Vẻ mặt của anh ấy rất nghiêm nghị.
+hsk5-0192|Anh ấy vi phạm quy định nên bị kỷ luật.
+hsk5-0194|Cảnh sát giữ gìn trị an của khu dân cư.
+hsk5-0206|Quốc tịch của anh ấy là Trung Quốc.
+hsk5-0209|An ninh vùng biên giới rất tốt.
+hsk5-0213|Phong cảnh suốt dọc đường rất đẹp.
+hsk5-0220|Anh ấy vui mừng khôn xiết.
+hsk5-0221|Ngài quá khen, tôi không dám nhận.
+hsk5-0222|Thỉnh thoảng anh ấy lại nhìn đồng hồ.
+hsk5-0225|Anh ấy nói mãi không thôi.
+hsk5-0229|Anh ấy bất chấp khó khăn, kiên trì đến cùng.
+hsk5-0230|Bộ quần áo này xấu quá.
+hsk5-0242|Hoạt động lần này kéo dài một tuần.
+hsk5-0245|Hội nghị lần này do anh ấy đứng ra tổ chức.
+hsk5-0247|Khoa học công nghệ giữ vai trò chủ đạo.
+hsk5-0248|Hành động của anh ấy rất kỳ lạ.
+hsk5-0251|Trong vòng năm kilômét có trạm xăng.
+hsk5-0254|Anh ấy đi công tác bằng tàu cao tốc.
+hsk5-0256|Cả bên A và bên B đều đồng ý.
+hsk5-0262|Ngành này phát triển rất nhanh.
+hsk5-0264|Cõi đời nơi đâu cũng có sự ấm áp.
+hsk5-0266|Anh ấy vẫn ở chỗ cũ.
+hsk5-0269|Trả giá để có được thành công là đáng giá.
+hsk5-0270|Anh ấy là đại lý của cửa hàng này.
+hsk5-0273|Kinh nghiệm trước đây rất quan trọng.
+hsk5-0275|Cuối tuần anh ấy thích thư giãn.
+hsk5-0277|An toàn là ưu tiên, đừng vội.
+hsk5-0279|Hãy truyền đạt tin này cho mọi người.
+hsk5-0281|Tôi đoán anh ấy sẽ không đến.
+hsk5-0285|Chiếc vali này có thể tích rất lớn.
+hsk5-0287|Đây là một ngoại lệ.
+hsk5-0288|Phán đoán dựa trên căn cứ.
+hsk5-0289|Cuộc sống vẫn bình lặng như cũ.
+hsk5-0291|Tàu điện ngầm giúp đi lại thuận tiện.
+hsk5-0292|Giao thông ở đây thuận tiện.
+hsk5-0293|Anh ấy viết một mẩu giấy nhắn.
+hsk5-0294|Xe phải được bảo dưỡng định kỳ.
+hsk5-0298|Anh ấy là hội viên của câu lạc bộ.
+hsk5-0300|Anh ấy khởi xướng lối sống lành mạnh.
+hsk5-0301|Hôm nay anh ấy trực ban.
+hsk5-0303|Chế độ phải hoàn thiện.
+hsk5-0304|Thỉnh thoảng anh ấy đến thăm tôi.
+hsk5-0305|Đây chỉ là ngẫu nhiên.
+hsk5-0306|Đừng giả ngốc.
+hsk5-0307|Tết Dương lịch là ngày mồng 1 tháng 1.
+hsk5-0309|Trước đây anh ấy không hề quen tôi.
+hsk5-0314|Chính phủ đã ban hành thông cáo.
+hsk5-0315|Công thức này rất hữu ích.
+hsk5-0317|Đây là sự thật được mọi người công nhận.
+hsk5-0319|Hai đội tổng cộng được mười điểm.
+hsk5-0322|Phẩm chất bên trong quan trọng hơn.
+hsk5-0323|Bộ sách này có ba tập.
+hsk5-0331|Dựa vào tấm thẻ này là có thể vào.
+hsk5-0340|Anh ấy chia nhỏ vấn đề ra.
+hsk5-0345|Thành công bị nhiều điều kiện chi phối.
+hsk5-0346|Đây là tiền đề của hợp tác.
+hsk5-0348|Anh ấy đã viết một kịch bản.
+hsk5-0350|Hãy dùng kéo để cắt giấy.
+hsk5-0355|Anh ấy động viên mọi người tham gia.
+hsk5-0356|Thị trường luôn biến động.
+hsk5-0357|Đừng động tay đánh nhau.
+hsk5-0358|Động cơ của anh ấy rất đơn thuần.
+hsk5-0360|Thế lực của hai nước đều rất mạnh.
+hsk5-0361|Quân đội đã bao vây thành phố đó.
+hsk5-0363|Con ngựa này chạy rất nhanh.
+hsk5-0364|Khu vực này cấm đỗ xe.
+hsk5-0365|Anh ấy tràn đầy tự tin.
+hsk5-0370|Anh ấy đã đi xem hội chợ triển lãm.
+hsk5-0372|Quân đội đã chiếm cây cầu đó.
+hsk5-0373|Cuốn sách này đang được in.
+hsk5-0377|Kế hoạch ban đầu đã thay đổi.
+hsk5-0380|Nguyên lý này rất đơn giản.
+hsk5-0381|Anh ấy dùng nĩa để ăn thịt.
+hsk5-0385|Tôi phát hiện ra anh ấy đã thay đổi.
+hsk5-0391|Anh ấy làm vậy thật đáng thương.
+hsk5-0394|Chuyển đồ rất tốn sức.
+hsk5-0395|Hai công ty đã sáp nhập.
+hsk5-0396|Từ này do hai phần ghép thành.
+hsk5-0397|Anh ấy nôn rồi, rất khó chịu.
+hsk5-0401|Một tấn bằng một nghìn kilôgam.
+hsk5-0403|Cuốn sách này cho tôi sự gợi mở rất lớn.
+hsk5-0404|Anh ấy ở lì trong nhà không ra ngoài.
+hsk5-0405|Mặt trăng có một chu kỳ.
+hsk5-0407|Sản phẩm này thuộc hàng đầu.
+hsk5-0413|Pin cũ phải được thu hồi.
+hsk5-0415|Chúng tôi nhìn lại quá khứ.
+hsk5-0416|Anh ấy rất mệt, vì thế không đến.
+hsk5-0418|Mọi người thảo luận xoay quanh chủ đề.
+hsk5-0423|Đám cưới có quy mô rất hoành tráng.
+hsk5-0424|Đây là cơ sở nghiên cứu.
+hsk5-0425|Anh ấy đã trả tiền cho quỹ.
+hsk5-0433|Bên ngoài rất quan tâm đến việc này.
+hsk5-0437|Mọi người cùng nhau bàn bạc.
+hsk5-0440|Anh ấy đã đại khái hiểu rồi.
+hsk5-0441|Anh ấy là một thiên tài.
+hsk5-0442|Khí thiên nhiên sạch hơn than.
+hsk5-0452|Đáp án phải tương ứng với câu hỏi.
+hsk5-0453|Hai quan điểm đối lập nhau.
+hsk5-0456|Anh ấy luyện tập bắn súng.
+hsk5-0464|Anh ấy đã thể hiện tài năng của mình.
+hsk5-0465|Anh ấy trưng bày tác phẩm cho mọi người xem.
+hsk5-0474|Mức tăng giá rất lớn.
+hsk5-0475|Đừng làm phiền cậu ấy học.
+hsk5-0476|Bạn dứt khoát đừng đi nữa.
+hsk5-0477|Cha mẹ không nên can thiệp quá nhiều.
+hsk5-0483|Con đường này kéo dài vào trong núi.
+hsk5-0484|Công trình này rất hùng vĩ.
+hsk5-0489|Đừng ép buộc trẻ con.
+hsk5-0490|Đây là tác phẩm đương đại.
+hsk5-0494|Ông ấy trúng cử chức chủ tịch.
+hsk5-0495|Nước có ba dạng tồn tại.
+hsk5-0496|Anh ấy mua một tờ vé số.
+hsk5-0505|Cuối cùng cũng hoàn thành.
+hsk5-0508|Tôi ghét kiểu thời tiết này.
+hsk5-0510|Tình hình lúc đó rất căng thẳng.
+hsk5-0515|Anh ấy đã viết ra cảm nghĩ của mình.
+hsk5-0519|Mọi người đi thăm hỏi bệnh nhân.
+hsk5-0521|Vở kịch này rất nổi tiếng.
+hsk5-0522|Hai công ty đã chốt giao dịch.
+hsk5-0523|Cách này rất có hiệu quả.
+hsk5-0524|Anh ấy đã bỏ thuốc lá.
+hsk5-0527|Cô ấy dùng quạt để quạt gió.
+hsk5-0530|Hãy đóng gói hành lý.
+hsk5-0531|Cô ấy trang điểm rất xinh đẹp.
+hsk5-0532|Xin lỗi, đã làm phiền.
+hsk5-0534|Anh ấy đã thi hành mệnh lệnh.
+hsk5-0535|Anh ấy đóng vai một quân nhân trong phim.
+hsk5-0536|Anh ấy dìu cụ già qua đường.
+hsk5-0539|Anh ấy đã báo đáp sự quan tâm của thầy giáo.
+hsk5-0541|Trời lạnh, anh ấy khoác thêm áo ngoài.
+hsk5-0542|Anh ấy ngẩng đầu nhìn tôi.
+hsk5-0552|Ông ấy có rất nhiều của cải.
+hsk5-0553|Anh ấy nhặt tờ giấy dưới đất lên.
+hsk5-0554|Các chỉ tiêu này đều đạt yêu cầu.
+hsk5-0555|Móng tay dài quá thì phải cắt.
+hsk5-0556|Hãy làm theo chỉ dẫn.
+hsk5-0557|Đừng chỉ trích người khác.
+hsk5-0558|Mệt rồi thì đi mát xa.
+hsk5-0562|Động đất gây ra rung chấn.
+hsk5-0564|Khắp người anh ấy đầy mồ hôi.
+hsk5-0579|Anh ấy là người bạn duy nhất của tôi.
+hsk5-0583|Trong súng có đạn.
+hsk5-0585|Giá này rất phải chăng.
+hsk5-0587|Nhất là mùa đông, phải mặc nhiều áo.
+hsk5-0588|Cuốn sách này chia thành rất nhiều tầng lớp.
+hsk5-0589|Tuổi của anh ấy năm nay là ba mươi.
+hsk5-0592|Ngày mai tôi đi thăm thầy giáo.
+hsk5-0601|Thầy giáo khuyến khích đọc nhiều.
+hsk5-0602|Hãy gợi ý đáp án một chút.
+hsk5-0604|Hãy cắm hoa vào lọ.
+hsk5-0607|Anh ấy dùng chuột để tìm kiếm tài liệu.
+hsk5-0610|Anh ấy thích nhiếp ảnh.
+hsk5-0613|Anh ấy hái một bông hoa.
+hsk5-0615|Hai khúc gỗ cọ xát vào nhau.
+hsk5-0617|Anh ấy nắm quyền chi phối khoản tiền này.
+hsk5-0621|Hãy phóng to bức ảnh.
+hsk5-0624|Anh ấy gõ cửa.
+hsk5-0626|Anh ấy làm công tác văn nghệ.
+hsk5-0627|Anh ấy nghiêng người nhìn.
+hsk5-0629|Anh ấy cười rất bất lực.
+hsk5-0631|Anh ấy quan tâm đến thời sự.
+hsk5-0632|Thời gian tươi đẹp trôi qua rất nhanh.
+hsk5-0633|Anh ấy thường xuyên đến thăm tôi.
+hsk5-0634|Nắm bắt thời cơ rất quan trọng.
+hsk5-0646|Anh ấy tràn đầy kỳ vọng vào thành công.
+hsk5-0648|Anh ấy làm một con cá để nấu ăn.
+hsk5-0653|Anh ấy chơi bóng rất giỏi.
+hsk5-0654|Trẻ con thích bắt chước người lớn.
+hsk5-0655|Đây là một mô hình mới.
+hsk5-0659|Mệt rồi thì nghỉ một lát.
+hsk5-0662|Đây là một công ty chính quy.
+hsk5-0666|Loại rắn này có độc.
+hsk5-0667|Ví dụ như làm thế này thì tốt hơn.
+hsk5-0668|Suy cho cùng cậu ấy vẫn là trẻ con.
+hsk5-0675|Y tá đã tiêm thuốc cho anh ấy.
+hsk5-0676|Anh ấy chăm chú nhìn ra xa.
+hsk5-0678|Đừng hắt nước đi.
+hsk5-0679|Anh ấy làm đổ nước ra đất rồi.
+hsk5-0682|Không khí phải lưu thông.
+hsk5-0683|Đây là một câu chuyện lãng mạn.
+hsk5-0690|Anh ấy đã dọn phòng sạch sẽ.
+hsk5-0693|Quả bóng lăn xuống gầm bàn rồi.
+hsk5-0694|Ống nước bị rò rồi.
+hsk5-0696|Con đường này rất dài.
+hsk5-0697|Anh ấy dùng diêm để châm lửa.
+hsk5-0699|Động đất là một thảm họa.
+hsk5-0701|Quả táo này thối rồi.
+hsk5-0703|Đây là chủ đề nóng.
+hsk5-0705|Anh ấy rất quen thuộc nơi này.
+hsk5-0707|Anh ấy đang mặc quần bò.
+hsk5-0708|Ban quản lý tòa nhà quản lý khu dân cư.
+hsk5-0710|Đây là trường hợp đặc định.
+hsk5-0713|Anh ấy quả thực vui đến phát điên.
+hsk5-0714|Bạn đoán anh ấy bao nhiêu tuổi?
+hsk5-0717|Đây là khâu then chốt.
+hsk5-0719|Anh ấy hiểu rõ hiện trạng của công ty.
+hsk5-0720|Thủy tinh rất dễ vỡ.
+hsk5-0721|Trên món quà này có ngọc trai.
+hsk5-0730|Anh ấy đang đi một đôi giày da.
+hsk5-0731|Trong chậu có trồng hoa.
+hsk5-0733|Ánh mắt của anh ấy rất ôn hòa.
+hsk5-0735|Anh ấy thích nghe tấu hài.
+hsk5-0737|Trọng lượng hai bên bằng nhau.
+hsk5-0746|Chúng tôi đã xác lập mục tiêu.
+hsk5-0749|Nói năng phải lễ phép.
+hsk5-0750|Anh ấy làm việc ở tòa soạn báo.
+hsk5-0751|Tôi gọi điện chúc mừng anh ấy.
+hsk5-0752|Câu chuyện này rất thần kỳ.
+hsk5-0753|Vận động giúp thư giãn thần kinh.
+hsk5-0755|Một phút có sáu mươi giây.
+hsk5-0757|Chỉnh nhiệt độ cao lên một chút.
+hsk5-0760|Anh ấy chờ ở cửa.
+hsk5-0761|Vận động viên được phân cấp bậc.
+hsk5-0763|Anh ấy nhanh chóng đưa ra câu trả lời.
+hsk5-0766|Hôm nay tệ thật, mưa suốt.
+hsk5-0768|Thành phố ngày càng phồn vinh.
+hsk5-0769|Chế độ ràng buộc mọi người.
+hsk5-0772|Hợp đồng đã chấm dứt.
+hsk5-0773|Đây là sự nghiệp cả đời của anh ấy.
+hsk5-0774|Kinh phí của dự án không đủ.
+hsk5-0775|Anh ấy chạy vòng quanh sân vận động.
+hsk5-0776|Anh ấy kế thừa sự nghiệp của cha.
+hsk5-0779|Anh ấy thích chơi cầu lông.
+hsk5-0780|Mùa đông anh ấy mặc áo lông vũ.
+hsk5-0782|Anh ấy lấy tay che tai.
+hsk5-0783|Anh ấy được thăng lên chức vụ mới.
+hsk5-0784|Đây là chức vụ của anh ấy.
+hsk5-0785|Chức năng của chính phủ rất nhiều.
+hsk5-0786|Nhìn thấy bức ảnh, tôi liên tưởng đến tuổi thơ.
+hsk5-0787|Hãy liên lạc với tôi.
+hsk5-0788|Rèn luyện có thể tăng cường cơ bắp.
+hsk5-0794|Dùng keo dán giấy cho chắc.
+hsk5-0803|Trên sân khấu có người đang nhảy.
+hsk5-0804|Cuộc sống rất gian khổ nhưng anh ấy rất kiên cường.
+hsk5-0806|Kế hoạch đã được thực hiện.
+hsk5-0807|Cơ thể anh ấy yếu ớt.
+hsk5-0809|Công ty đã bồi thường thiệt hại cho anh ấy.
+hsk5-0811|Đồ trang trí trong phòng rất đẹp.
+hsk5-0813|Thành phố có quy hoạch dài hạn.
+hsk5-0816|Anh ấy nhận định điều này là đúng.
+hsk5-0817|Tôi ghét ngày mưa.
+hsk5-0820|Anh ấy có một ý tưởng táo bạo.
+hsk5-0821|Sự thật đã chứng thực lời anh ấy nói.
+hsk5-0825|Công ty đã điều chuyển công việc của anh ấy.
+hsk5-0826|Âm nhạc có thể điều chỉnh tâm trạng.
+hsk5-0828|Đậu phụ là sản phẩm từ đậu.
+hsk5-0831|Chính phủ đã tài trợ cho dự án này.
+hsk5-0835|Cửa hàng đã tặng món quà nhỏ.
+hsk5-0837|Ít nhất phải mất một tuần.
+hsk5-0838|Anh ấy đã vượt qua đối thủ.
+hsk5-0839|Anh ấy ở ngay trước mặt tôi.
+hsk5-0848|Thầy giáo hỗ trợ học sinh học tập.
+hsk5-0854|Anh ấy bị dị ứng phấn hoa.
+hsk5-0855|Gần đây anh ấy rất bận.
+hsk5-0857|Xã hội đang tiến hóa.
+hsk5-0859|Phong cảnh nơi đây rất mê người.
+hsk5-0860|Đừng mê tín những cách nói này.
+hsk5-0863|Đây là phương pháp thông dụng.
+hsk5-0864|Tư duy của anh ấy rất logic.
+hsk5-0866|Chỗ đau là ở thắt lưng.
+hsk5-0867|Máy được trang bị thiết bị mới.
+hsk5-0868|Bộ đồ nội thất này rất đồng bộ.
+hsk5-0869|Anh ấy uống say rồi.
+hsk5-0871|Hãy khóa cửa lại.
+hsk5-0872|Anh ấy gõ chữ trên bàn phím.
+hsk5-0877|Anh ấy xông vào phòng.
+hsk5-0879|Đây là nguyên nhân gián tiếp.
+hsk5-0880|Bệnh viện phòng chống vi-rút.
+hsk5-0881|Khó khăn cản trở sự tiến bộ.
+hsk5-0883|Trừ phi bạn đi, tôi mới đi.
+hsk5-0889|Cỏ xanh đã mọc lên.
+hsk5-0894|Kết quả giống như dự kiến.
+hsk5-0897|Trên cây có mấy quả.
+hsk5-0898|Đề tài của cuốn tiểu thuyết này rất mới.
+hsk5-0899|Ngành ăn uống rất phát triển.
+hsk5-0903|Anh ấy lái xe rất vững.
+hsk5-0914|Khán giả vỗ tay cho anh ấy.
+hsk5-0933|Hoạt động lần này do anh ấy đảm nhận tổ chức.
+hsk5-0935|Anh ấy ba ngày liên tiếp không nghỉ.
+hsk5-0946|Dạ dày và ruột của anh ấy không tốt.
+hsk5-0948|Anh ấy chắc chắn sẽ đến.
+hsk5-0953|Binh sĩ đã giải phóng thành phố đó.
+hsk5-0958|Bác sĩ đã chẩn đoán ra bệnh.
+hsk5-0959|Anh ấy cố gắng giải quyết vấn đề này.
+hsk5-0960|Anh ấy hỏi tôi địa chỉ.
+hsk6-0004|Ông ấy là hội trưởng của hiệp hội này.
+hsk6-0007|Tổng thư ký chủ trì hội nghị thượng đỉnh.
+hsk6-0011|Anh ấy là khách mời, tôi là người dẫn chương trình.
+hsk6-0016|Vị lãnh tụ này rất có trí tuệ.
+hsk6-0017|Hoàng đế, quốc vương, công chúa đều có trong thần thoại.
+hsk6-0022|Anh ta có phải hung thủ của vụ tranh chấp này không?
+hsk6-0023|Anh ấy là bị đơn, không phải nguyên đơn.
+hsk6-0028|Anh ấy tính ngoan cường, không bao giờ từ bỏ.
+hsk6-0030|Anh ấy rất cô độc, không có bạn bè.
+hsk6-0034|Anh ấy là người bình dị nhưng rất kiệt xuất.
+hsk6-0036|Cô và ông nội đều sống ở quê.
+hsk6-0046|Phụ nữ trồng hoa trong vườn nhà.
+hsk6-0049|Anh ấy đón Tết Đoan ngọ cùng người thân.
+hsk6-0051|Bữa sáng anh ấy ăn bánh bao chay, uống cháo.
+hsk6-0054|Anh ấy rang một đĩa lạc.
+hsk6-0055|Trên bánh mì có mứt quả.
+hsk6-0056|Cho một ít giấm và xì dầu vào món ăn.
+hsk6-0061|Vitamin có lợi cho cơ thể.
+hsk6-0062|Anh ấy uống rượu bia, tôi uống nước hoa quả.
+hsk6-0064|Anh ấy nấu một nồi cháo.
+hsk6-0081|Anh ấy có tố chất rất cao.
+hsk6-0085|Thầy giáo đã sửa lỗi sai của anh ấy.
+hsk6-0087|Anh ấy nghiên cứu thảo luận về đề tài này.
+hsk6-0089|Môn học vấn này rất vững chắc.
+hsk6-0090|Anh ấy vận dụng kiến thức vào thực tiễn.
+hsk6-0094|Lương của anh ấy đã tăng.
+hsk6-0098|Công nhân đã đình công.
+hsk6-0102|Hồ sơ của công ty được lưu trong kho.
+hsk6-0103|Anh ấy đã đề ra chiến lược mới.
+hsk6-0104|Họ đã lên kế hoạch cho một cuộc thi lớn.
+hsk6-0113|Anh ấy đầu tư kiếm được tiền.
+hsk6-0115|Tỷ giá ngoại tệ đã thay đổi.
+hsk6-0118|Hai công ty đã hiệp thương về hợp đồng.
+hsk6-0120|Nghiệp vụ cốt lõi của công ty là tài chính.
+hsk6-0124|Công ty đang đối mặt với khủng hoảng.
+hsk6-0126|Trên màn hình hiển thị dữ liệu.
+hsk6-0131|Tên lửa phóng đi đã vào quỹ đạo.
+hsk6-0135|Cỗ máy này rất tiên tiến.
+hsk6-0137|Dữ liệu tuần hoàn trong hệ thống.
+hsk6-0141|Anh ấy lưu trữ rất nhiều tài liệu.
+hsk6-0146|Giông bão kéo đến, trên biển có sóng.
+hsk6-0163|Vi khuẩn và tế bào đều rất nhỏ.
+hsk6-0165|Trong không khí có rất nhiều nguyên tố.
+hsk6-0167|Sóng biển vỗ vào bờ.
+hsk6-0169|Đây là nước khoáng thiên nhiên.
+hsk6-0177|Tòa án đã thẩm tra vụ kiện này.
+hsk6-0181|Ma túy là phạm pháp.
+hsk6-0183|Buôn lậu là phạm tội.
+hsk6-0184|Bạo lực không giải quyết được tranh chấp.
+hsk6-0185|Họ đã phát động biểu tình phản đối.
+hsk6-0186|Hai đảng đấu tranh trong quốc hội.
+hsk6-0187|Chính quyền ổn định, xã hội hài hòa.
+hsk6-0190|Anh ấy có tín ngưỡng kiên định.
+hsk6-0191|Tôn giáo rất quan trọng đối với anh ấy.
+hsk6-0194|Quân đội bảo vệ tổ quốc.
+hsk6-0198|Vị tướng đã đề ra chiến lược và chiến thuật.
+hsk6-0213|Anh ấy đã bị mắc lừa.
+hsk6-0223|Không ngờ trời lại đổ mưa.
+hsk6-0224|Nhìn thấy cái này, anh ấy không khỏi bật cười.
+hsk6-0231|Anh ấy đã mất lòng tin.
+hsk6-0235|Anh ấy mua một chuỗi trang sức châu báu.
+hsk6-0238|Đây là quan điểm chủ lưu.
+hsk6-0242|Hai đội đang tranh chức vô địch.
+hsk6-0249|Nghi thức của đám cưới rất trang trọng.
+hsk6-0251|Bức tranh này dường như đang chuyển động.
+hsk6-0252|Anh ta mưu toan chạy trốn.
+hsk6-0265|Tấm vé này đã hết hiệu lực.
+hsk6-0269|Đừng quá ỷ lại vào người khác.
+hsk6-0277|Chúng ta phải học hỏi kinh nghiệm.
+hsk6-0278|Anh ấy nợ ngập đầu.
+hsk6-0279|Anh ấy có khuynh hướng kiêu ngạo.
+hsk6-0286|Đây là một ngày huy hoàng.
+hsk6-0292|Việc buôn bán rất thịnh vượng.
+hsk6-0299|Anh ấy rất hứng thú với quân sự.
+hsk6-0301|Công nghệ mới tác động mạnh đến ngành nghề cũ.
+hsk6-0302|Anh ấy đã đưa ra một quyết sách.
+hsk6-0318|Từ này bị tách thành hai phần.
+hsk6-0319|Hãy đưa ra biện pháp thiết thực.
+hsk6-0337|Hãy phân biệt đúng sai.
+hsk6-0343|Anh ấy đã điều hòa ý kiến của mọi người.
+hsk6-0345|Quân đội đã chiếm giữ ngọn núi đó.
+hsk6-0347|Anh ta gây áp bức rất lớn cho mọi người.
+hsk6-0355|Anh ấy vùng lên phản kháng.
+hsk6-0356|Anh ấy hỏi vặn lại tôi một câu.
+hsk6-0359|Vết thương của anh ấy bị viêm rồi.
+hsk6-0373|Đây là biểu tượng của sự cát tường.
+hsk6-0374|Đèn được treo ở phía trên.
+hsk6-0377|Nhân dân hai bờ là đồng bào.
+hsk6-0381|Anh ấy rất giữ gìn danh dự.
+hsk6-0382|Số lượng đăng ký đã đủ.
+hsk6-0385|Oa, đẹp quá!
+hsk6-0388|Mưa rồi!
+hsk6-0389|Đừng vội mà.
+hsk6-0391|Thành công có rất nhiều yếu tố.
+hsk6-0401|Nhà thi đấu thể thao rất hiện đại.
+hsk6-0402|Sườn núi là một con dốc lớn.
+hsk6-0407|Trên núi có một ngọn tháp.
+hsk6-0411|Giao lưu có thể tăng thêm tình hữu nghị.
+hsk6-0414|Anh ấy dùng ấm để rót nước.
+hsk6-0422|Anh ấy cởi áo ngoài.
+hsk6-0432|Anh ấy tin là có thiên đường.
+hsk6-0441|Phương pháp này rất kỳ diệu.
+hsk6-0444|Đứa trẻ đang ôm búp bê.
+hsk6-0446|Anh ấy chê cái này quá đắt.
+hsk6-0453|Anh ấy đi dự tiệc.
+hsk6-0467|Mọi người đều sùng bái anh hùng.
+hsk6-0469|Anh ấy đã củng cố địa vị của mình.
+hsk6-0478|Anh ấy có rất nhiều ảo tưởng.
+hsk6-0479|Thảo nguyên rất rộng lớn.
+hsk6-0488|Hôm nay lạnh khác thường.
+hsk6-0502|Âm nhạc có thể lay động tâm hồn.
+hsk6-0504|Vận động tốt cho tim.
+hsk6-0515|Đây là một vụ tai nạn bi thảm.
+hsk6-0525|Anh ấy phẫn nộ bỏ đi.
+hsk6-0528|Nước do hai thành phần cấu tạo nên.
+hsk6-0531|Hoạt động kết thúc vào hôm nay.
+hsk6-0533|Chiếc hộp dẹt.
+hsk6-0534|Anh ấy buộc chặt miệng túi.
+hsk6-0535|Anh ấy nhào lên giường.
+hsk6-0545|Mọi người bỏ phiếu bầu cử.
+hsk6-0549|Họ ra sức chống cự.
+hsk6-0550|Anh ấy đã đến nhà ga.
+hsk6-0560|Thầy giáo đã chỉ định bài tập.
+hsk6-0564|Anh ấy bị đánh.
+hsk6-0566|Anh ấy nhặt tờ giấy dưới đất lên.
+hsk6-0567|Nghe nói anh ấy sắp đi.
+hsk6-0569|Anh ấy móc tiền từ trong túi ra.
+hsk6-0571|Anh ấy khám phá thế giới chưa biết.
+hsk6-0577|Hai màu này rất hợp nhau.
+hsk6-0580|Mệnh lệnh đã bị hủy bỏ.
+hsk6-0581|Đài phát thanh phát tin tức.
+hsk6-0582|Anh ấy đang điều khiển máy.
+hsk6-0583|Mọi người chi viện cho vùng thiên tai.
+hsk6-0593|Công ty đã chấn chỉnh kỷ luật.
+hsk6-0598|Bánh xe đang quay.
+hsk6-0607|Anh ấy lúc thì cười, lúc thì khóc.
+hsk6-0610|Đất nước ngày càng hưng thịnh.
+hsk6-0625|Đây là bản chất của vấn đề.
+hsk6-0631|Anh ấy rất cực đoan.
+hsk6-0633|Trên cây có một cành.
+hsk6-0636|Trên tivi có rất nhiều chuyên mục.
+hsk6-0641|Anh ấy băng qua đường.
+hsk6-0643|Đừng bắt nạt kẻ yếu.
+hsk6-0652|Tai nạn đã gây tử vong.
+hsk6-0653|Đây là hiện thực tàn khốc.
+hsk6-0656|Anh ấy rất dân chủ, lắng nghe ý kiến của mọi người.
+hsk6-0660|Trên mặt đất có một lớp xi măng.
+hsk6-0676|Vận động tiêu hao năng lượng.
+hsk6-0677|Vấn đề này liên quan đến rất nhiều người.
+hsk6-0680|Căn phòng rất lộn xộn.
+hsk6-0681|Hai thứ đã trộn lẫn vào nhau.
+hsk6-0684|Có rất nhiều kênh để học tập.
+hsk6-0690|Nước nhỏ xuống từng giọt.
+hsk6-0692|Anh ấy rất có tiềm năng.
+hsk6-0693|Anh ấy tràn đầy nhiệt huyết.
+hsk6-0697|Quả bom đã nổ.
+hsk6-0698|Chiến tranh đã bùng nổ.
+hsk6-0704|Ánh nắng chiếu rọi mặt đất.
+hsk6-0705|Anh ấy vẫn đi làm như thường.
+hsk6-0716|Anh ấy thở dài nói là khó quá.
+hsk6-0772|Người lính đã hy sinh.
+hsk6-0776|Hoàng hậu và hoàng tử đều ở trong cung.
+hsk6-0779|Anh ấy rất lý trí.
+hsk6-0784|Anh ấy tập điền kinh.
+hsk6-0789|Con đường này rất thông suốt.
+hsk6-0790|Giới học thuật đều rất công nhận.
+hsk6-0802|Phong cách này rất thịnh hành.
+hsk6-0804|Anh ấy đang mong đợi tin vui.
+hsk6-0816|Anh ấy có đủ loại lý do.
+hsk6-0820|Anh ấy đang bưng một bát canh.
+hsk6-0836|Thầy giáo đã giúp đỡ.
+hsk6-0841|Tôi không biết duyên cớ vì sao anh ấy giận.
+hsk6-0849|Họ đã lập thành liên minh.
+hsk6-0851|Gan và phổi đều là cơ quan nội tạng.
+hsk6-0858|Trên mặt nước có một lớp màng.
+hsk6-0863|Còn về kết quả thì vẫn chưa biết.
+hsk6-0864|Anh ấy thè lưỡi ra.
+hsk6-0865|Cô ấy nhảy múa.
+hsk6-0886|Vải bị rách rồi.
+hsk6-0890|An toàn là yếu tố quan trọng.
+hsk6-0891|Họ đi tham quan ven biển.
+hsk6-0893|Anh ấy rất có giác ngộ.
+hsk6-0902|Một ý tưởng mới đã ra đời.
+hsk6-0905|Thưa quý vị, xin giữ yên lặng.
+hsk6-0908|Khu vực này rất nghèo khó.
+hsk6-0909|Anh ta thích cờ bạc.
+hsk6-0919|Anh ấy chạy ra cửa hàng một chuyến.
+hsk6-0921|Điều này đủ để nói rõ vấn đề.
+hsk6-0922|Cổ phiếu giảm giá rồi.
+hsk6-0923|Anh ấy bước một bước qua rãnh nước.
+hsk6-0929|Anh ấy ngồi xổm xuống buộc giày.
+hsk6-0933|Anh ấy đứng ở rìa khu rừng.
+hsk6-0935|Từ cũ sang mới là một sự quá độ.
+hsk6-0938|Quân đội tiến công về phía trước.
+hsk6-0941|Phía cảnh sát đã truy cứu trách nhiệm.
+hsk6-0946|Anh ấy được tuyển chọn làm đội trưởng.
+hsk6-0947|Anh ấy đã tiết lộ tin tức cho tôi.
+hsk6-0948|Đây là con đường học tập.
+hsk6-0952|Họ liên lạc nhờ thông tin liên lạc.
+hsk6-0960|Anh ấy đã chịu tổn thất.
+hsk6-0966|Anh ấy đã tiếp thu ý kiến của tôi.
+hsk6-0971|Chuyên gia đã giám định món đồ thủ công mỹ nghệ này.
+hsk6-0973|Anh ấy dùng mũi khoan để khoan lỗ.
+hsk6-0974|Anh ấy viết chữ bằng bút chì.
+hsk6-0986|Đội bóng đã tăng cường phòng thủ.
+hsk6-0989|Anh ấy đã nhìn thấu âm mưu.
+hsk6-0990|Trừ anh ấy ra, ai cũng đến.
+hsk6-0996|Khó khăn là trở ngại trên đường tiến lên.
+hsk6-1008|Anh ấy đi lĩnh tiền thưởng.
+hsk6-1014|Leo núi đã lên đến đỉnh.
+hsk6-1016|Đây là hàng hóa cao cấp.
+hsk7-0001|Điểm sáng tạo của nghiên cứu này là biến lý thuyết trừu tượng thành giả thuyết có thể kiểm chứng.
+hsk7-0002|Tác giả không né tránh hạn chế của mẫu, mà trình bày rõ phạm vi áp dụng trong phần kết luận.
+hsk7-0003|Nếu bỏ qua bối cảnh lịch sử thì rất khó diễn giải cuộc biến đổi này cho thỏa đáng.
+hsk7-0004|Trước các bằng chứng mâu thuẫn, nhà nghiên cứu nên suy luận thận trọng chứ không vội kết luận.
+hsk7-0005|Thầy hướng dẫn dặn đi dặn lại chúng tôi rằng khi trích dẫn luận điểm của người khác nhất định phải ghi rõ nguồn.
+hsk7-0011|Anh ấy không nhận công về mình mà nói đúng sự thật về đóng góp của cả nhóm.
+hsk7-0014|Hãy gửi biên bản cuộc họp cho các đồng nghiệp liên quan, để tránh sai sót do bàn giao miệng.
+hsk7-0015|Anh ấy làm việc xưa nay chắc chắn, dù nhiệm vụ nặng nề vẫn phân biệt được việc gấp việc không.
+hsk7-0019|Các tình nguyện viên đến từng nhà, kiên nhẫn lắng nghe nguyện vọng của những cụ già sống một mình.
+hsk7-0020|Phân bổ nguồn lực công vừa phải chú trọng hiệu quả, vừa không được coi nhẹ nhóm người chịu thiệt thòi.
+hsk7-0022|Một tin đồn trên mạng đã gây hoang mang, sau khi xác minh sự thật, hiểu lầm mới dần tan biến.
+hsk7-0025|Một khi hai bên đã ký các điều khoản hợp đồng, không bên nào được tự ý sửa đổi.
+hsk7-0026|Tòa án bác bỏ yêu cầu này, nhưng đương sự vẫn có thể kháng cáo theo pháp luật.
+hsk7-0027|Điều tra viên phải bảo quản vật chứng cẩn thận, bảo đảm chứng cứ không bị sửa đổi khi chuyển giao.
+hsk7-0028|Tiết lộ đời tư của người khác khi chưa được phép, dù không trục lợi, vẫn có thể là xâm phạm quyền.
+hsk7-0029|Hòa giải viên khuyên hai bên tạm gác bất đồng, trước hết thống nhất về phạm vi bồi thường.
+hsk7-0030|Anh ta thừa nhận mình phán đoán sai, nhưng phủ nhận từng cố ý che giấu sự thật then chốt.
+hsk7-0031|Quy định liên quan đã bị bãi bỏ, nhân viên không được dựa vào đó để từ chối nhận đơn nữa.
+hsk7-0033|Giá nguyên liệu liên tục leo thang, thu hẹp lợi nhuận của các xưởng vừa và nhỏ.
+hsk7-0035|Nhu cầu tiêu dùng ấm trở lại không có nghĩa là mọi ngành đều đã thoát khỏi ảm đạm.
+hsk7-0036|Trước khi mở rộng, doanh nghiệp này đã đánh giá dòng tiền có trụ được khoản đầu tư dài hạn hay không.
+hsk7-0037|Địa phương gom nông sản rải rác lại để bán, dần hình thành chuỗi cung ứng ổn định.
+hsk7-0039|Nếu chỉ nhìn vào món lời kếch xù trước mắt, doanh nghiệp cuối cùng có thể mất uy tín tích lũy nhiều năm.
+hsk7-0043|Nhãn mác của lô thực phẩm này ghi không rõ, người tiêu dùng rất khó nhận biết hạn sử dụng.
+hsk7-0045|Trước vô vàn hàng khuyến mãi, cô ấy vẫn mua theo danh sách, không tích trữ mù quáng.
+hsk7-0046|Bộ đồ nội thất này bề ngoài giản dị nhưng gia công rất tinh tế, đặt trong phòng khách nhỏ cũng không thấy nặng nề.
+hsk7-0047|Trước khi sửa nhà, tốt nhất nên ghi ngân sách và thời hạn vào hợp đồng, tránh cãi cọ trong lúc thi công.
+hsk7-0048|Bao bì có lộng lẫy đến đâu cũng không che được khuyết điểm của chính món hàng.
+hsk7-0049|Thuật toán có thể sàng lọc thông tin, nhưng không thể thay người dùng phán đoán thật giả.
+hsk7-0051|Dữ liệu một khi đã rò rỉ thì dù xóa tệp gốc kịp thời cũng chưa chắc cứu vãn được tổn thất.
+hsk7-0054|Nhóm nghiên cứu không thổi phồng kết quả thí nghiệm, mà thẳng thắn nói còn cách ứng dụng thực tế một khoảng.
+hsk7-0056|Nếu dữ liệu đầu vào có sai lệch thì mô hình tinh vi đến đâu cũng có thể cho kết luận vô lý.
+hsk7-0058|Khai thác nước ngầm quá mức lâu dài có thể gây sụt lún mặt đất, thậm chí đe dọa an toàn công trình.
+hsk7-0059|Mảnh đất vốn cằn cỗi này, sau nhiều năm cải tạo, cuối cùng đã hồi sinh.
+hsk7-0061|Vùng ven biển đang gia cố đê đập để chống chọi gió mạnh và sóng lớn sắp tới.
+hsk7-0062|Dữ liệu xả thải của nhà máy phải công khai trung thực, không được lấy bí mật kinh doanh làm cớ che giấu.
+hsk7-0065|Nghiên cứu lâm sàng phải tuân thủ nghiêm quy chuẩn đạo đức và tôn trọng đầy đủ quyền được biết của người tham gia.
+hsk7-0069|Bệnh viện này hội chẩn từ xa cho vùng nông thôn hẻo lánh, giảm gánh nặng đi lại đường dài của bệnh nhân.
+hsk7-0070|Bác sĩ dùng lời lẽ dễ hiểu giải thích rủi ro của ca mổ, khiến người nhà không còn một mực sợ hãi.
+hsk7-0071|Khi tập phục hồi tiến triển chậm, sự kiên nhẫn bầu bạn của gia đình đã cho anh ấy động lực để tiếp tục.
+hsk7-0074|Anh ấy nghiền ngẫm nhiều lần trong thực tiễn, cuối cùng hiểu ra ý sâu xa trong lời thầy năm xưa.
+hsk7-0075|Đánh giá một bài văn phải xem dùng từ có sát hợp không, cũng phải xem lập luận có chặt chẽ không.
+hsk7-0077|Học vẹt có thể đối phó được một bài kiểm tra nhất thời, nhưng chưa chắc giúp hiểu thấu đáo.
+hsk7-0081|Phố ngõ của tòa thành cổ này giữ bố cục xưa, cũng chứa đựng ký ức chung của mấy thế hệ cư dân.
+hsk7-0082|Khi phục chế bích họa, nhân viên cố giữ nguyên trạng, không tùy tiện thêm màu sắc rực rỡ.
+hsk7-0083|Qua cảnh ngộ của nhân vật chính, cuốn tiểu thuyết này phản chiếu biến động và đổi thay của một thời đại.
+hsk7-0084|Diễn xuất của cô ấy không cố tình ủy mị, nhưng đã lay động khán giả bằng thần thái tinh tế.
+hsk7-0086|Triển lãm đặt các tác phẩm của nhiều thời kỳ cạnh nhau, khiến sự biến đổi phong cách nhìn là thấy ngay.
+hsk7-0091|Lời xin lỗi chân thành cần nhìn thẳng vào lỗi của mình, chứ không đùn đẩy trách nhiệm cho đối phương.
+hsk7-0092|Hai người xa cách vì hiểu lầm, cho đến một lần nói chuyện thẳng thắn mới gây dựng lại niềm tin.
+hsk7-0093|Cô ấy không muốn ép người khác nhận ý tốt của mình, cũng biết giữ khoảng cách khi thích hợp.
+hsk7-0098|Cô ấy một mình nuôi con nhiều năm, nhưng hiếm khi kể với người khác về nỗi vất vả của cuộc sống.
+hsk7-0102|Chiếc áo len cũ này tuy đã phai màu nhưng gửi gắm nỗi nhớ sâu sắc của cô ấy với bà nội.
+hsk7-0103|Người thân cũng nên tôn trọng ranh giới của nhau, không thể lấy danh nghĩa quan tâm để can thiệp mọi quyết định.
+hsk7-0105|Đoàn tàu bị kẹt giữa đường vì sự cố, nhân viên kịp thời thông báo và giúp hành khách điều chỉnh lịch trình.
+hsk7-0108|Bản đồ báo phía trước tắc đường, tài xế bèn quay đầu ở ngã tư kế tiếp, đi đường khác.
+hsk7-0109|Trong con ngõ hẻo lánh ẩn một quán trà, khách qua lại phần lớn là bà con lối xóm.
+hsk7-0110|Khi gặp biến cố trên đường, giữ bình tĩnh giúp tìm ra lối thoát hơn là một mực than phiền.
+hsk7-0111|Cây cầu này trải bao mưa gió vẫn vững chãi, nhưng hoa văn chạm khắc trên lan can đã in dấu thời gian.
+hsk7-0113|Trận đấu bước vào giai đoạn quyết định, tỉ số hai bên ngang ngửa, khán giả cũng nín thở.
+hsk7-0114|Tuyển thủ này đoạt chức vô địch nhờ phong độ ổn định, nhưng cho rằng chiến thắng là nhờ cả đội phối hợp ăn ý.
+hsk7-0115|Sau khi bị thương, anh ấy không vội trở lại mà tập luyện tuần tự dưới sự hướng dẫn của chuyên viên phục hồi.
+hsk7-0117|Nghe tin ca sĩ nhà nhà đều biết này sắp đến biểu diễn, nhiều người hâm mộ xếp hàng suốt đêm mua vé.
+hsk7-0120|Nhiếp ảnh gia đến bờ hồ trước bình minh, chỉ để bắt lấy khoảnh khắc sương tan.
+hsk7-0122|Cô ấy lục được một lá thư ố vàng dưới đáy ngăn kéo, chuyện cũ liền hiện lên từng cảnh trước mắt.
+hsk7-0126|Ngoài cửa mưa phùn rả rích, trong nhà thoảng hương trà, khiến buổi chiều bình thường này yên ả lạ thường.
+hsk7-0127|Một tràng bước chân gấp gáp phá tan sự tĩnh lặng, anh ấy vô thức ngẩng đầu nhìn ra hành lang.
+hsk7-0130|Ê, cái thùng phía trước chưa đóng kỹ, lúc khiêng cẩn thận một chút.
+hsk7-0134|Khi biết bố bị ung thư, cô ấy quyết định cùng ông đối mặt.
+hsk7-0136|Haizz, đợi cả một buổi chiều mà vẫn chưa nhận được thư trả lời của anh ấy.
+hsk7-0137|Tập tranh này in rất đẹp, em trai cầm được là yêu thích không rời tay.
+hsk7-0155|Bộ thiết bị này tuy đắt nhưng có thể tiết kiệm không ít năng lượng cho nhà máy.
+hsk7-0157|Cháo trong nồi còn phải ninh thêm một lúc nữa thì gạo mới mềm hẳn.
+hsk7-0159|Tính anh ấy hơi kiêu, nhưng không bao giờ coi thường người thật lòng đến hỏi.
+hsk7-0161|Qua việc ngắm bầu trời sao, bọn trẻ dần có hứng thú với những bí ẩn của vũ trụ.
+hsk7-0165|Anh ấy bóc tấm áp phích cũ đã bong trên tường xuống, chuẩn bị sơn lại.
+hsk7-0168|Mỗi lô sản phẩm trước khi xuất xưởng đều do thợ cả giàu kinh nghiệm kiểm tra.
+hsk7-0175|Cô ấy bẻ chiếc bánh nóng làm đôi, để dành một nửa cho em trai chưa về nhà.
+hsk7-0187|Tôi có việc đột xuất phải ra ngoài, đành nhờ hàng xóm trông giúp chú chó nhỏ.
+hsk7-0189|Sau khi ban hành quy định mới, các ban ngành liên quan bắt đầu giải thích nội dung cụ thể cho người dân.
+hsk7-0190|Nhà trường trao chứng chỉ cho học viên hoàn thành khóa đào tạo và chụp ảnh lưu niệm.
+hsk7-0205|Họ vừa là bạn đời trong cuộc sống, vừa là cộng sự cùng kinh doanh cửa hàng nhỏ.
+hsk7-0206|Việc phổ biến kỹ thuật mới thường đi kèm vấn đề mới, cần không ngừng cải tiến.
+hsk7-0211|Nhận được manh mối, cảnh sát giải cứu đứa trẻ bị bắt cóc ngay trong đêm.
+hsk7-0214|Lô hàng này nặng hai trăm pound, khi vận chuyển cần dùng thiết bị chuyên dụng.
+hsk7-0215|Sau khi trút bỏ gánh nặng thất bại trong quá khứ, cuối cùng anh ấy dám thử lại.
+hsk7-0219|Thị trường ăn uống của thành phố nhỏ này gần bão hòa, quán mới cạnh tranh rất gay gắt.
+hsk7-0226|Trước khi ra khơi, ngư dân theo lệ cầu xin thần linh phù hộ cho gia đình bình an.
+hsk7-0227|Lúc chia tay, cụ già nắm tay anh ấy, dặn đi dặn lại anh giữ gìn sức khỏe.
+hsk7-0229|Gần đó xảy ra hỏa hoạn, anh ấy lập tức báo vị trí chính xác cho đội cứu hỏa.
+hsk7-0230|Ông ấy không muốn đời sau tiếp tục báo thù, quyết định chấm dứt tranh chấp của hai nhà.
+hsk7-0231|Công việc này thù lao không cao, nhưng giúp anh ấy học được kỹ thuật thật sự hữu ích.
+hsk7-0233|Anh ấy lo nói ra sự thật sẽ bị trả thù nên vẫn im lặng.
+hsk7-0236|Đi công tác về, hãy giao vé xe cho nhân viên tài vụ làm thủ tục thanh toán.
+hsk7-0237|Mang hoài bão thay đổi diện mạo quê hương, anh ấy tốt nghiệp xong liền trở về huyện nhỏ.
+hsk7-0241|Phóng viên công khai tài liệu điều tra, khiến vụ lừa đảo này bị phơi bày hoàn toàn.
+hsk7-0244|Từ xa vọng lại tiếng pháo lác đác, nhắc mọi người rằng năm mới đã đến.
+hsk7-0245|Lợi dụng lòng tin của bạn bè để lừa tiền, thủ đoạn này thật đê tiện.
+hsk7-0246|Điều đáng buồn nhất không phải là thất bại, mà là mất đi dũng khí thử lại.
+hsk7-0247|Tuy tình hình tạm thời bất lợi, chúng ta cũng không cần quá bi quan về tương lai.
+hsk7-0251|Sau khi thủy triều rút, bọn trẻ men theo bờ biển tìm những vỏ sò có hình dáng đặc biệt.
+hsk7-0256|Điều anh ấy khó chấp nhận nhất là người mình tin tưởng lại phản bội mình.
+hsk7-0257|Cô ấy không chỉ đọc thuộc lòng trôi chảy bài thơ này mà còn giải thích được ý nghĩa.
+hsk7-0261|Nghe con khóc, cô ấy theo bản năng đưa tay bế con lên.
+hsk7-0262|Để mở tiệm sửa chữa này, anh ấy lấy hết tiền tích cóp nhiều năm làm vốn.
+hsk7-0263|Dù đạt được bao nhiêu vinh dự, anh ấy vẫn không thay đổi bản chất mộc mạc.
+hsk7-0264|Tuy lời nói nghiêm khắc nhưng bản tính lương thiện của ông ấy chưa bao giờ thay đổi.
+hsk7-0265|Ý định ban đầu của tôi khi đưa ra đề nghị này là giảm gánh nặng cho mọi người, không phải đùn đẩy trách nhiệm.
+hsk7-0268|Cô ấy cười gọi anh là đồ ngốc, rồi cài lại cho anh chiếc cúc áo cài nhầm.
+hsk7-0269|Sau mấy lần thất bại liên tiếp, anh ấy gần như suy sụp, may mà bạn bè luôn ở bên.
+hsk7-0270|Cô ấy căng sợi dây rất chặt, tấm ga phơi lên cũng không chạm đất.
+hsk7-0272|Nghe tin đoạt giải, đứa trẻ vui đến nỗi nhảy cẫng lên trong sân.
+hsk7-0274|Cha mẹ không muốn ép con quyết định, chỉ mong con suy nghĩ nghiêm túc về hậu quả.
+hsk7-0276|Đứa trẻ bị cảm cứ chảy nước mũi mãi, đến giọng nói cũng thay đổi.
+hsk7-0280|Hai kỳ thủ cờ tướng hẹn cuối tuần đấu thêm một ván, xem ai tiến bộ hơn.
+hsk7-0281|Thầy giáo dùng một phép so sánh trong đời sống để giúp học sinh hiểu khái niệm trừu tượng.
+hsk7-0282|Anh ấy không bao giờ khinh người khác vì thu nhập thấp, mà coi trọng nhân phẩm hơn.
+hsk7-0285|Chỉ coi trọng kết quả mà xem nhẹ quá trình là một tệ nạn lớn của cách đánh giá này.
+hsk7-0287|Nước lũ tràn vào làng, người dân chuyển đến ngôi trường ở chỗ cao hơn để tránh nạn.
+hsk7-0297|Yêu cầu nghiêm khắc của thầy luôn thúc giục cậu ấy, khiến cậu không dám lơi lỏng.
+hsk7-0298|Hôm cưới, ngoài cửa vang tiếng pháo, trong sân lập tức trở nên náo nhiệt.
+hsk7-0302|Sữa để cả ngày dưới nhiệt độ cao, lúc mở ra đã biến chất.
+hsk7-0306|Điểm dịch vụ của doanh nghiệp này đã có khắp cả nước, sửa chữa tiện hơn nhiều.
+hsk7-0309|Luật sư đã xem xét toàn bộ tài liệu, chuẩn bị bào chữa đanh thép cho bị cáo.
+hsk7-0310|Trước sự thật rõ ràng, anh ấy không biện bạch nữa mà nhận lỗi.
+hsk7-0311|Cô ấy tết mái tóc dài thành hai bím để tiện làm việc ngoài đồng.
+hsk7-0318|Sau khi thảo luận, các ủy viên giơ tay biểu quyết xem có thông qua đề án này hay không.
+hsk7-0321|Về việc có gia hạn hợp đồng hay không, đại diện phía bên kia suốt cuộc họp vẫn không tỏ thái độ rõ ràng.
+hsk7-0323|Anh ấy nén cả bụng lời, gặp bạn cũ mới thoải mái nói ra hết.
+hsk7-0326|Sau khi nghỉ hưu, họ chuyển đến một căn biệt thự ở ngoại ô, ngày ngày trồng hoa trong sân.
+hsk7-0329|Chiếc tách trà cô ấy tặng tôi có kiểu dáng độc đáo, tôi tiếc mãi không nỡ dùng.
+hsk7-0330|Sau khi cãi nhau, hai người gặp mặt nói chuyện cứ thấy hơi gượng gạo.
+hsk7-0335|Các nhà khoa học phát hiện núi băng trôi này đang tan với tốc độ kinh ngạc.
+hsk7-0336|Hợp đồng quy định ba bên A, B, C phải ký xong trước cuối tháng.
+hsk7-0340|Bà nằm trên giường bệnh mà vẫn nhớ đến mấy chậu hoa ngoài ban công ở nhà.
+hsk7-0342|Anh ấy dùng đũa gạt từng miếng ớt trong món ăn ra mép đĩa.
+hsk7-0347|Thuyền cá gian nan tiến lên giữa sóng dữ, thủy thủ đều bám chặt lan can.
+hsk7-0350|Nhà máy đó bóc lột công nhân lâu dài, tăng ca không bao giờ trả tiền, cuối cùng bị báo chí phanh phui.
+hsk7-0353|Món cá kho của bác gái thơm lắm, lần nào đến nhà bác tôi cũng ăn thêm một bát cơm.
+hsk7-0355|Người bảo vệ đó bị thương ở cánh tay khi vật lộn với tên côn đồ cầm dao, nhưng đã bảo vệ được an toàn cho khách.
+hsk7-0357|Đồ đắt tiền chưa chắc chất lượng đã tốt, trước khi mua vẫn nên so sánh nhiều.
+hsk7-0361|Anh ta vứt rác thẳng trước cửa nhà hàng xóm, thật là quá quắt.
+hsk7-0373|Chủ nhân của ngôi mộ cổ này rốt cuộc là ai, vì thiếu ghi chép nên đến nay vẫn không biết được.
+hsk7-0374|Chuyến bay đột ngột bị hủy, cô ấy đành phải chuyển sang tàu cao tốc, đi suốt đêm đến Thượng Hải.
+hsk7-0375|Nếu có thắc mắc về hợp đồng này, bạn nên hỏi luật sư trước rồi hãy ký.
+hsk7-0376|Bị cáo không phục phán quyết sơ thẩm, quyết định kháng cáo trong thời hạn quy định.
+hsk7-0382|Tăng ca suốt một tháng, anh ấy đã mệt rã rời, chỉ muốn ngủ một giấc thật ngon.
+hsk7-0384|Anh ấy chỉ mất nửa năm đã diễn thuyết trôi chảy bằng tiếng Trung, thật không thể tin nổi.
+hsk7-0387|Cư dân nhiều lần khiếu nại về tiếng ồn nhưng không ai chịu trách nhiệm, cuối cùng đành bỏ lửng.
+hsk7-0394|Để hoàn thành đơn hàng đúng hạn, nhà máy không tiếc tiền mua gấp nguyên liệu từ nước ngoài với giá cao.
+hsk7-0399|Do hồ sơ không đầy đủ, trung tâm thị thực quyết định không thụ lý đơn của anh ấy.
+hsk7-0403|Căn hộ này diện tích không lớn nhưng bố cục hợp lý, phòng khách và phòng ngủ đều rất sáng.
+hsk7-0404|Để kịp chuyến tàu điện ngầm cuối cùng, cô ấy buộc phải rảo bước nhanh hơn.
+hsk7-0408|Trước khi bão đổ bộ, chính quyền thành phố đã triển khai ngay trong đêm việc sơ tán dân ven biển.
+hsk7-0415|Khi xuống xe, hành khách hãy mang theo tài sản cá nhân để tránh bỏ quên trên xe.
+hsk7-0416|Năm nay tài chính địa phương eo hẹp, chính quyền hoãn kế hoạch xây nhà thi đấu mới.
+hsk7-0420|Nhân viên nghiên cứu lấy mẫu nước bên hồ, chuẩn bị mang về phòng thí nghiệm xét nghiệm.
+hsk7-0423|Mưa vừa tạnh, trên thung lũng đã hiện ra một dải cầu vồng cong cong.
+hsk7-0428|Mua nhà là việc lớn, tốt nhất bạn nên nhờ người bạn am hiểu tư vấn giúp.
+hsk7-0429|Nhân viên mới có thể làm thủ tục nhận việc theo quy trình trong cuốn sổ tay này.
+hsk7-0433|Giết voi để lấy ngà, cách làm này thật quá tàn nhẫn.
+hsk7-0434|Nghĩ đến việc lâu rồi không về thăm bố mẹ, anh ấy vô cùng hổ thẹn.
+hsk7-0440|Nếp nhăn trên mặt cụ già ghi lại những thăng trầm cả đời cụ.
+hsk7-0441|Thân tàu bỗng lắc dữ dội, hành khách lần lượt trở về khoang ngồi yên.
+hsk7-0446|Mẹ vất vả cả đời vì gia đình này, chưa bao giờ than vãn.
+hsk7-0450|Phóng viên tìm hiểu gián tiếp được biết tình hình kinh doanh của công ty này không mấy lạc quan.
+hsk7-0453|Mạng internet phát triển, thủ đoạn lừa đảo mới liên tục xuất hiện, mọi người phải nâng cao cảnh giác.
+hsk7-0464|Sau động đất, kỹ sư lập tức đến hiện trường xem xét tình trạng hư hại của cây cầu.
+hsk7-0465|Nghe tin anh ấy đột ngột nghỉ việc, các đồng nghiệp đều rất ngạc nhiên.
+hsk7-0467|Trời mưa đường trơn, anh ấy cẩn thận dìu bà xuống bậc thang.
+hsk7-0477|Đợi một tiếng trong gió lạnh, cô ấy rét run cả người.
+hsk7-0482|Khởi nghiệp giống như một cuộc trường chinh, chỉ ai kiên trì đến cùng mới thành công.
+hsk7-0488|Anh ấy mất trọn năm năm mới trả hết số tiền vay họ hàng khi mua nhà.
+hsk7-0490|Trời oi bức quá, anh ấy mở toang hết cửa của văn phòng.
+hsk7-0491|Cuốn tiểu thuyết này vừa xuất bản đã bán rất chạy, nhanh chóng được in thêm mấy lần.
+hsk7-0492|Nhà trường kêu gọi mọi người tiết kiệm nước, bắt đầu từ việc khóa chặt từng vòi nước.
+hsk7-0495|Kết quả kiểm tra cho thấy dư lượng thuốc trừ sâu của lô rau này vượt chuẩn nghiêm trọng.
+hsk7-0499|Tòa thành cổ này từng là kinh đô của mấy triều đại.
+hsk7-0502|Khi người khác mắc lỗi, chúng ta nên giúp họ chứ không phải chế nhạo họ.
+hsk7-0516|Để nước sông trong cốc một lúc, bùn cát sẽ từ từ lắng xuống.
+hsk7-0517|Không khí cuộc họp rất nặng nề, mọi người đều cúi đầu không nói.
+hsk7-0519|Vị giáo sư già nhìn ra cửa sổ, chìm vào suy tư thật lâu.
+hsk7-0521|Trước vụ cháy bất ngờ, lính cứu hỏa bình tĩnh chỉ huy mọi người sơ tán.
+hsk7-0522|Thiết bị của nhà máy này đã rất cũ kỹ, cần thay mới gấp.
+hsk7-0523|Phòng triển lãm trưng bày mấy trăm món đồ gốm cổ khai quật được.
+hsk7-0524|Thẩm phán yêu cầu nhân chứng trình bày đúng sự thật những gì nhìn thấy tối hôm đó.
+hsk7-0525|Lá xanh tôn lên hoa đỏ, khiến cả bức tranh càng thêm sinh động.
+hsk7-0530|Lần đầu gặp mặt, tôi không biết nên xưng hô với ngài thế nào cho phải.
+hsk7-0532|Cha mẹ nào cũng mong con sau này thành tài, nhưng dạy con không được quá nóng vội.
+hsk7-0537|Đứa bé này cả ngày ôm điện thoại, đến cơm cũng không ăn tử tế.
+hsk7-0540|Anh ấy thành khẩn xin lỗi những khách hàng bị ảnh hưởng.
+hsk7-0543|Tôi xin thay mặt toàn thể nhân viên bày tỏ sự chào đón chân thành tới quý vị khách.
+hsk7-0547|Mẹ xới cho mỗi người một bát cơm đầy nóng hổi.
+hsk7-0549|Trẻ mắc lỗi, chỉ trừng phạt đơn thuần chưa chắc đã khiến trẻ thật sự sửa đổi.
+hsk7-0550|Công ty ra tuyên bố, làm rõ tin tức sai sự thật lan truyền trên mạng.
+hsk7-0554|Ở cổng chợ rau có đặt một cái cân đối chứng, khách có thể tự cân lại.
+hsk7-0555|Mấy năm đó nhà nghèo, có lúc đến một bữa no cũng không có mà ăn.
+hsk7-0557|Người trẻ phải có tinh thần chịu khổ thì mới trụ vững trước khó khăn.
+hsk7-0558|Làm ăn với anh ta phải để ý hơn một chút, không thì rất dễ bị thiệt.
+hsk7-0564|Đã hết hạn đăng ký một tuần rồi mà kết quả trúng tuyển mãi chưa công bố.
+hsk7-0565|Nghe câu hỏi này, anh ấy chần chừ một chút rồi mới từ từ nói ra sự thật.
+hsk7-0566|Giấy không gói được lửa, việc này sớm muộn gì mọi người cũng biết.
+hsk7-0568|Trận hạn hán này kéo dài, hoa màu giảm sản lượng trên diện rộng.
+hsk7-0572|Do thu nhập giảm, tài chính của thành phố này thâm hụt hai năm liên tiếp.
+hsk7-0573|Đôi cánh bị thương của chú chim nhỏ dần hồi phục, cuối cùng lại bay được rồi.
+hsk7-0578|Điện thoại sắp hết pin, tôi phải tìm ổ cắm để sạc.
+hsk7-0579|Chuyến du lịch nước ngoài lần này, chị gái biết ngoại ngữ làm phiên dịch cho cả nhà.
+hsk7-0580|Sau một đêm nghỉ ngơi, mọi người lại tràn đầy sức sống.
+hsk7-0581|Nghỉ hưu rồi, ông ấy mỗi ngày đọc sách, luyện chữ, làm tình nguyện, sống rất phong phú.
+hsk7-0583|Giờ dạy của hai thầy cô bị trùng nhau, học sinh chỉ có thể chọn một môn.
+hsk7-0584|Sau khi lành vết thương, vận động viên này cuối cùng đã trở lại sân đấu.
+hsk7-0586|Người phát ngôn Bộ Ngoại giao nhắc lại lập trường nhất quán của chính phủ tại họp báo.
+hsk7-0597|Vùng này dân cư đông đúc, áp lực giao thông luôn rất lớn.
+hsk7-0601|Đại hội thể thao lần này đã chuẩn bị hai năm, các công việc cơ bản đã sẵn sàng.
+hsk7-0604|Đêm từ thiện này đã quyên góp được khoản tiền lớn cho trẻ em vùng núi.
+hsk7-0606|Cuốn tiểu thuyết này vạch trần đủ loại hiện tượng xấu xa trong quan trường.
+hsk7-0631|Con trai nhà hàng xóm rất có triển vọng, còn trẻ đã mở công ty riêng.
+hsk7-0646|Lô thuốc hết hạn này phải được xử lý thống nhất theo quy định.
+hsk7-0647|Trước khi mùa đông đến, sóc tích trữ rất nhiều quả thông.
+hsk7-0648|Anh ấy có thói quen mỗi tháng gửi một phần lương vào tiết kiệm ngân hàng.
+hsk7-0650|Hành vi của anh ta đã vi phạm pháp luật, phải chịu trách nhiệm tương ứng.
+hsk7-0657|Ngày lễ, trên phố thương mại dòng người qua lại không ngớt.
+hsk7-0659|Anh ấy lo đắc tội với lãnh đạo thì sau này sẽ bị gây khó dễ.
+hsk7-0663|Cúm rất dễ lây, bạn học nào ốm tốt nhất nên nghỉ ở nhà.
+hsk7-0665|Anh ấy là truyền nhân đời thứ tư của nghề thủ công truyền thống này.
+hsk7-0666|Người thợ già truyền lại toàn bộ kinh nghiệm mấy chục năm cho học trò.
+hsk7-0667|Nhân viên cảng mỗi ngày đều kiểm tra tàu thuyền ra vào.
+hsk7-0668|Họ nắm chặt mái chèo, đồng lòng chèo con thuyền nhỏ sang bờ bên kia.
+hsk7-0675|Người sáng lập công ty này năm xưa khởi nghiệp ngay trong ga-ra nhà mình.
+hsk7-0677|Anh ta thích khoác lác là quen nhiều người nổi tiếng, thật ra chẳng quen ai.
+hsk7-0678|Những bài viết đó chỉ một mực tâng bốc sản phẩm, không hề nhắc đến khuyết điểm.
+hsk7-0683|Anh ấy học vẽ hoàn toàn vì sở thích, không định lấy đó làm nghề.
+hsk7-0684|Nụ cười trong sáng của bọn trẻ khiến người ta quên đi mọi phiền não.
+hsk7-0688|Anh ấy dùng ngón tay chọc nhẹ vào vai tôi, ra hiệu cho tôi ngoảnh lại nhìn.
+hsk7-0696|Bà ngoại luôn nở nụ cười hiền từ, kiên nhẫn nghe chúng tôi nói.
+hsk7-0697|Đến giờ bố vẫn giữ những cuộn băng cát-xét nghe hồi trẻ.
+hsk7-0702|Cô ấy nghỉ việc, ở nhà chuyên tâm chăm sóc mẹ ốm.
+hsk7-0709|Ra khỏi nhà vội quá, tôi để quên điện thoại ở nhà.
+hsk7-0713|Trước câu hỏi sắc bén của phóng viên, cô ấy tỏ ra rất ung dung.
+hsk7-0720|Nhà tuy hơi nhỏ, nhưng cả nhà ba người chúng tôi ở tạm cũng đủ.
+hsk7-0723|Chiếc áo này may khá cẩu thả, chỉ thừa khắp nơi.
+hsk7-0724|Vị khách đó nói năng rất thô lỗ, nhưng nhân viên vẫn giữ nụ cười.
+hsk7-0729|Một con chuột bỗng từ góc tường lao ra, làm cô ấy giật mình.
+hsk7-0732|Bản nhạc này tiết tấu chậm, có tác dụng ru ngủ rất tốt.
+hsk7-0733|Một cơn bão mạnh đã phá hủy nhiều nhà cửa ven biển.
+hsk7-0734|Trải qua thất bại lần này, lòng tự tin của anh ấy trở nên rất mong manh.
+hsk7-0739|Trời lạnh quá, anh ấy không ngừng xoa hai tay cho ấm.
+hsk7-0740|Đại diện hai bên đã tiến hành nhiều vòng đàm phán về chi tiết hợp đồng.
+hsk7-0749|Tháng sau là bảo vệ luận văn tốt nghiệp, anh ấy đang chuẩn bị nghiêm túc.
+hsk7-0753|Làm nghề bán hàng, ngày nào cũng phải tiếp xúc với đủ loại người.
+hsk7-0756|Người gác cổng nhìn anh ấy từ đầu đến chân một lượt rồi mới cho vào.
+hsk7-0757|Trước đây dân làng ở đây chủ yếu sống bằng nghề săn bắn.
+hsk7-0760|Hồi trẻ ông nội từng ra trận đánh giặc, trên chân đến nay vẫn còn vết sẹo.
+hsk7-0782|Tòa nhà mới khánh thành này là công trình cao nhất thành phố.
+hsk7-0784|Doanh nghiệp này rầm rộ quảng cáo công dụng sản phẩm, kết quả bị phạt tiền.
+hsk7-0785|Nội dung hai bản báo cáo này đại thể giống nhau, chỉ có số liệu hơi chênh lệch.
+hsk7-0791|Lần này tôi sơ ý quá, nhớ nhầm giờ họp.
+hsk7-0794|Mấy người qua đường hợp sức khống chế tên côn đồ cầm dao cướp của.
+hsk7-0799|Chuyến khảo sát thực địa lần này do đích thân giáo sư Vương dẫn đoàn.
+hsk7-0804|Khách từ xa đến, chúng ta không được thờ ơ với người ta.
+hsk7-0805|Tên lừa đảo này bị cảnh sát bắt ngay tại sân bay.
+hsk7-0814|Con mau đi ngủ đi, đừng để lỡ kỳ thi ngày mai.
+hsk7-0815|Lần đầu hát trước nhiều người như vậy, cô ấy hơi nhút nhát.
+hsk7-0819|Năm nay là kỷ niệm 150 năm ngày sinh của nhà văn vĩ đại này.
+hsk7-0821|Mùa du lịch vắng khách, vé máy bay và khách sạn đều rẻ hơn nhiều.
+hsk7-0822|Trứng gà và sữa bò đều chứa nhiều protein.
+hsk7-0827|Việc cấp bách của vùng thiên tai là nhanh chóng khôi phục cấp nước và cấp điện.
+hsk7-0829|Cầu thang rất trơn, khi xuống lầu nhất định phải cẩn thận.
+hsk7-0836|Khách sạn này đẳng cấp rất cao, giá phòng đương nhiên cũng không rẻ.
+hsk7-0837|Trong cuộc diễn tập quân sự lần này đã bắn thử một loại tên lửa mới.
+hsk7-0839|Định hướng của chính sách này rất rõ ràng, đó là khuyến khích doanh nghiệp tự chủ sáng tạo.
+hsk7-0840|Vùng biển này rải rác mấy trăm hòn đảo lớn nhỏ.
+hsk7-0841|Trong giờ học có mấy học sinh nghịch ngợm cố tình quấy rối.
+hsk7-0843|Xui thật, vừa rửa xe xong thì mưa to.
+hsk7-0850|Người đàn ông này bị kết án vì nhiều lần trộm cắp.
+hsk7-0854|Vì tiết kiệm chút tiền mà mua hàng kém chất lượng thì thật lợi bất cập hại.
+hsk7-0856|Cô ấy là trợ thủ đắc lực nhất của giám đốc, nhiều việc quan trọng đều giao cho cô ấy.
+hsk7-0860|Nơi đây khí hậu ôn hòa, đất đai màu mỡ, có điều kiện trời cho để phát triển nông nghiệp.
+hsk7-0868|Đài khí tượng dự kiến bão sẽ đổ bộ vào rạng sáng mai.
+hsk7-0869|Anh ấy ra sức đạp xe, cuối cùng cũng leo lên được con dốc đứng này.
+hsk7-0885|Làm ăn có thể linh hoạt, nhưng chữ tín là giới hạn không được vượt qua.
+hsk7-0888|Sự việc đã đến nước này thì rất khó cứu vãn.
+hsk7-0890|Căn hộ này nằm ở khu đất vàng trung tâm thành phố, giá đương nhiên không rẻ.
+hsk7-0891|Vị trí địa lý của nước này rất quan trọng, nối liền tuyến thương mại Đông Tây.
+hsk7-0892|Phòng khách trải một tấm thảm lông cừu mềm mại.
+hsk7-0894|Lãnh thổ nước này rộng lớn, thói quen ăn uống các nơi khác nhau rất nhiều.
+hsk7-0897|Đế quốc cổ xưa này từng thống trị vùng đất rộng lớn ở châu Âu.
+hsk7-0898|Cuốn sách lịch sử này kể chi tiết việc chủ nghĩa đế quốc cướp bóc thuộc địa.
+hsk7-0902|Bạn viết ngược thứ tự hai con số này, kết quả đương nhiên không đúng.
+hsk7-0910|Mấy bông hoa nhỏ điểm xuyết trên bãi cỏ khiến bức tranh thêm sức sống.
+hsk7-0918|Bàn hơi lung lay, anh ấy tìm miếng gỗ kê dưới chân bàn.
+hsk7-0922|Thí nghiệm thành công lần này đã đặt nền móng cho các nghiên cứu sau.
+hsk7-0925|Chú chó nhỏ ngậm một khúc xương, vui vẻ chạy vào sân.
+hsk7-0927|Giữa quảng trường dựng một bức tượng anh hùng.
+hsk7-0932|Trận đấu này cao trào liên tiếp, khán giả xem rất đã.
+hsk7-0934|Cắt cà rốt thành hạt lựu nhỏ rồi rang cùng cơm.
+hsk7-0942|Hai bên ký kết hợp đồng trên cơ sở bình đẳng và tự nguyện.
+hsk7-0949|Hãy định nghĩa "hạnh phúc" bằng lời của chính bạn.
+hsk7-0950|Cô ấy đặt may một chiếc sườn xám mặc trong đám cưới ở tiệm may.
+hsk7-0954|Bài đơn giản thế mà cũng làm sai, thật mất mặt!
+hsk7-0957|Là chủ nhà, chúng ta nhất định phải khiến khách cảm thấy như ở nhà mình.
+hsk7-0958|Anh ấy đứng ở ngã tư nhìn ngó xung quanh, hình như đang tìm ai đó.
+hsk7-0961|Chủ tịch tập đoàn này tay trắng dựng nghiệp, ba mươi năm gây dựng nên một đế chế kinh doanh.
+hsk7-0966|Nửa đêm nghe thấy dưới nhà có động tĩnh, anh ấy vội dậy kiểm tra.
+hsk7-0967|Hút thuốc lâu dài làm tăng nguy cơ xơ cứng động mạch.
+hsk7-0968|Sáng sớm mai chúng ta lên đường, cố gắng đến nơi trước trưa.
+hsk7-0973|Do bị tình nghi lừa đảo, tài khoản ngân hàng của anh ta bị phong tỏa theo pháp luật.
+hsk7-0976|Anh ấy thò tay vào túi mò mãi mà không tìm thấy chìa khóa.
+hsk7-0979|Cô ấy giũ mạnh tấm ga mấy cái cho rơi hết bụi.
+hsk7-0985|Anh ấy kể một câu chuyện cười khiến mọi người bật cười.
+hsk7-0987|Ngày nào cô giáo cũng đôn đốc học sinh làm bài tập đúng giờ.
+hsk7-0993|Cống thoát nước bị tóc làm tắc, nước mãi không chảy xuống được.
+hsk7-0994|Nhà trường áp dụng nhiều biện pháp để chấm dứt gian lận thi cử.
+hsk7-1002|Bài viết này chia đoạn rất rõ ràng, đọc rất dễ chịu.
+hsk7-1003|Dựa vào dấu chân ở hiện trường, cảnh sát kết luận kẻ trộm vào từ cửa sau.
+hsk7-1007|Lời thoại của bộ phim này hài hước dí dỏm, khán giả cười không ngớt.
+hsk7-1008|Trước cạnh tranh thị trường gay gắt, công ty phải nhanh chóng đưa ra đối sách.
+hsk7-1009|Hai bên trái phải của công trình cổ này hoàn toàn đối xứng, trông rất trang trọng.
+hsk7-1013|Hãy đối chiếu với nguyên văn, kiểm tra xem bản dịch có bỏ sót không.
+hsk7-1016|Trước khi ra nước ngoài, tôi đổi một ít tiền của nước đến ở ngân hàng.
+hsk7-1017|Sau khi trúng cử, ông ta không thực hiện lời hứa lúc tranh cử.
+hsk7-1022|Đại biểu các nước thảo luận về vấn đề thương mại đa phương tại hội nghị.
+hsk7-1024|May mà bạn nhắc tôi, không thì tôi quên hôm nay phải nộp báo cáo.
+hsk7-1028|Bạn lo lắng hoàn toàn thừa, anh ấy đã về nhà an toàn từ lâu rồi.
+hsk7-1030|Anh ấy bò lên từ dòng nước lạnh giá, rét run cầm cập.
+hsk7-1033|Chú mèo con hoảng sợ, trốn dưới gầm sô pha không chịu ra.
+hsk7-1035|Từ khi kết bạn xấu, cậu ta ngày một sa ngã.
+hsk7-1039|Nhân viên tăng ca cuối tuần có thể nhận một khoản trợ cấp ngoài.
+hsk7-1042|Do không được chữa trị kịp thời, bệnh tình của anh ấy nhanh chóng xấu đi.
+hsk7-1045|Những bình luận này rõ ràng mang ác ý, nhằm phá hoại thanh danh của anh ấy.
+hsk7-1046|Chính phủ đưa ra hàng loạt biện pháp để kiềm chế giá nhà tăng quá nhanh.
+hsk7-1048|Anh ấy thấy cơ hội hiếm có này quả là ân huệ của số phận.
+hsk7-1051|Ân oán giữa hai gia đình kéo dài mấy đời.
+hsk7-1052|Tôi chỉ hỏi bừa thôi, bạn không cần quá nghiêm túc.
+hsk7-1057|Thực vật hấp thụ khí cacbonic và thải ra oxy qua quá trình quang hợp.
+hsk7-1059|Khi đón Tết, mọi người thường chúc nhau "phát tài phát lộc".
+hsk7-1060|Tốt nghiệp gần một năm rồi mà anh ấy vẫn lo lắng vì tìm việc.
+hsk7-1062|Cô ấy đứng trên sân khấu, căng thẳng đến run cả hai chân.
+hsk7-1067|Đạo diễn này giỏi phát hiện người mới, đã lăng xê mấy diễn viên trẻ.
+hsk7-1068|Cậu ấy nhìn ra cửa sổ ngẩn người, thầy gọi cũng không nghe thấy.
+hsk7-1074|Chúng ta phải phát huy tinh thần đoàn kết tương trợ, cùng vượt qua khó khăn.
+hsk7-1089|Con phố này là khu thương mại sầm uất nhất thành phố, ban đêm cũng sáng đèn.
+hsk7-1090|Trước và sau Tết là lúc vận tải đường sắt bận rộn nhất.
+hsk7-1092|Quan điểm của anh ấy rất có lý, những người có mặt không ai phản bác được.
+hsk7-1094|Dạo này thời tiết rất bất thường, tháng mười một rồi mà vẫn nóng như mùa hè.
+hsk7-1099|Chúng tôi sẽ nghiêm túc thu thập phản hồi của người dùng, không ngừng cải tiến sản phẩm.
+hsk7-1100|Hãy viết họ tên và mã số sinh viên ở mặt sau bài thi.
+hsk7-1101|Sau thất bại, anh ấy nghiêm túc tự kiểm điểm vấn đề của mình.
+hsk7-1107|Cứ đến mùa mưa, con sông này dễ dâng tràn thành lụt.
+hsk7-1108|Anh ta bị kết án vì buôn bán trái phép động vật hoang dã.
+hsk7-1111|Phương ngữ vùng này rất khó hiểu, người nơi khác gần như nghe không hiểu.
+hsk7-1116|Khi bị côn đồ tấn công, anh ấy đã phòng vệ chính đáng để tự vệ.
+hsk7-1119|Tường thành của thành cổ này năm xưa là công sự phòng thủ quan trọng.
+hsk7-1120|Đừng đỗ xe ở ngã tư, sẽ cản trở xe khác đi lại.
+hsk7-1126|Thành phố này trước đây nổi tiếng cả nước về ngành dệt.
+hsk7-1135|Một đàn hải âu bay lượn tự do dưới bầu trời xanh.
+hsk7-1136|Từ thư viết tay đến gọi video, cách liên lạc đã có bước nhảy vọt lớn.
+hsk7-1143|Vùng đồng bằng này đất đai màu mỡ, sản xuất nhiều lúa nước và lúa mì.
+hsk7-1144|Trước khi ăn nhất định phải rửa tay sạch bằng xà phòng.
+hsk7-1145|Anh ta tung tin đồn, phỉ báng người khác trên mạng nên bị tạm giam theo pháp luật.
+hsk7-1147|Đừng nói nhảm nữa, mau vào trọng tâm đi.
+hsk7-1149|Để hoàn thành cuốn tiểu thuyết này, nhà văn gần như quên ăn quên ngủ.
+hsk7-1151|Sau trận động đất lớn, cả thành phố gần như biến thành đống đổ nát.
+hsk7-1153|Đợi nước sôi rồi hãy cho mì vào.
+hsk7-1156|Đùa với người lớn phải biết chừng mực, không được quá đáng.
+hsk7-1158|Năm nay công ty làm ăn tốt, cuối năm chia cổ tức cho cổ đông.
+hsk7-1161|Vùng này bốn mùa rõ rệt, mùa xuân và mùa thu đều rất dễ chịu.
+hsk7-1165|Giám đốc dặn tôi nhanh chóng đưa tài liệu này đến phòng tài vụ.
+hsk7-1168|Các nhà khảo cổ phát hiện ở đây một ngôi mộ hơn hai nghìn năm trước.
+hsk7-1172|Lọ hoa này rơi từ trên bàn xuống, vỡ tan tành.
+hsk7-1175|Đội viên tụt lại ra sức đuổi theo, cuối cùng vượt đối thủ trước vạch đích.
+hsk7-1181|Lông của chú chim nhỏ này đã đầy đặn, sắp biết bay rồi.
+hsk7-1182|Đêm giao thừa, mẹ chuẩn bị một mâm cơm tất niên thịnh soạn.
+hsk7-1194|Lớp này có phong trào học tập rất tốt, các bạn đều chăm chỉ.
+hsk7-1200|Vịt quay của quán nhỏ này rất đậm hương vị địa phương, thu hút không ít du khách.
+hsk7-1204|Cuốn tiểu thuyết này miêu tả bi kịch của người trẻ trong gia đình phong kiến.
+hsk7-1206|Sau khi xảy ra tai nạn, cảnh sát lập tức phong tỏa hiện trường.
+hsk7-1210|Ông nội gặp ai cũng khoe cháu trai đỗ đại học danh tiếng.
+hsk7-1213|Vở hài kịch này dùng thủ pháp phóng đại để châm biếm thói xấu trong xã hội.
+hsk7-1215|Đề án này bị đa số đại biểu bác bỏ tại hội nghị.
+hsk7-1222|Chiến tranh kết thúc, hai bên trao đổi tù binh.
+hsk7-1225|Ảnh hưởng của bức xạ điện thoại đến cơ thể người đến nay vẫn còn tranh cãi.
+hsk7-1226|Con cái đều hiếu thảo thế này, bác thật có phúc.
+hsk7-1227|Cô ấy nhẹ nhàng vuốt ve đầu chú chó, chú chó nhắm mắt dễ chịu.
+hsk7-1230|Anh ấy dùng rìu bổ gỗ thành miếng nhỏ, chuẩn bị nhóm lửa.
+hsk7-1232|Cuối tuần cô ấy kèm toán cho con nhà hàng xóm.
+hsk7-1233|Chính phủ tăng cường chống tham nhũng, điều tra xử lý một loạt quan chức.
+hsk7-1234|Quyền lực nếu thiếu giám sát thì rất dễ khiến con người tha hóa.
+hsk7-1235|Số hoa quả này để lâu quá, đã bắt đầu thối rữa.
+hsk7-1236|Nước biển ăn mòn thân tàu, vì vậy tàu phải được sơn định kỳ.
+hsk7-1237|Ván của cây cầu gỗ cũ này đã mục nát, không thể đi qua nữa.
+hsk7-1244|Anh ta không bao giờ có chính kiến, luôn hùa theo ý người khác.
+hsk7-1245|Cô ấy làm y tá ở bệnh viện trực thuộc Đại học Y khoa.
+hsk7-1249|Mỗi độ xuân về, các loài vật ngủ đông như sống lại, hoạt động trở lại.
+hsk7-1250|Thành phố này đang thúc đẩy sự phục hưng của khu công nghiệp cũ.
+hsk7-1252|Pháp luật trao cho công dân quyền tự do ngôn luận.
+hsk7-1257|Qua nhiều năm phát triển, cuộc sống của dân làng ngày càng sung túc.
+hsk7-1260|Ăn đồ ăn không sạch rất dễ bị tiêu chảy.
+hsk7-1261|Sau một đêm tuyết lớn, cả ngôi làng bị tuyết trắng bao phủ.
+hsk7-1266|Nhờ cải tạo giống, các nhà khoa học đã nâng cao đáng kể sản lượng lúa.
+hsk7-1271|Người già dễ thiếu canxi, nên uống nhiều sữa, phơi nắng nhiều.
+hsk7-1288|Nhìn những bức ảnh cũ, bà cảm khái thời gian trôi nhanh quá.
+hsk7-1289|Vết thương phải được khử trùng kịp thời để tránh nhiễm khuẩn.
+hsk7-1292|Cô ấy là người sống tình cảm, xem phim thường cảm động rơi nước mắt.
+hsk7-1295|Vị tướng già này tính cương nghị, không dễ dàng bộc lộ tình cảm.
+hsk7-1296|Chính đảng này công bố cương lĩnh hành động mới tại đại hội.
+hsk7-1303|Cô ta xuất thân giàu sang nên rất kiêu ngạo, không muốn giao du với người bình thường.
+hsk7-1304|Kỹ xảo biểu diễn của nhà ảo thuật này rất cao siêu, khán giả xem mà há hốc mồm.
+hsk7-1312|Cách này của bạn cao tay thật, giải quyết vấn đề ngay lập tức.
+hsk7-1313|Loài hoa này chỉ mọc ở vùng núi cao có độ cao lớn so với mực nước biển.
+hsk7-1319|Trận đấu càng đến gần, nhiệt tình của người hâm mộ càng dâng cao.
+hsk7-1323|Muộn rồi, tôi xin cáo từ, cảm ơn sự tiếp đãi của ngài.
+hsk7-1324|Cha khuyên răn anh ấy làm người phải thật thà, giữ chữ tín.
+hsk7-1328|Ô tô chạy trọn một ngày trên sa mạc Gobi hoang vắng.
+hsk7-1330|Trên quảng trường có một đàn bồ câu lớn, bọn trẻ đang cho chúng ăn.
+hsk7-1331|Bạn cứ để hành lý ở cửa, lát nữa tôi giúp bạn mang lên lầu.
+hsk7-1333|Mùa thu đến, nông dân bận rộn gặt lúa ngoài đồng.
+hsk7-1335|Bài thơ này ca ngợi tình yêu vô tư của người mẹ.
+hsk7-1336|Trong đêm hội, diễn viên các dân tộc biểu diễn ca múa đặc sắc.
+hsk7-1338|Việc ứng dụng rộng rãi máy hơi nước đã thúc đẩy cách mạng công nghiệp.
+hsk7-1341|Định dạng luận văn phải đúng yêu cầu thống nhất của nhà trường.
+hsk7-1342|Bệnh viện sắp xếp bệnh nhân truyền nhiễm điều trị trong phòng cách ly.
+hsk7-1347|Quan niệm trọng nam khinh nữ ở một số nơi vẫn ăn sâu bám rễ.
+hsk7-1348|Tìm ra căn nguyên vấn đề mới giải quyết được tận gốc.
+hsk7-1352|Cảnh sát theo dõi nghi phạm mấy ngày, cuối cùng tìm ra chỗ ở của hắn.
+hsk7-1354|Thành phố không ngừng mở rộng, diện tích đất canh tác ngày càng ít.
+hsk7-1359|Diễn đàn lần này mời nhiều nhân vật nổi tiếng trong giới công thương.
+hsk7-1364|Mất chứng minh thư thì phải nhanh chóng đến công an làm lại.
+hsk7-1369|Cô ấy phụ trách quan hệ công chúng ở một công ty nước ngoài, thường phải tiếp giới truyền thông.
+hsk7-1378|Cậu ta lại dám công khai chép bài người khác trong phòng thi.
+hsk7-1381|Chuyến công tác này của anh ấy là để xử lý một số công vụ khẩn.
+hsk7-1385|Anh ấy thuê một căn hộ nhỏ ở trung tâm, đi làm rất tiện.
+hsk7-1387|Bản di chúc này đã được công chứng tại phòng công chứng.
+hsk7-1388|Anh ấy từ bỏ chức vụ nhà nước, ra ngoài kinh doanh.
+hsk7-1400|Cung điện này được xây hơn sáu trăm năm trước, đến nay vẫn bảo tồn nguyên vẹn.
+hsk7-1404|Chú heo con dùng mũi ủi tới ủi lui trong bùn để tìm thức ăn.
+hsk7-1405|Bài hát này nói lên tiếng lòng của nhiều người trẻ, gây đồng cảm mạnh mẽ.
+hsk7-1411|Mấy quan chức và thương nhân này câu kết với nhau, chiếm đoạt lượng lớn tài sản nhà nước.
+hsk7-1413|Sau cửa có cái móc, bạn có thể treo áo khoác lên đó.
+hsk7-1414|Cấu tứ của cuốn tiểu thuyết này rất khéo léo, kết cục hoàn toàn bất ngờ.
+hsk7-1421|Cậu ấy bị cô lập trong lớp, không bạn nào muốn chơi cùng.
+hsk7-1424|Tôi nhất định sẽ làm tốt, quyết không phụ lòng tin của mọi người.
+hsk7-1431|Anh ấy chuyển nhượng toàn bộ cổ phần của mình trong công ty cho người hùn vốn.
+hsk7-1434|Cô ấy là nòng cốt kỹ thuật của bộ phận nghiên cứu phát triển, công ty không thể thiếu cô.
+hsk7-1437|Có người kích động mọi người trên mạng tẩy chay bộ phim này.
+hsk7-1438|Chiến thắng này đã cổ vũ rất lớn tinh thần của cả đội.
+hsk7-1440|Ông nội rất cố chấp, ốm cũng không chịu đi viện.
+hsk7-1444|Có lo ngại gì bạn cứ nói ra, chúng ta cùng nghĩ cách.
+hsk7-1446|Họ thuê một người giúp việc để chăm sóc người già trong nhà.
+hsk7-1447|Trang trại này thuê hơn hai mươi lao động thời vụ.
+hsk7-1452|Mấy ngày nay cứ nổi gió, ra ngoài phải mặc thêm áo.
+hsk7-1455|Trước khi khám bệnh phải lấy số trên mạng hoặc tại quầy.
+hsk7-1458|Đứa bé này ngoan lắm, không bao giờ để bố mẹ phải lo.
+hsk7-1460|Đến ngã tư phía trước rẽ trái, đi thêm hai trăm mét là ga tàu điện ngầm.
+hsk7-1462|Hóa ra tối qua anh ấy tăng ca đến hai giờ, thảo nào hôm nay không có tinh thần.
+hsk7-1465|Trước khi rời văn phòng, nhớ tắt máy tính và điều hòa.
+hsk7-1484|Vụ án này xảy ra ở thành phố lân cận, không thuộc quyền quản lý của đồn chúng tôi.
+hsk7-1486|Đường ống dưới bồn rửa bếp bị rò nước, phải mau gọi người đến sửa.
+hsk7-1487|Quy định an toàn mới phải được quán triệt nghiêm túc ở từng phân xưởng.
+hsk7-1490|Theo thông lệ của công ty, nhân viên mới ngày đầu đi làm phải mời mọi người uống trà.
+hsk7-1494|Mẹ mang từ quê lên một hũ tương ớt tự làm.
+hsk7-1496|Anh ta kiếm tiền bằng lừa dối, chuyện này chẳng vẻ vang chút nào.
+hsk7-1502|Sáng sớm, ánh mặt trời chiếu xuống mặt hồ, lấp lánh sáng.
+hsk7-1506|Xét đến cùng, cạnh tranh giữa các doanh nghiệp là cạnh tranh nhân tài.
+hsk7-1508|Chuyên gia quy nguyên nhân tai nạn cho lỗ hổng trong quản lý.
+hsk7-1510|Mời mọi người tóm tắt quan điểm chính của bài viết này thành ba ý.
+hsk7-1514|Quy cách của lô linh kiện này không đạt yêu cầu, đành phải trả lại toàn bộ.
+hsk7-1517|Kinh kịch là báu vật trong văn hóa truyền thống Trung Quốc.
+hsk7-1519|Cô ấy xếp hàng nửa tiếng trước quầy ngân hàng mới làm xong giao dịch.
+hsk7-1520|Sân bay mở riêng một lối đi nhanh cho những vị khách quý này.
+hsk7-1521|Hãy mang theo đồ quý giá bên mình, đừng để trong vali ký gửi.
+hsk7-1522|Tòa lâu đài này trước kia là nơi ở của một gia đình quý tộc.
+hsk7-1528|Sức mạnh quốc phòng của một nước liên quan đến sự an toàn của nhân dân.
+hsk7-1529|Anh ấy từ nhỏ theo ông nội học quốc họa, giỏi nhất là vẽ sơn thủy.
+hsk7-1530|Phía trên cổng lớn tòa án treo quốc huy trang nghiêm.
+hsk7-1535|Gặp tình huống khẩn cấp, anh ấy luôn đưa ra quyết định dứt khoát.
+hsk7-1539|Trong khảo sát lần này, hơn một nửa người được hỏi cho biết sẵn lòng thử sản phẩm mới.
+hsk7-1547|Nước máy tốt nhất nên lọc rồi hãy uống, như vậy lành mạnh hơn.
+hsk7-1556|Nhiều chuyên gia cho rằng cho trẻ tiếp xúc điện thoại quá sớm không có lợi cho sự phát triển.
+hsk7-1559|Kỳ nghỉ hè, cả nhà chúng tôi đi nghỉ ở một thành phố biển xinh đẹp.
+hsk7-1563|Bão qua đi, mặt biển dần trở lại yên bình.
+hsk7-1572|Nông dân diệt sâu bọ bằng phương pháp sinh học, giảm dùng thuốc trừ sâu.
+hsk7-1574|Cô ấy tính khá nhút nhát, trước mặt người lạ rất ít nói.
+hsk7-1577|Khi phóng viên hỏi đến vấn đề mấu chốt, người phát ngôn này luôn trả lời rất mập mờ.
+hsk7-1578|Người Trung Quốc thường bày tỏ tình cảm khá kín đáo, không quen nói thẳng ra.
+hsk7-1582|Mùa đông năm nay ở đây có một trận tuyết lớn hiếm thấy.
+hsk7-1583|Đằng sau mỗi tấm huy chương đều là mồ hôi vận động viên đổ xuống khi tập luyện.
+hsk7-1586|Họ cầm lấy vũ khí pháp luật, kiên quyết bảo vệ quyền lợi hợp pháp của mình.
+hsk7-1588|Anh ấy là người sành về đồ cổ, nhìn qua là biết thật giả.
+hsk7-1589|Ngày càng nhiều người trẻ gia nhập hàng ngũ tình nguyện viên.
+hsk7-1594|Con tàu hàng này đi trên biển hơn hai mươi ngày mới đến cảng.
+hsk7-1598|Cách nói này hoàn toàn không có căn cứ, mọi người đừng vội tin.
+hsk7-1599|Khách sạn này trang trí rất sang trọng, ở một đêm mất mấy nghìn tệ.
+hsk7-1615|Công trình này đã tốn rất nhiều nhân lực và vật lực.
+hsk7-1616|Làm thủ công một món đồ sứ như thế này rất tốn thời gian, ít nhất một tháng.
+hsk7-1633|Thầy hiệu trưởng mới đến đối xử hòa nhã, học sinh đều thích trò chuyện với thầy.
+hsk7-1634|Qua hòa giải của tòa án, hai bên cuối cùng đồng ý hòa giải, không kiện nữa.
+hsk7-1635|Gia đình ba thế hệ nhà họ sống cùng nhau, rất hòa thuận.
+hsk7-1637|Ông chủ tiệm này nói năng ôn hòa, không bao giờ to tiếng với khách.
+hsk7-1638|Trong ngôi chùa trên núi có hơn mười nhà sư sống.
+hsk7-1643|Nhà máy điện hạt nhân này cung cấp điện cho mấy thành phố xung quanh.
+hsk7-1653|Trang web công ty tối qua bị tin tặc tấn công, nhiều thông tin người dùng bị rò rỉ.
+hsk7-1657|Ê, sao bạn cũng ở đây? Lâu lắm rồi chúng ta không gặp!
+hsk7-1658|Nghe tin mẹ ốm, cô ấy chỉ hận không thể bay ngay về nhà.
+hsk7-1666|Đứa bé khóc mãi, mẹ đành lấy đồ chơi dỗ.
+hsk7-1677|Chính phủ ổn định giá cả thông qua điều tiết vĩ mô.
+hsk7-1678|Đứng trên Vạn Lý Trường Thành hùng vĩ, mọi người đều thấy vô cùng choáng ngợp.
+hsk7-1681|Anh ấy tức đến mức gào vào điện thoại, làm người bên cạnh giật mình.
+hsk7-1682|Mỗi bộ phận đều phải đào tạo lực lượng dự bị.
+hsk7-1686|Công ty mở nhà trẻ cho con em nhân viên, giúp họ không còn nỗi lo phía sau.
+hsk7-1688|Trong thời gian đại hội thể thao, nhân viên hậu cần lo việc ăn ở của mọi người.
+hsk7-1699|Từ xa vọng lại tiếng mẹ gọi con về nhà ăn cơm.
+hsk7-1703|Tổ chức bảo vệ môi trường kêu gọi mọi người giảm dùng túi ni lông.
+hsk7-1707|Bạn đừng nói bậy, việc này hoàn toàn không phải anh ấy làm.
+hsk7-1709|Vùng này có rất nhiều hồ, được gọi là "quê hương nghìn hồ".
+hsk7-1717|Một cơn gió thổi qua, cánh hoa hồng phấn rụng đầy đất.
+hsk7-1718|Chợ này chủ yếu bán buôn các loại hoa cỏ và cây cảnh bonsai.
+hsk7-1722|Ngôi trường này do một Hoa kiều cao tuổi quyên tiền xây dựng.
+hsk7-1723|Cô ấy là người gốc Hoa sinh ra ở Mỹ nhưng nói tiếng Trung rất lưu loát.
+hsk7-1725|Tin vừa công bố, dư luận xôn xao.
+hsk7-1730|Dùng quá nhiều phân hóa học lâu dài sẽ làm đất ngày càng xấu đi.
+hsk7-1735|Mỗi sáng cô ấy trang điểm mất nửa tiếng.
+hsk7-1736|Phát minh máy hơi nước là một thành tựu mang tính thời đại.
+hsk7-1742|Người dẫn chương trình đưa micro cho một khán giả bên dưới.
+hsk7-1747|Từ khi mang thai, cô ấy không uống cà phê nữa.
+hsk7-1756|Cảnh sát dựng lại diễn biến tai nạn qua hình ảnh camera giám sát.
+hsk7-1759|Sau nhiều lần đàm phán, cục diện căng thẳng cuối cùng đã dịu bớt.
+hsk7-1763|Phiền bạn đổi giúp tôi tờ một trăm tệ này thành tiền lẻ.
+hsk7-1765|Khi có mâu thuẫn, biết đặt mình vào vị trí người khác thì dễ hiểu đối phương.
+hsk7-1775|Lần đầu lên bục diễn thuyết, cậu ấy có vẻ hơi luống cuống.
+hsk7-1777|Bộ phim truyền hình này kể về cuộc sống của một vị hoàng hậu trong cung.
+hsk7-1778|Vị đại thần trong phim quỳ dưới đất, xin hoàng thượng thu hồi mệnh lệnh.
+hsk7-1780|Lúc hoàng hôn, nắng chiều nhuộm cả mặt biển thành màu vàng kim.
+hsk7-1781|Nghe thầy giải thích, cậu ấy mới vỡ lẽ, hóa ra mình hiểu sai.
+hsk7-1786|Một tháng không có người ở, trên bàn đã phủ một lớp bụi.
+hsk7-1787|Khi tổng vệ sinh, anh ấy lau sạch bong bụi trên giá sách.
+hsk7-1788|Một lần thất bại chẳng là gì, tuyệt đối đừng nản lòng.
+hsk7-1789|Tàu chuyển bánh, cô ấy đứng trên sân ga vẫy tay với chúng tôi.
+hsk7-1790|Cửa hiệu lâu đời này từng có lịch sử huy hoàng.
+hsk7-1800|Ông ấy vô cùng hối hận vì sự bốc đồng thời trẻ.
+hsk7-1802|Bộ phim khoa học viễn tưởng này kể về cách loài người tránh để Trái Đất bị hủy diệt.
+hsk7-1808|Ngoại trưởng hai nước đã hội đàm chính thức tại Bắc Kinh.
+hsk7-1811|Quan chức này bị kết án mười năm vì nhận hối lộ.
+hsk7-1814|Hôn nhân hạnh phúc cần cả hai bên cùng cố gắng vun đắp.
+hsk7-1815|Dầm một trận mưa to, khắp người anh ấy ướt sũng.
+hsk7-1819|Sau trận mưa lớn, nước sông trở nên rất đục.
+hsk7-1822|Anh ta không nghe khuyên, cứ muốn mạo hiểm, ngã bị thương cũng đáng đời.
+hsk7-1823|Tiền gửi không kỳ hạn tuy lãi thấp nhưng có thể rút bất cứ lúc nào.
+hsk7-1830|Nắng trưa gay gắt khiến người ta không mở nổi mắt.
+hsk7-1831|Đôi trẻ đang trong tình yêu nồng cháy.
+hsk7-1834|Ngọn lửa trong lò sưởi nhảy múa, trong nhà ấm áp.
+hsk7-1835|Thuốc súng là một trong bốn phát minh lớn của Trung Quốc cổ đại.
+hsk7-1838|Nhiều nước đang nghiên cứu phát hành tiền kỹ thuật số.
+hsk7-1848|Hồi mới học vẽ, anh ấy thường bị người khác chế giễu.
+hsk7-1849|Vào thời đó, rất nhiều người từng nếm mùi đói khát.
+hsk7-1850|Sau khi máy bay hạ cánh, hành khách lần lượt ra khỏi khoang.
+hsk7-1851|Chúng tôi để dành hai ngày linh động đề phòng kế hoạch thay đổi.
+hsk7-1852|Cậu bé này rất lanh lợi, dạy là biết ngay.
+hsk7-1853|Những tài liệu này là bí mật của công ty, không được tùy tiện cho người ngoài xem.
+hsk7-1854|Trước sự làm khó của phóng viên, cô ấy khéo léo hóa giải sự khó xử.
+hsk7-1859|Các nhà khoa học phát hiện bệnh này có liên quan đến một số gen.
+hsk7-1863|Giáo viên giỏi biết cách khơi dậy hứng thú học tập của học sinh.
+hsk7-1867|Câu chuyện thành công của anh ấy đã khích lệ nhiều người trẻ khởi nghiệp.
+hsk7-1871|Báo cáo này phân tích nguyên nhân và tác hại của ô nhiễm không khí.
+hsk7-1872|Phát hiện vấn đề phải giải quyết sớm, đừng đợi đến khi nghiêm trọng hơn.
+hsk7-1875|Linh vật của đại hội thể thao lần này là một chú gấu trúc đáng yêu.
+hsk7-1876|Các quan chức dự hội nghị lần này đều có cấp bậc khá cao.
+hsk7-1884|Những năm gần đây, dân số thành phố này tăng vọt.
+hsk7-1888|Nửa đêm anh ấy đau bụng dữ dội, đành đến bệnh viện cấp cứu.
+hsk7-1896|Anh ta ghen tị với thành tích của đồng nghiệp, hay nói xấu sau lưng.
+hsk7-1898|Những người lao động bình thường lặng lẽ cống hiến này mới là xương sống của dân tộc.
+hsk7-1912|Ở một số nơi, khi tặng quà người ta kiêng tặng đồng hồ.
+hsk7-1913|Trong thời gian uống thuốc bắc phải chú ý kiêng khem, đừng ăn đồ quá dầu mỡ.
+hsk7-1914|Ông lang kê cho anh ấy ba thang thuốc, bảo về nhà mỗi ngày sắc một thang.
+hsk7-1915|Nhiều dấu hiệu cho thấy kinh tế đang dần phục hồi.
+hsk7-1923|Con cái đều làm việc xa, hai ông bà ở nhà hơi cô quạnh.
+hsk7-1924|Chỉ còn một tháng nữa là thi, mọi người đều đang gấp rút ôn tập.
+hsk7-1925|Khí hậu toàn cầu nóng lên làm trầm trọng thêm hạn hán ở một số vùng.
+hsk7-1929|Cái gã này lười thật, ngày nào cũng ngủ đến trưa mới dậy.
+hsk7-1930|Trước Tết, nhà nhà đều bận dọn dẹp, dán câu đối.
+hsk7-1932|Gia cảnh cô ấy nghèo khó nhưng học hành rất chăm chỉ.
+hsk7-1941|Cậu ấy giả vờ không nghe thấy, tiếp tục cúi đầu chơi điện thoại.
+hsk7-1950|Theo phong tục địa phương, của hồi môn của cô dâu nhất định phải có chăn.
+hsk7-1951|Công ty này nắm giữ nhiều công nghệ mũi nhọn.
+hsk7-1954|Trong chiến dịch này, chủ lực quân địch bị tiêu diệt toàn bộ.
+hsk7-1956|Loại tre này rất dẻo dai, có thể dùng đan đồ nội thất.
+hsk7-1957|Nền giáo dục cơ sở tốt đã đặt nền tảng vững chắc cho tương lai của trẻ.
+hsk7-1960|Loại đá này rất cứng, dao thường không rạch nổi.
+hsk7-1963|Xây đường hầm xuyên núi này là nhiệm vụ vô cùng gian khổ.
+hsk7-1970|Cảnh sát lặng lẽ giám sát nhất cử nhất động của nghi phạm ở dưới lầu.
+hsk7-1971|Anh ta bị bỏ tù ba năm vì trộm cắp.
+hsk7-1977|Cô ấy chọn mấy quả vừa to vừa đỏ trong đống táo.
+hsk7-1979|Anh ấy tự kiểm điểm sai sót trong công việc của mình tại cuộc họp.
+hsk7-1985|Để tạo thuận lợi cho người dân, chính quyền đã đơn giản hóa thủ tục.
+hsk7-1987|Tuy điều kiện phòng học sơ sài nhưng bọn trẻ học rất nghiêm túc.
+hsk7-1988|Trung Quốc đại lục dùng chữ giản thể, Đài Loan và Hồng Kông dùng chữ phồn thể.
+hsk7-1989|Hãy giới thiệu vắn tắt nội dung chính của dự án này.
+hsk7-1991|Cô ấy có nhiều kiến giải độc đáo về vấn đề giáo dục.
+hsk7-1996|Anh ấy thấy việc nghĩa thì ra tay, bắt được tên cướp giật túi.
+hsk7-2000|Tuyến xe buýt này cứ mười phút có một chuyến, khoảng cách rất ngắn.
+hsk7-2002|Từ khi hai nước thiết lập quan hệ ngoại giao, giao lưu kinh tế ngày càng thường xuyên.
+hsk7-2004|Bảo tàng này do một kiến trúc sư nổi tiếng thiết kế.
+hsk7-2009|Một chiếc ô tô chạy qua, bắn bùn nước đầy người tôi.
+hsk7-2010|Chuyên gia dùng máy để giám định thật giả của bức tranh này.
+hsk7-2015|Người có tư tưởng cứng nhắc rất khó tiếp nhận cái mới.
+hsk7-2024|Màn đêm buông xuống, thành phố thắp sáng muôn nhà.
+hsk7-2025|Hai con đường này giao nhau ở phía bắc thành phố.
+hsk7-2032|Do chuyến bay bị hủy, hành khách đang thương lượng với hãng hàng không.
+hsk7-2038|Chậu hoa này không được tưới quá nhiều nước, ba ngày tưới một lần là đủ.
+hsk7-2040|Đứa bé này yếu đuối quá, đi vài bước đã kêu mệt.
+hsk7-2041|Loại thuốc viên con nhộng này mỗi ngày uống hai lần, mỗi lần một viên.
+hsk7-2050|Cô ấy ngồi một mình ở góc lớp, lặng lẽ đọc sách.
+hsk7-2051|Trong nhiều câu chuyện, cáo luôn là hình tượng xảo quyệt.
+hsk7-2055|Cho trứng và bột mì vào cùng nhau, dùng đũa khuấy đều.
+hsk7-2058|Doanh nghiệp phải nộp thuế đúng hạn theo pháp luật.
+hsk7-2063|Trận đấu này là cuộc đọ sức giữa hai đội mạnh.
+hsk7-2066|Một người có được giáo dưỡng hay không, nhìn thái độ nói chuyện là biết.
+hsk7-2067|Mọi tầng lớp trong xã hội đều quan tâm đến chính sách này.
+hsk7-2068|Cuốn tiểu thuyết này miêu tả xung đột giữa các giai cấp khác nhau.
+hsk7-2070|Hai cách thanh toán này đều được, ngài thấy cách nào tiện?
+hsk7-2075|Chế độ giáo dục nước ta đang từng bước hội nhập quốc tế.
+hsk7-2095|Phòng bệnh của bệnh viện này rộng rãi sạch sẽ, khiến người ta thấy dễ chịu.
+hsk7-2097|Tác phẩm này là kết tinh tâm huyết mười năm của ông ấy.
+hsk7-2103|Các bác sĩ dốc toàn lực cấp cứu, cuối cùng giúp bệnh nhân qua cơn nguy hiểm.
+hsk7-2107|Công ty không được tùy tiện sa thải nhân viên khi không có lý do chính đáng.
+hsk7-2109|Sinh viên trường y phải học giải phẫu để hiểu cấu tạo cơ thể người.
+hsk7-2110|Do thành viên ngày càng ít, ban nhạc này cuối cùng đã giải tán.
+hsk7-2111|Doanh nghiệp lớn này tan rã, chia thành mấy công ty nhỏ.
+hsk7-2118|Trong thời gian diễn ra sự kiện lớn, cảnh sát tăng cường cảnh giới.
+hsk7-2126|Nhờ phần mềm dịch, anh ấy đã hiểu email tiếng nước ngoài này.
+hsk7-2127|Kim loại này rất nhẹ, thường dùng để chế tạo linh kiện máy bay.
+hsk7-2139|Thời gian gấp rút, chúng ta phải hoàn thành nhiệm vụ trong hôm nay.
+hsk7-2143|Đầu tư có rủi ro, nhất định phải quyết định thận trọng.
+hsk7-2151|Trước hết phải hiểu nhu cầu của khách hàng, rồi từ đó cung cấp dịch vụ phù hợp.
+hsk7-2155|Nhờ làm việc xuất sắc, năm nay cô ấy được thăng chức trưởng phòng.
+hsk7-2156|Trước khi làm sữa đậu nành, phải ngâm đậu tương một đêm.
+hsk7-2159|Thân của loài cây này rất mảnh nhưng vô cùng chắc.
+hsk7-2171|Đứa trẻ ngạc nhiên phát hiện hạt giống đã nảy mầm.
+hsk7-2177|Thấy cậu ấy học được nhanh như vậy, thầy giáo rất ngạc nhiên.
+hsk7-2179|Ông ấy cần mẫn tận tụy ở vị trí này ba mươi năm.
+hsk7-2180|Cô ấy chi tiêu tính toán kỹ lưỡng, tháng nào cũng để dành được ít tiền.
+hsk7-2181|Cuốn sách này tập hợp tinh hoa tác phẩm của mấy bậc thầy.
+hsk7-2182|Công ty quyết định tinh giản bộ máy, nâng cao hiệu suất làm việc.
+hsk7-2187|Thiết bị này có thể đo chính xác trọng lượng của vật.
+hsk7-2190|Anh ấy thông thạo ba ngoại ngữ, thường làm phiên dịch cho công ty.
+hsk7-2191|Cô ấy chuẩn bị kỹ lưỡng một bàn thức ăn để mừng sinh nhật bố.
+hsk7-2194|Bánh ngọt của tiệm này nhỏ xinh tinh tế, rất hợp để làm quà.
+hsk7-2197|Dịp Quốc khánh, các khu du lịch lớn đều đông nghịt người.
+hsk7-2200|Nhận cuộc gọi lạ phải nâng cao cảnh giác, coi chừng bị lừa.
+hsk7-2203|Sức hút của thể thao thi đấu là không ngừng thách thức giới hạn của con người.
+hsk7-2212|Lúc kéo cờ, các đội viên thiếu niên đều chào quốc kỳ.
+hsk7-2215|Anh ấy làm việc rất tận tụy, thường là người cuối cùng rời văn phòng.
+hsk7-2216|Cho phép tôi bày tỏ lòng kính trọng cao cả tới toàn thể nhân viên y tế.
+hsk7-2217|Ông trưởng thôn già làm việc công bằng, cả làng đều kính trọng ông.
+hsk7-2220|Thư pháp của ông ấy đã đạt đến cảnh giới rất cao.
+hsk7-2229|Loại đồ uống này tuy ngon nhưng hàm lượng cồn không thấp.
+hsk7-2231|Khi được xe cứu thương đưa đến bệnh viện, anh ấy đã hôn mê.
+hsk7-2232|Chính phủ phát vật tư cứu trợ cho người dân vùng thiên tai.
+hsk7-2237|Trẻ học tiểu học thường nhập học gần nhà, không phải đi xa.
+hsk7-2241|Sau khi tốt nghiệp, anh ấy làm việc ở một doanh nghiệp vốn nước ngoài.
+hsk7-2243|Cậu tôi là bác sĩ, làm ở bệnh viện lớn trên tỉnh.
+hsk7-2245|Lần đầu đến nhà bạn gái, anh ấy có vẻ hơi gò bó.
+hsk7-2253|Phỏng vấn trượt, anh ấy chán nản mấy ngày liền.
+hsk7-2257|Trận đấu này cả thế giới dõi theo, toàn cầu có hàng trăm triệu người xem trực tiếp.
+hsk7-2271|Được biết, tuyến đường sắt cao tốc này sẽ hoàn thành và thông xe vào cuối năm sau.
+hsk7-2275|Học sinh tập trung chăm chú nghe thầy giảng các bước thí nghiệm.
+hsk7-2284|Sự kiện này khiến ý thức bảo vệ môi trường của nhiều người bắt đầu thức tỉnh.
+hsk7-2286|Anh ấy một lòng làm việc, dường như hoàn toàn cách biệt với các hoạt động giải trí.
+hsk7-2288|Đứa trẻ này tính bướng bỉnh, ngã cũng không chịu khóc.
+hsk7-2294|Rắc đều gia vị thì thịt nướng ra mới ngon.
+hsk7-2295|Quân tử kết giao nhạt như nước, bạn bè thật sự không cần ngày nào cũng liên lạc.
+hsk7-2297|Cô gái trong ảnh dáng vẻ xinh xắn, cười lên rất ngọt.
+hsk7-2302|Văn phòng phẩm của cửa hàng này đều in hình hoạt hình dễ thương.
+hsk7-2303|Mấy người trẻ chung vốn mở một công ty mạng.
+hsk7-2306|Cậu ta bị nhà trường đuổi học vì nhiều lần vi phạm nội quy.
+hsk7-2312|Đứng trên đỉnh núi, trước mắt là khoảng không bao la, khiến lòng người thư thái.
+hsk7-2313|Cô ấy tính cởi mở, nói chuyện được với tất cả mọi người.
+hsk7-2315|Tốt nghiệp đại học nghĩa là mở ra một giai đoạn mới của cuộc đời.
+hsk7-2318|Công ty đang tích cực khai thác thị trường nước ngoài.
+hsk7-2321|Để mua nhà, họ cố gắng giảm chi tiêu hằng ngày.
+hsk7-2324|Trên báo đăng một thông báo tìm người thân thất lạc.
+hsk7-2325|Đây là ấn phẩm phổ biến khoa học dành cho học sinh trung học.
+hsk7-2327|Đội địa chất thăm dò được nguồn dầu mỏ dồi dào ở vùng này.
+hsk7-2330|Để làm đường, làng đã chặt mấy cây cổ thụ.
+hsk7-2338|Anh ấy là người hào phóng, thường giúp bạn bè gặp khó khăn.
+hsk7-2344|Khi chọn việc, điều đầu tiên anh ấy cân nhắc là cơ hội phát triển nghề nghiệp.
+hsk7-2346|Trời tối, các đội viên lạc nhau đều tụ về phía trại.
+hsk7-2351|Anh ấy đi không cẩn thận, va đầu gối vào góc bàn.
+hsk7-2354|Bán rẻ bạn bè vì chút tiền, thật đáng buồn.
+hsk7-2359|Thu nhập từ công việc làm thêm này khá đáng kể.
+hsk7-2361|Cơm mẹ nấu vừa ngon miệng vừa bổ dưỡng.
+hsk7-2363|Những kẻ lừa đảo này chuyên lừa tiền người già, thật đáng ghét.
+hsk7-2369|Anh ấy tức đến muốn đập bàn nhưng vẫn kiềm chế được.
+hsk7-2377|Chú chó nhỏ nằm bò dưới đất, gặm khúc xương một cách ngon lành.
+hsk7-2378|Mưa suốt đêm, các ổ gà trên đường đọng đầy nước.
+hsk7-2382|Chỉ mơ mộng mà không hành động thì ước mơ mãi mãi không thành.
+hsk7-2383|Nghỉ hưu không có việc gì làm, ông ấy thấy cuộc sống rất trống rỗng.
+hsk7-2384|Cô ấy không dám xem phim kinh dị một mình.
+hsk7-2385|Người đó gọi điện đe dọa cô ấy, cô ấy lập tức báo cảnh sát.
+hsk7-2389|Anh ấy tranh thủ giờ nghỉ trưa đọc xong nửa cuốn tiểu thuyết.
+hsk7-2399|Sáng tối mỗi ngày đánh răng mới giữ được răng miệng khỏe mạnh.
+hsk7-2401|Thấy món ngon trên bàn, đứa bé thèm đến chảy nước miếng.
+hsk7-2402|Món này vị hơi ngọt, khá hợp với người miền Nam.
+hsk7-2404|Cô ấy nói giọng đặc sệt Tứ Xuyên.
+hsk7-2411|Nội dung môn này hơi khô khan, nhưng thầy giảng rất sinh động.
+hsk7-2412|Cô ấy trốn một mình trong phòng khóc thút thít.
+hsk7-2415|Trước đây ở bến tàu có nhiều phu khuân vác sống bằng nghề vác hàng.
+hsk7-2428|Bà cụ xách một chiếc làn tre ra chợ mua rau.
+hsk7-2440|Bà hái ngoài ruộng về đầy một sọt cà chua.
+hsk7-2444|Học kỳ này cậu ấy trốn học quá nhiều, bị trường cảnh cáo.
+hsk7-2445|Chiếc áo này đắt quá, hơn nữa màu tôi cũng không thích.
+hsk7-2448|Hai bên đã thống nhất về khung hợp tác cơ bản.
+hsk7-2450|Do nguyên liệu tăng giá, năm nay công ty bị lỗ.
+hsk7-2451|Bảo tàng này sưu tầm hàng nghìn mẫu vật côn trùng.
+hsk7-2457|Tế bào ung thư đã lan rộng, điều trị rất khó khăn.
+hsk7-2464|Lái xe gần bệnh viện, xin đừng bấm còi.
+hsk7-2466|Nến cháy hết, để lại một lớp sáp trên bàn.
+hsk7-2473|Lai lịch của miếng ngọc cổ này đến nay vẫn là một bí ẩn.
+hsk7-2477|Cô ấy đứng bên đường, vẫy một chiếc taxi ra sân bay.
+hsk7-2479|Tại cuộc họp, thị trưởng phác họa bức tranh phát triển mười năm tới của thành phố.
+hsk7-2483|Người lười biếng rất khó thành công.
+hsk7-2488|Điện thoại của anh ấy rơi xuống sông, khó khăn lắm mới vớt lên được.
+hsk7-2491|Cây cầu này xây rất vững chắc, trải qua mấy trận động đất vẫn không sao.
+hsk7-2494|Ngày nào mẹ cũng cằn nhằn bảo tôi đi ngủ sớm.
+hsk7-2498|Dây điện của tòa nhà này đã xuống cấp, tiềm ẩn nguy cơ mất an toàn.
+hsk7-2503|Mỗi kỳ nghỉ hè, tôi đều về quê bà ngoại ở một tháng.
+hsk7-2506|Chỉ cần bạn cần, tôi rất sẵn lòng giúp.
+hsk7-2514|Từ lần cãi nhau trước, thái độ của cô ấy với tôi luôn rất lạnh nhạt.
+hsk7-2516|Sát thủ trong phim lạnh lùng đến đáng sợ.
+hsk7-2517|Anh ta đối xử với cấp dưới lạnh lùng vô tình, ai cũng sợ.
+hsk7-2518|Cô ấy thấy mình bị mọi người bỏ rơi trong buổi tiệc nên rất không vui.
+hsk7-2523|Nghe tin này, anh ấy ngẩn ra hồi lâu mới nói nên lời.
+hsk7-2530|Lần phóng thành công này là một cột mốc trong lịch sử hàng không vũ trụ Trung Quốc.
+hsk7-2531|Tôi chào anh ta nhưng anh ta chẳng thèm để ý đến tôi.
+hsk7-2532|Đừng để tâm những lời đàm tiếu đó, làm tốt việc của mình là được.
+hsk7-2536|Cha mẹ chăm con không phải là điều đương nhiên, chúng ta nên biết ơn.
+hsk7-2538|Rõ ràng anh ta đến muộn, lại còn hùng hồn nói là do tắc đường.
+hsk7-2541|Bài báo này cố gắng phản ánh diễn biến sự việc một cách khách quan, chân thực.
+hsk7-2543|Chúng tôi phấn đấu hoàn thành công trình này trước cuối năm.
+hsk7-2546|Trường đại học này xưa nay coi trọng năng lực thực hành của sinh viên.
+hsk7-2548|Hai lập phương bằng tám, đây là bài toán rất đơn giản.
+hsk7-2550|Anh ấy lập công trong chống lụt cứu nạn, được cấp trên biểu dương.
+hsk7-2551|Để giảm tắc đường, thành phố mới xây một cây cầu vượt.
+hsk7-2552|Bộ phim này là phim 3D, khi xem cần đeo kính đặc biệt.
+hsk7-2553|Doanh nghiệp này đứng vững ở thị trường địa phương rồi từng bước phát triển ra cả nước.
+hsk7-2555|Trước khi quyết định phải cân nhắc lợi hại.
+hsk7-2557|Cô ấy làm việc rất nhanh gọn, loáng cái đã dọn sạch nhà.
+hsk7-2561|Một doanh nghiệp phá sản có thể gây ra hàng loạt phản ứng dây chuyền.
+hsk7-2567|Trước thềm năm mới, trường tổ chức một đêm liên hoan thầy trò.
+hsk7-2570|Ông ấy làm quan hai mươi năm, luôn thanh liêm trong sạch.
+hsk7-2577|Lấy tiền của người ta không trả, lương tâm anh ta có yên được không?
+hsk7-2585|Do sai sót của chúng tôi đã gây bất tiện cho quý khách, kính mong thông cảm.
+hsk7-2596|Thầy giáo nêu nhiều ví dụ trên lớp để giải thích đạo lý này.
+hsk7-2611|Cảm hứng của bài hát này đến từ cuộc sống bên bờ biển thời thơ ấu của anh ấy.
+hsk7-2612|Anh ấy cho rằng âm nhạc là linh hồn của một dân tộc.
+hsk7-2623|Thầy giảng hai lần, tôi mới thật sự hiểu ý của bài văn này.
+hsk7-2627|Mất hộ chiếu, anh ấy lập tức đến lãnh sự quán xin giấy tờ tạm thời.
+hsk7-2628|Không quốc gia nào cho phép nước khác xâm phạm lãnh thổ của mình.
+hsk7-2631|Nhân lúc mọi người không để ý, anh ấy lẳng lặng chuồn khỏi hội trường.
+hsk7-2633|Mỗi sáng tôi đều dành mười phút lướt tin tức.
+hsk7-2635|Ngày tốt nghiệp, mọi người đều lưu luyến mái trường đã gắn bó bốn năm.
+hsk7-2637|Trời mưa đường trơn, khi đi phải để ý hơn.
+hsk7-2640|Chú chó hoang này sống đầu đường rất lâu, cuối cùng được người tốt nhận nuôi.
+hsk7-2643|Tên lưu manh đó quấy rối hành khách trên xe, bị cảnh sát đưa đi ngay tại chỗ.
+hsk7-2653|Chiều tối nào anh ấy cũng dắt chó đi dạo một vòng trong khu dân cư.
+hsk7-2658|Nhà trường tổ chức lễ khai giảng long trọng cho tân sinh viên.
+hsk7-2659|Chính phủ ban hành quy định mới, ngăn số ít doanh nghiệp độc quyền thị trường.
+hsk7-2661|Sáng sớm, cả thành phố núi bao trùm trong sương mù dày đặc.
+hsk7-2662|Mẹ ôm chặt đứa con hoảng sợ, khẽ an ủi.
+hsk7-2664|Gió thu thổi qua bờ hồ, bông lau khắp đất bay lên như tuyết.
+hsk7-2665|Sau khi sửa lại nhà bếp, chúng tôi thay bếp mới.
+hsk7-2681|Khung cửa sổ này làm bằng nhôm, vừa nhẹ vừa khó gỉ.
+hsk7-2684|Ký hợp đồng rồi thì hai bên phải thực hiện nghĩa vụ của mình theo thỏa thuận.
+hsk7-2696|Đường nét dãy núi xa hiện lên rất rõ trong ráng chiều.
+hsk7-2697|Hai anh em thay phiên nhau chăm mẹ ốm.
+hsk7-2698|Xe đi được nửa đường, một chiếc lốp bỗng bị xì hơi.
+hsk7-2702|Giá sách hơi lung lay, tôi lấy tua vít vặn chặt ốc vít.
+hsk7-2703|Anh ấy cởi trần khuân gạch dưới nắng gắt, lưng cháy đỏ.
+hsk7-2705|Dịp Quốc khánh, du khách đến tham quan Cố Cung nườm nượp không dứt.
+hsk7-2711|Sau khi khám, bác sĩ xác nhận mặt anh ấy bị liệt là do dây thần kinh tổn thương.
+hsk7-2714|Đứng trong gió lạnh một tiếng, ngón tay tôi tê cóng cả.
+hsk7-2715|Trước ca mổ, bác sĩ gây tê cục bộ cho bệnh nhân.
+hsk7-2717|Anh ấy làm việc cẩu thả quá, trong báo cáo sai mấy số liệu.
+hsk7-2723|Quân địch mai phục nhiều binh lính ở hai bên thung lũng.
+hsk7-2724|Sau vụ sạt lở núi, cả ngôi làng bị đất vùi lấp.
+hsk7-2726|Anh ấy sải bước vào phòng họp, trên mặt nở nụ cười tự tin.
+hsk7-2729|Y tá vừa xem đồng hồ vừa đo mạch cho bệnh nhân.
+hsk7-2731|Việc đã xảy ra rồi, oán trách nhau cũng vô ích.
+hsk7-2735|Đám cháy lan nhanh, chẳng mấy chốc đã cháy đến đỉnh núi.
+hsk7-2739|Anh ấy bị bệnh dạ dày mãn tính, ăn uống phải hết sức cẩn thận.
+hsk7-2743|Trước câu hỏi bất ngờ, anh ấy ngơ ngác, không biết trả lời thế nào.
+hsk7-2747|Sau một trận mưa xuân, hoa màu ngoài đồng càng tươi tốt.
+hsk7-2748|Có kẻ mạo danh nhân viên ngân hàng, gọi điện lừa lấy tiền tiết kiệm của người già.
+hsk7-2749|Nếu lời tôi vừa nói mạo phạm ngài, xin ngài lượng thứ.
+hsk7-2761|Hễ giận là anh ấy nhíu mày, không nói một câu.
+hsk7-2763|Để giảm ô nhiễm, nhiều nhà máy không còn đốt than nữa.
+hsk7-2767|Bộ nội thất này vừa đẹp vừa thiết thực, rất được giới trẻ ưa chuộng.
+hsk7-2770|Họ kết hôn ba mươi năm, luôn sống hạnh phúc viên mãn.
+hsk7-2771|Trong rừng sớm mai vang lên tiếng chim hót tuyệt diệu.
+hsk7-2782|Những mầm mống xấu phải được ngăn chặn kịp thời từ khi mới manh nha.
+hsk7-2784|Ánh trăng mờ ảo, ngọn đồi phía xa chỉ còn là cái bóng lờ mờ.
+hsk7-2788|Anh ấy tìm mọi cách bù đắp sai sót trong công việc của mình.
+hsk7-2789|Đừng để những quảng cáo phóng đại này mê hoặc, trước khi mua hãy so sánh nhiều.
+hsk7-2797|Đêm Tết Nguyên tiêu, công viên treo đầy đèn lồng viết câu đố.
+hsk7-2801|Mật độ dân số của thành phố này rất cao, áp lực giao thông rất lớn.
+hsk7-2802|Bánh quy ăn không hết phải đậy kín, không thì sẽ nhanh bị ỉu.
+hsk7-2805|Vườn hoa nở rộ, thu hút rất nhiều ong mật.
+hsk7-2807|Ruột chăn này là bông Tân Cương, vừa mềm vừa ấm.
+hsk7-2811|Tiêm vắc-xin xong, cơ thể sẽ có miễn dịch với loại vi-rút này.
+hsk7-2820|Cô ấy kiên trì chạy bộ mỗi ngày, dáng người ngày càng thon thả.
+hsk7-2822|Công ty này nhắm mục tiêu vào người tiêu dùng trẻ.
+hsk7-2823|Đứng trước biển cả, con người thấy mình thật nhỏ bé.
+hsk7-2832|Con mèo này nhanh nhẹn, nhảy phắt một cái lên mái nhà.
+hsk7-2833|Nhà báo giỏi phải có khả năng quan sát nhạy bén.
+hsk7-2834|Nơi đây bốn mùa hoa nở, là thành phố hoa đúng như tên gọi.
+hsk7-2840|Kỳ nghỉ đông, tôi đọc xong mấy bộ danh tác cổ điển Trung Quốc.
+hsk7-2843|Khi tình hình chưa rõ, chờ một chút là cách làm khá sáng suốt.
+hsk7-2845|Vị bác sĩ đó đã cứu mạng bố tôi, cả nhà tôi vô cùng cảm kích.
+hsk7-2846|Tiểu hành tinh mới phát hiện này được đặt theo tên một nhà khoa học.
+hsk7-2848|Mới vào công ty, nhiều việc phải tự mình mày mò dần.
+hsk7-2849|Nhóm mới thành lập còn cần thời gian để ăn khớp với nhau.
+hsk7-2853|Để dự thi, anh ấy trải qua một tháng huấn luyện cực kỳ khắc nghiệt.
+hsk7-2854|Trong đêm hội, một nhà ảo thuật biểu diễn những màn ảo thuật đặc sắc.
+hsk7-2867|Hai nước mong tìm cách giải quyết tranh chấp hòa bình qua đối thoại.
+hsk7-2869|Nhà anh ấy nhận thầu hai mươi mẫu đất, trồng toàn lúa nước.
+hsk7-2877|Anh ấy tận mắt chứng kiến toàn bộ vụ tai nạn xe này.
+hsk7-2878|Xem mục lục trước là biết cuốn sách này nói về những gì.
+hsk7-2880|Loại sữa tắm này mùi nhẹ, hợp với người da nhạy cảm.
+hsk7-2887|Nhà hàng này chuyên cung cấp món halal cho khách Hồi giáo.
+hsk7-2888|Thịt kho tàu là món tủ của bố tôi, lần nào làm cũng hết sạch.
+hsk7-2891|Bình thường anh ấy ít khi muộn, sao hôm nay vẫn chưa đến, thật khó hiểu.
+hsk7-2903|Điểm khó của bài này là mấy cấu trúc ngữ pháp dễ nhầm lẫn.
+hsk7-2904|Hóa ra anh ấy từng sống ở Trung Quốc mười năm, thảo nào nói tiếng Trung giỏi thế.
+hsk7-2919|Bài thơ này trông đơn giản nhưng thật ra nội hàm rất phong phú.
+hsk7-2921|Nhà báo này mất nửa năm điều tra nội tình của vụ việc.
+hsk7-2924|Món này cá làm rất mềm, vào miệng là tan.
+hsk7-2927|Năng lượng mặt trời là nguồn năng lượng sạch có thể tái tạo.
+hsk7-2931|Công ty dự định tổ chức đại hội cổ đông thường niên vào tháng sau.
+hsk7-2932|Đại diện hai bên đang soạn các điều khoản cụ thể của thỏa thuận hợp tác.
+hsk7-2949|Bà cười, véo nhẹ khuôn mặt bụ bẫm của cháu trai.
+hsk7-2950|Cô ấy vắt khô khăn ướt rồi treo ra ban công.
+hsk7-2951|Nước dưới 0 độ sẽ đông thành băng.
+hsk7-2954|Cô ấy thà kiếm ít tiền hơn cũng muốn ở bên con nhiều hơn.
+hsk7-2957|Hiệp hai thay hai cầu thủ, cuối cùng họ đã xoay chuyển thế bị động.
+hsk7-2961|Rằm tháng Tám âm lịch là Tết Trung thu, nhà nào cũng ăn bánh trung thu.
+hsk7-2964|Từ nhỏ anh ấy đã rất hứng thú với lịch sử.
+hsk7-2969|Cuốn tiểu thuyết này kể về một người nô lệ đấu tranh giành tự do.
+hsk7-2972|Hàng xóm phát hiện có người ngược đãi chó con, lập tức báo cảnh sát.
+hsk7-2973|Phiền bạn nhích xe lên một chút, chắn đường tôi rồi.
+hsk7-2975|Ồ, hóa ra bạn cũng tốt nghiệp trường đại học này à!
+hsk7-2976|Hai người đàn ông bị cảnh sát tạm giữ vì đánh người giữa phố.
+hsk7-2977|Anh ấy say sóng dữ lắm, nôn suốt dọc đường.
+hsk7-2982|Hồi mới chuyển trường, cậu ấy luôn thấy bị các bạn xa lánh.
+hsk7-2983|Vì đêm hội năm mới, ngày nào tan học các bạn cũng tập tiết mục.
+hsk7-2984|Trước khi phỏng vấn, anh ấy đi đi lại lại trước cửa công ty rất lâu mới lấy can đảm bước vào.
+hsk7-2986|Họa sĩ này không thuộc trường phái nào, phong cách rất độc đáo.
+hsk7-2987|Công ty cử anh ấy sang chi nhánh nước ngoài làm việc hai năm.
+hsk7-2995|Dự án này quy mô đồ sộ, cần chính phủ và doanh nghiệp cùng đầu tư.
+hsk7-2998|Không thể vì thú cưng bị ốm mà vứt bỏ nó.
+hsk7-3003|Rót bia nhanh quá, trong cốc toàn là bọt.
+hsk7-3009|Khi điền bảng, cần ghi họ tên và nơi làm việc của vợ hoặc chồng.
+hsk7-3013|Bài bình luận này chỉ trích gay gắt hiện tượng thu phí bừa bãi.
+hsk7-3025|Chúng ta phải nhìn thông tin trên mạng bằng con mắt phê phán.
+hsk7-3030|Lái xe mấy tiếng, anh ấy thấy hơi mệt nên nghỉ ở trạm dừng một lát.
+hsk7-3036|Ăn nhiều ngũ cốc thô có lợi cho sức khỏe, ví dụ như ngô và yến mạch.
+hsk7-3040|Chúng ta không nên có định kiến với người nơi khác.
+hsk7-3041|Hôm nay tôi cố tình dậy sớm, thế mà lại gặp đúng lúc tắc đường.
+hsk7-3048|Anh ta bỏ lại vợ con, một mình ra nước ngoài.
+hsk7-3049|Những người trẻ này nỗ lực phấn đấu ở thành phố lớn, mong thực hiện ước mơ của mình.
+hsk7-3053|Dạo này anh ấy đau đầu ngày càng thường xuyên, nên đi viện kiểm tra.
+hsk7-3055|Chúng tôi nếm thử đủ loại món vặt địa phương ở chợ đêm.
+hsk7-3056|Nhà trường không chỉ coi trọng thành tích mà còn coi trọng phẩm hạnh của học sinh.
+hsk7-3058|Đứa trẻ này hạnh kiểm đoan chính, hàng xóm đều rất quý.
+hsk7-3062|Sáng nào ông nội cũng đến trung tâm sinh hoạt cộng đồng chơi bóng bàn.
+hsk7-3067|Nhà thiết kế vẽ trước một bản mặt bằng căn nhà cho chúng tôi xem.
+hsk7-3079|Cuốn tiểu thuyết này khá được độc giả trẻ yêu thích.
+hsk7-3080|Vừa được nghỉ, bọn trẻ đã nóng lòng chạy ra biển chơi.
+hsk7-3081|Hồi trẻ, nhà văn này từng bị bức hại vì đăng bài viết.
+hsk7-3089|Hiệu trưởng mới rất quyết đoán, nhậm chức không lâu đã tiến hành loạt cải cách.
+hsk7-3100|Ngôi nhà cũ bỏ trống nhiều năm, trong sân trông thật thê lương.
+hsk7-3109|Bác sĩ đều nói anh ấy sống sót được quả là một kỳ tích.
+hsk7-3111|Công ty không được phân biệt giới tính khi tuyển dụng.
+hsk7-3116|Trong lễ khai mạc đại hội thể thao, cờ các nước tung bay trên không.
+hsk7-3117|Nhân vật chính trong tiểu thuyết từ một kẻ ăn mày trở thành phú thương.
+hsk7-3120|Anh ta không những không xin lỗi mà còn quay lại chửi người, thật là vô lý!
+hsk7-3122|Ông nội là người thầy vỡ lòng về thư pháp của tôi.
+hsk7-3123|Thất bại lần này cho chúng ta một bài học quan trọng: làm việc không được nóng vội.
+hsk7-3125|Thư ký đang soạn bài phát biểu cho giám đốc.
+hsk7-3127|Lúc đầu tôi không thích công việc này, về sau mới dần yêu nó.
+hsk7-3128|Tàu hỏa xuyên qua dãy núi nhấp nhô, chạy về phía tây.
+hsk7-3137|Cây cầu lớn này thiết kế rất có khí thế, bắc ngang cả vịnh.
+hsk7-3138|Nhìn từ xa, thác nước này khí thế hùng vĩ, vô cùng ngoạn mục.
+hsk7-3141|Cô ấy cử chỉ tao nhã, nói năng dịu dàng, rất có khí chất.
+hsk7-3143|Cho đến nay vẫn chưa ai phá được kỷ lục anh ấy lập nên.
+hsk7-3146|Trường mới mua một lô dụng cụ thể thao cho học sinh dùng ngoài giờ.
+hsk7-3148|Anh ấy véo cánh tay mình một cái để chắc rằng không phải đang mơ.
+hsk7-3150|Cô ấy kẹp tóc bằng một chiếc kẹp hình con bướm.
+hsk7-3151|Đại diện hai công ty đang bàn chuyện hợp tác trong phòng họp.
+hsk7-3152|Món này mặn nhạt vừa vặn, mọi người đều rất thích ăn.
+hsk7-3154|Tôi đang định gọi cho anh ấy thì vừa hay anh ấy đến.
+hsk7-3157|Để chữa bệnh cho con, cha mẹ tìm đủ mọi cách gom tiền thuốc thang.
+hsk7-3162|Cha mẹ không thể việc gì cũng chiều con, lúc cần từ chối thì phải từ chối.
+hsk7-3163|Việc này liên lụy đến mấy phòng ban, xử lý rất phiền phức.
+hsk7-3167|Bên ta cử hai cầu thủ chuyên kìm chân chủ lực của đối phương.
+hsk7-3169|Vị giáo sư già này học vấn uyên thâm nhưng đối với mọi người luôn khiêm nhường.
+hsk7-3173|Vì độc lập của đất nước, vô số liệt sĩ đã lớp lớp tiến lên, anh dũng chiến đấu.
+hsk7-3188|Kỳ nghỉ hè, chúng tôi học được lặn ở biển.
+hsk7-3190|Lời nói và việc làm của cha mẹ ảnh hưởng âm thầm đến con cái.
+hsk7-3191|Cộng đồng quốc tế lên án mạnh mẽ vụ tấn công khủng bố lần này.
+hsk7-3197|Chàng trai này mang bầu nhiệt huyết đến vùng biên làm thầy giáo.
+hsk7-3201|Anh ta phớt lờ sự phản đối của chủ nhà, cưỡng ép xông vào nhà.
+hsk7-3204|Quy định mới bắt buộc mọi xe phải lắp camera hành trình.
+hsk7-3213|Học ngoại ngữ thật ra có bí quyết, mấu chốt là kiên trì mỗi ngày.
+hsk7-3214|Anh ấy vắt chân ngồi trên sô pha, vừa ăn vặt vừa xem tivi.
+hsk7-3219|Vật liệu này nhẹ và bền, rất hợp làm đồ dùng ngoài trời.
+hsk7-3222|Hành động quên mình cứu người của anh ấy khiến ai cũng vô cùng khâm phục.
+hsk7-3224|Nhà tưởng niệm này ghi lại tội ác mà quân xâm lược gây ra năm xưa.
+hsk7-3229|Dịp Tết, chúng tôi phải đến chúc Tết mấy nhà họ hàng.
+hsk7-3231|Hai người bạn cũ vừa gặp đã thân thiết ôm chầm lấy nhau.
+hsk7-3232|Tuy không phải mẹ ruột nhưng cô ấy thương đứa bé như con mình.
+hsk7-3237|Người nông dân cần cù chưa sáng đã ra đồng làm việc.
+hsk7-3240|Đêm hè, ếch bên bờ ao kêu không ngớt.
+hsk7-3248|Ngọn tháp cổ này đã nghiêng mấy độ nhưng mấy trăm năm nay vẫn không đổ.
+hsk7-3249|Tuyết rơi xong, công nhân vệ sinh dọn tuyết trên đường ngay trong đêm.
+hsk7-3258|Bộ phim này kể chuyện một nhân viên tình báo hoạt động trong lòng địch.
+hsk7-3267|Trước đám cưới một tháng, họ đã gửi thiệp mời cho bạn bè người thân.
+hsk7-3268|Anh ấy nhận được thiệp cưới do bạn học cũ gửi đến.
+hsk7-3272|Vùng này là vùng đồi, thích hợp trồng chè và cây ăn quả.
+hsk7-3281|Con đường núi này rất quanh co, lái xe nhất định phải cẩn thận.
+hsk7-3283|Nhà ngoại giao đó bị trục xuất vì hoạt động gián điệp.
+hsk7-3284|Trước đủ loại áp lực, cô ấy trước sau không khuất phục.
+hsk7-3288|Chính phủ quyết định cấm mọi xưởng nhỏ không có giấy phép kinh doanh.
+hsk7-3294|Năm ba mươi tuổi, anh ấy cưới một cô gái cùng làng.
+hsk7-3299|Những khoản đầu tư gọi là lợi nhuận cao này thật ra đều là cái bẫy của kẻ lừa đảo.
+hsk7-3302|Ông ấy là người có uy tín hàng đầu lĩnh vực này, ý kiến rất có trọng lượng.
+hsk7-3307|Là lãnh đạo, xem xét vấn đề phải xuất phát từ toàn cục.
+hsk7-3308|Chỉ còn một tuần là thi đấu, mọi người đều dốc toàn lực tập luyện.
+hsk7-3313|Mẫu điện thoại này là sản phẩm chủ lực của công ty, doanh số luôn dẫn đầu xa.
+hsk7-3317|Nước lớn làm vỡ một đoạn đê, dân làng gấp rút sửa ngay trong đêm.
+hsk7-3319|Anh ấy vắng mặt trong cuộc họp hôm nay vì bị ốm.
+hsk7-3320|Giờ cất cánh chính xác của máy bay vẫn chưa được thông báo.
+hsk7-3321|Tôi tin chắc những gì anh ấy nói đều là sự thật.
+hsk7-3326|Các bạn nói nhỏ thôi, đừng la nữa, con vừa mới ngủ.
+hsk7-3327|Sau mấy vòng đàm phán, cả hai bên đều có sự nhượng bộ nhất định.
+hsk7-3329|Lỗi lầm anh ta gây ra không thể tha thứ.
+hsk7-3330|Có người tung tin đồn trên mạng, gây rối trật tự xã hội.
+hsk7-3340|Đối xử với tù binh như vậy là cực kỳ vô nhân đạo.
+hsk7-3341|Nhân cách của mỗi người đều phải được tôn trọng.
+hsk7-3348|Gần đây nhân sự công ty biến động lớn, thay mấy trưởng phòng.
+hsk7-3350|Điều tra cho thấy vụ cháy này là do con người gây ra.
+hsk7-3353|Cuốn tiểu thuyết này bóc trần sâu sắc sự phức tạp của nhân tính.
+hsk7-3358|Vị vua già rất nhân từ với dân, được nhân dân yêu mến.
+hsk7-3365|Hội đồng quản trị bổ nhiệm bà ấy làm tổng giám đốc mới của công ty.
+hsk7-3368|Sách thư viện có thể mượn tùy ý nhưng phải trả đúng hạn.
+hsk7-3371|Lịch tuần này của tổng giám đốc kín đặc, rất khó thu xếp thời gian.
+hsk7-3375|Những năm này, diện mạo quê hương đổi thay từng ngày.
+hsk7-3376|Cùng với sự phát triển kinh tế, mức sống của người dân ngày càng nâng cao.
+hsk7-3378|Được làm việc cùng ngài, tôi cảm thấy rất vinh hạnh.
+hsk7-3382|Nhà thi đấu này chứa được hai mươi nghìn khán giả.
+hsk7-3383|Chúng ta tuyệt đối không thể dung thứ hành vi bắt nạt kẻ yếu này.
+hsk7-3386|Cho muối vào nước nóng, một lúc là tan.
+hsk7-3388|Mấy người phòng ký túc xá chúng tôi rất hòa hợp, chưa từng cãi nhau.
+hsk7-3389|Bài phát biểu trong cuộc họp vừa dài dòng vừa sáo rỗng, nhiều người nghe ngủ gật.
+hsk7-3392|Cô ấy nhìn máy tính cả ngày, không ngừng dụi đôi mắt mỏi.
+hsk7-3404|Tác phẩm của cô ấy được chọn vào triển lãm mỹ thuật thanh niên toàn quốc.
+hsk7-3408|Mùa đông không khí khô, uống ít nước lê hấp sẽ dịu cổ họng.
+hsk7-3409|Công ty đưa ra một số đề xuất cải tiến về vấn đề này.
+hsk7-3410|Ai cũng có điểm yếu, quan trọng là phải nhìn thẳng vào nó.
+hsk7-3413|Khi con nói dối, cha mẹ phải kiên nhẫn hỏi rõ nguyên nhân.
+hsk7-3420|Hoa quế trong sân nở rồi, tỏa hương từng đợt.
+hsk7-3430|Sau khi anh trai lấy vợ, chị dâu rất tốt với cả nhà chúng tôi.
+hsk7-3435|Bọn trẻ đắp một tòa lâu đài cát rất đẹp trên bãi biển.
+hsk7-3437|Phía trước bỗng có đứa trẻ lao ra, tài xế vội đạp phanh.
+hsk7-3450|Những ngôi sao trên trời đêm nhấp nháy lấp lánh.
+hsk7-3459|Con không chịu ăn cơm, chuyện này khiến mẹ rất đau đầu.
+hsk7-3469|Một chiếc máy bay không người lái lượn vòng trên quảng trường.
+hsk7-3478|Chơi game điện thoại rất dễ nghiện, nhất định phải kiểm soát thời gian.
+hsk7-3482|Khi bạn về quê, mang giúp tôi ít đồ cho bố mẹ nhé.
+hsk7-3494|Cuộc sống của anh ta rất xa xỉ, một bữa ăn tốn mấy nghìn tệ.
+hsk7-3503|Nhiệt độ thấp nhất đêm nay chỉ âm mười lăm độ C, ra ngoài phải mặc ấm.
+hsk7-3506|Khi nhập cảnh mang nhiều tiền mặt phải khai báo với hải quan.
+hsk7-3509|Vai trò của pháp luật là thực thi công lý, bảo vệ người vô tội.
+hsk7-3516|Anh ấy luôn chủ động mở cửa giúp phụ nữ, rất có phong độ quý ông.
+hsk7-3517|Cuốn sách triết học này quá cao siêu, tôi đọc mấy lần vẫn không hiểu.
+hsk7-3525|Anh ấy mặc quân phục mới, trông thật oai phong.
+hsk7-3526|Bảo vệ tổ quốc là trách nhiệm thiêng liêng của mỗi công dân.
+hsk7-3527|Sống ở nơi non xanh nước biếc thế này, ngày tháng trôi qua như thần tiên.
+hsk7-3530|Tiêu chuẩn thẩm mỹ của mỗi người khác nhau, không cần ép phải giống nhau.
+hsk7-3531|Vụ án này sẽ được xét xử công khai vào tháng sau.
+hsk7-3535|Ý thức bảo vệ môi trường đã thấm vào mọi mặt đời sống của mọi người.
+hsk7-3536|Đổi việc là chuyện lớn, bạn phải cân nhắc thận trọng.
+hsk7-3538|Trẻ tuổi dậy thì trải qua nhiều thay đổi về sinh lý và tâm lý.
+hsk7-3541|Nhà tưởng niệm trưng bày cuộc đời và sự nghiệp của nhà văn này.
+hsk7-3544|Luật lao động mới chính thức có hiệu lực từ ngày 1 tháng 1 năm sau.
+hsk7-3547|Tỷ lệ sinh giảm khiến vấn đề già hóa dân số ngày càng nổi cộm.
+hsk7-3550|Một sự cố chất lượng có thể hủy hoại danh tiếng nhiều năm của doanh nghiệp.
+hsk7-3551|Tuyết lớn lấp núi, điều dân chăn nuôi lo nhất là gia súc không có cỏ ăn.
+hsk7-3563|Cảnh sát phát hiện một thi thể bên sông, đang điều tra danh tính người chết.
+hsk7-3566|Sau khi thất tình, anh ấy gầy hẳn đi.
+hsk7-3574|Cô ấy tốt nghiệp đại học sư phạm, sau đó về quê làm giáo viên.
+hsk7-3577|Sư tử trong vườn thú lười biếng nằm ngủ dưới bóng cây.
+hsk7-3578|Cha mẹ đừng gây áp lực quá lớn cho con.
+hsk7-3582|Khí hậu nơi đây ấm áp ẩm ướt, rất thích hợp trồng chè.
+hsk7-3590|Bà tuy hơn bảy mươi tuổi nhưng ăn mặc rất hợp thời.
+hsk7-3591|Tạp chí này chủ yếu đưa tin về thời trang mới nhất.
+hsk7-3593|Phần mềm này có thể nhận dạng khuôn mặt trong ảnh.
+hsk7-3600|Hai cách nói này trông khác nhau nhưng thực chất là một.
+hsk7-3605|Sứ mệnh của bác sĩ là cứu người.
+hsk7-3608|Công nhân biểu tình trước cổng nhà máy, yêu cầu tăng lương.
+hsk7-3615|Nếu không có biện pháp, ô nhiễm môi trường ắt sẽ ngày càng nghiêm trọng.
+hsk7-3619|Chính phủ nhanh chóng áp dụng biện pháp, ngăn tình hình lan rộng thêm.
+hsk7-3620|Mỗi ngày cô ấy phải xử lý rất nhiều việc thường nhật, vô cùng bận rộn.
+hsk7-3622|Trước khi ra nước ngoài, hãy đọc kỹ các điều cần lưu ý.
+hsk7-3631|Nhà hàng này không chỉ chú trọng hương vị mà còn cầu kỳ về hình thức món ăn.
+hsk7-3632|Chơi điện thoại thời gian dài khiến thị lực của trẻ giảm rất nhanh.
+hsk7-3633|Một chiếc xe tải lớn che tầm nhìn, tôi không thấy rõ đường phía trước.
+hsk7-3634|Du học nước ngoài đã mở rộng tầm mắt của anh ấy.
+hsk7-3636|Trẻ em từ nhỏ phải học cách phân biệt đúng sai.
+hsk7-3640|Nơi đây bốn mùa như xuân, rất thích hợp cho người già sinh sống.
+hsk7-3641|Nhà văn nổi tiếng này hôm qua qua đời tại Bắc Kinh, hưởng thọ chín mươi tuổi.
+hsk7-3645|Nộp tiền nhà xong, nhớ bảo chủ nhà viết cho bạn một tờ biên nhận.
+hsk7-3650|Trời lạnh, đường ray sẽ co lại một chút.
+hsk7-3657|Cảnh sát đeo súng lục bên hông, đang tuần tra trên phố.
+hsk7-3658|Hướng dẫn viên ra hiệu bằng tay bảo mọi người theo sát đoàn.
+hsk7-3659|Trước cửa phòng mổ, người nhà sốt ruột chờ đợi.
+hsk7-3665|Cụ già này đã canh giữ rừng trên núi ba mươi năm.
+hsk7-3670|Cô ấy cẩn thận cất trang sức mẹ để lại vào hộp.
+hsk7-3671|Nhiệm vụ hàng đầu hiện nay là bảo đảm an toàn cho mọi người.
+hsk7-3672|Tuổi thọ của loại bóng đèn này dài hơn bóng thường nhiều.
+hsk7-3682|Nhà trường trao cho ông ấy học vị tiến sĩ danh dự.
+hsk7-3686|Mỗi năm thư viện đều mua thêm rất nhiều sách mới.
+hsk7-3687|Ông bí thư già của làng dẫn mọi người làm một con đường mới.
+hsk7-3688|Xin nghỉ phải nộp đơn bằng văn bản, chỉ nói miệng thì không được.
+hsk7-3690|Bài thơ trữ tình này bày tỏ nỗi nhớ quê của nhà thơ.
+hsk7-3693|Chiếc lược gỗ này là của bà dùng hồi trẻ.
+hsk7-3705|Thuộc tính vật lý của hai loại vật liệu này hoàn toàn khác nhau.
+hsk7-3707|Anh ấy không muốn bị quan niệm truyền thống trói buộc, quyết định sống theo ý mình.
+hsk7-3708|Cha mẹ phải làm gương tốt cho con.
+hsk7-3713|Anh ấy giơ ngón cái với tôi, khen tôi làm tốt.
+hsk7-3714|Khoản vay này số tiền quá lớn, ngân hàng cần thẩm định thêm.
+hsk7-3717|Nghệ sĩ đường phố vừa tung hứng mấy quả bóng vừa nói đùa với khán giả.
+hsk7-3723|Do ảnh hưởng của suy thoái kinh tế toàn cầu, nhiều nhà máy giảm sản lượng.
+hsk7-3725|Chú chó bò từ sông lên, ra sức lắc nước trên người.
+hsk7-3728|Hai anh em sinh đôi này tính cách hoàn toàn khác nhau.
+hsk7-3734|Anh ấy làm việc rất sảng khoái, tôi vừa mở lời đã nhận giúp ngay.
+hsk7-3741|Vùng này xây nhiều công trình thủy lợi, giải quyết vấn đề tưới tiêu đồng ruộng.
+hsk7-3747|Trước khi tắm cho em bé, phải dùng tay thử nhiệt độ nước.
+hsk7-3767|Máy ảnh ghi lại khoảnh khắc bọn trẻ cười vui.
+hsk7-3780|Tư pháp công bằng là bảo đảm quan trọng cho công bằng xã hội.
+hsk7-3781|Vị tướng này từng là tư lệnh của đơn vị.
+hsk7-3782|Ngoài cửa sổ thổi vào làn gió mát, trong nhà lập tức mát hơn nhiều.
+hsk7-3783|Chiếc khăn lụa này sờ vào vừa mềm vừa trơn.
+hsk7-3792|Học sinh không được tự ý rời trường, có việc phải xin phép trước.
+hsk7-3796|Anh ấy suy nghĩ vấn đề này rất lâu mà vẫn chưa ra đáp án.
+hsk7-3797|Anh ấy nổi giận, xé lá thư thành mảnh vụn.
+hsk7-3808|Trang trại này nuôi mấy trăm con bò sữa.
+hsk7-3816|Trực thăng tìm kiếm chiếc thuyền cá mất tích trên mặt biển.
+hsk7-3818|Sau ba ngày hôn mê, cuối cùng anh ấy đã tỉnh lại.
+hsk7-3819|Bánh nướng vừa ra lò vừa thơm vừa giòn, cắn một miếng vụn rơi lả tả.
+hsk7-3821|Anh ấy thích dùng câu dân gian khi nói chuyện, nghe vừa sinh động vừa có lý.
+hsk7-3825|Công ty này bị khởi kiện vì xâm phạm bằng sáng chế.
+hsk7-3830|Cô ấy ăn chay năm năm rồi, sức khỏe ngược lại còn tốt hơn.
+hsk7-3832|Cuốn tiểu thuyết này xây dựng thành công hình tượng người phụ nữ lương thiện, dũng cảm.
+hsk7-3844|Có tiền cũng không thể muốn làm gì thì làm, vẫn phải tuân thủ phép tắc.
+hsk7-3846|Tàu hỏa đi qua một đường hầm rất dài, trong toa bỗng tối sầm.
+hsk7-3848|Công ty chuyển phát làm vỡ lọ hoa của tôi, hứa bồi thường toàn bộ.
+hsk7-3857|Khi làm thẻ hội viên, nhân viên sẽ xin họ tên và số điện thoại của khách.
+hsk7-3860|Mưa to mấy ngày liền, ngôi nhà cũ đầu làng sập một nửa.
+hsk7-3863|Bác sĩ nói thai nhi phát triển rất tốt, bảo cô ấy yên tâm.
+hsk7-3866|Thái cực quyền động tác chậm rãi nhẹ nhàng, rất hợp cho người già tập.
+hsk7-3868|Ông ấy là cây đại thụ của giới ngôn ngữ học nước ta, đã đào tạo nhiều học giả.
+hsk7-3870|Câu chuyện này châm biếm bản tính tham lam của thương nhân.
+hsk7-3872|Quan chức này bị cách chức vì tham ô công quỹ.
+hsk7-3873|Anh ấy trải bản đồ ra bàn, nghiên cứu kỹ lộ trình.
+hsk7-3875|Tuyết lớn khiến giao thông thành phố có lúc tê liệt.
+hsk7-3881|Loại vải này rất co giãn, mặc rất dễ chịu.
+hsk7-3886|Cô ấy nói chuyện rất thẳng thắn, có ý kiến gì đều nói trước mặt.
+hsk7-3890|Các nhà khoa học dùng vệ tinh dò tìm biến đổi nhiệt độ đại dương.
+hsk7-3892|Các nhà khoa học luôn tìm hiểu bí ẩn về nguồn gốc sự sống.
+hsk7-3893|Cuối tuần, chúng tôi đến bệnh viện thăm thầy giáo đang nằm viện.
+hsk7-3897|Tiết học này giảng rất sinh động, thú vị, các bạn đều nghe rất chăm chú.
+hsk7-3901|Canh nóng quá, đợi nguội bớt rồi hãy uống.
+hsk7-3903|Cứ nhắc đến chuyện du lịch của mình là anh ấy nói thao thao bất tuyệt.
+hsk7-3907|Gốm sứ của thành phố nhỏ này được bán đi khắp thế giới.
+hsk7-3909|Âm nhạc tuyệt vời khiến mọi khán giả có mặt đều say đắm.
+hsk7-3911|Đứa bé này rất nghịch, một lúc cũng không ngồi yên.
+hsk7-3912|Cô ấy bị loại ngay từ vòng đầu tiên.
+hsk7-3914|Anh ta luôn tìm đủ cách lấy lòng lãnh đạo, đồng nghiệp đều thấy chướng mắt.
+hsk7-3915|Mua đồ ở chợ này có thể mặc cả với chủ hàng.
+hsk7-3918|Khi viết sơ yếu lý lịch, có thể ghi sở thích và sở trường của mình.
+hsk7-3923|Dũng cảm và kiên cường là phẩm chất nổi bật nhất của nhân vật này.
+hsk7-3928|Anh ấy làm việc chắc chắn, nghiêm túc, nhanh chóng được đề bạt làm trưởng bộ phận.
+hsk7-3929|Báo cáo này rút ra mấy kết luận then chốt từ lượng lớn dữ liệu.
+hsk7-3933|Anh ấy đề nghị cuối tuần mọi người cùng ra ngoại ô leo núi.
+hsk7-3935|Cha mẹ làm việc rất vất vả, con cái nên thông cảm cho họ nhiều hơn.
+hsk7-3936|Anh ấy muốn tìm một công việc tử tế để gia đình yên lòng.
+hsk7-3938|Chồng cô ấy rất chu đáo, ngày nào tan làm cũng đến đón cô.
+hsk7-3940|Trường đại học này đã xây dựng hệ thống chương trình học hoàn chỉnh.
+hsk7-3950|Ai cũng có thiên phú riêng, chỉ là thể hiện ở những mặt khác nhau.
+hsk7-3952|Thầy dạy hóa dùng cân đĩa cân trọng lượng của các hóa chất này.
+hsk7-3954|Cô ấy trời sinh có giọng hay, hát rất êm tai.
+hsk7-3962|Nghiên cứu này lấp đầy khoảng trống của lĩnh vực này trong nước.
+hsk7-3965|Chú chó nhỏ chạy lại liếm tay tôi.
+hsk7-3966|Anh ấy ăn uống rất kén chọn, cái này không ăn, cái kia cũng không ăn.
+hsk7-3968|Hai nước đã ký hiệp ước hòa bình.
+hsk7-3974|Trước sự khiêu khích của đối phương, anh ấy luôn giữ bình tĩnh.
+hsk7-3978|Vận động viên ra sức nhảy về phía trước trên sân đấu.
+hsk7-3983|Trong cảng neo đậu rất nhiều tàu lớn nhỏ.
+hsk7-3985|Nói đến đây anh ấy ngừng một chút rồi mới nói tiếp.
+hsk7-3992|Cảnh sát đang truy nã tên tội phạm bỏ trốn này trên toàn quốc.
+hsk7-4004|Hai nước kết thành đồng minh, cùng chống lại mối đe dọa bên ngoài.
+hsk7-4007|Các đồng chí già nghỉ hưu rồi vẫn thường về cơ quan thăm.
+hsk7-4011|Thực phẩm hết hạn vứt hết đi.
+hsk7-4014|Trời chưa sáng, anh ấy đã xách thùng ra giếng múc nước.
+hsk7-4030|Hai người họ vừa gặp đã nói chuyện rất hợp.
+hsk7-4033|Quân địch cùng đường, đành phải đầu hàng.
+hsk7-4038|Chiếc gương này ở giữa lồi, người soi vào trông rất nhỏ.
+hsk7-4039|Anh ấy mới ba mươi tuổi mà đỉnh đầu đã hơi hói.
+hsk7-4047|Họ định đi bộ xuyên qua sa mạc này.
+hsk7-4056|Tết Trung thu là ngày cả nhà đoàn viên.
+hsk7-4057|Dựa vào hiện trường, cảnh sát suy đoán kẻ trộm vào từ cửa sổ.
+hsk7-4058|Bạn nhờ anh ấy giúp, anh ấy ngại từ chối.
+hsk7-4059|Chứng cứ mới đã lật đổ kết luận ban đầu.
+hsk7-4060|Bạn có thể giới thiệu cho tôi mấy cuốn sách hợp với người mới học không?
+hsk7-4077|Việc này không thể trì hoãn nữa, phải giải quyết trong hôm nay.
+hsk7-4080|Sơn trên bức tường này đã bắt đầu bong ra.
+hsk7-4085|Việc này tôi đã sắp xếp ổn thỏa rồi, bạn yên tâm.
+hsk7-4086|Sau mấy vòng đàm phán, hai bên cuối cùng đã đi đến thỏa hiệp.
+hsk7-4090|Các nhà khảo cổ đã khai quật được nhiều hiện vật cổ ở đây.
+hsk7-4094|Bài báo này bóp méo sự thật.
+hsk7-4095|Không thể chỉ nhìn bề ngoài mà đánh giá một người.
+hsk7-4096|Hồi nhỏ tôi do ông ngoại nuôi lớn.
+hsk7-4097|Tôi hoàn toàn ngoại đạo về sửa nhà, tốt hơn là mời chuyên gia.
+hsk7-4107|Loại thuốc bắc này mỗi lần uống hai viên, ngày uống ba lần.
+hsk7-4108|Thiết bị của bệnh viện này rất đầy đủ.
+hsk7-4109|Khám xong, bác sĩ cho anh ấy về nhà nghỉ ngơi.
+hsk7-4113|Đây là món đồ mới gì vậy? Tôi chưa thấy bao giờ.
+hsk7-4114|Cụ già rất ngoan cố, ai khuyên cũng không nghe.
+hsk7-4116|Các bác sĩ đã dốc hết sức, cuối cùng cứu được tính mạng anh ấy.
+hsk7-4120|Anh ấy lỡ trận đấu vì chấn thương, mọi người đều rất tiếc.
+hsk7-4121|Nhận được quà của mọi người, cô ấy vô cùng cảm động.
+hsk7-4128|Cuốn truyện cổ tích này kể về một vương quốc bí ẩn.
+hsk7-4132|Hôm nay anh ấy dậy sớm hơn mọi khi, sáu giờ đã ra khỏi nhà.
+hsk7-4133|Từ đây đến sân bay đi và về mất hai tiếng.
+hsk7-4135|Anh ta mơ tưởng hão huyền không lao động mà phát tài lớn.
+hsk7-4142|Trong giây phút nguy cấp, anh ấy lao vào lửa cứu đứa trẻ ra.
+hsk7-4143|Anh ấy mặc cảnh phục trông rất oai phong.
+hsk7-4144|Sức mạnh của cơn bão lần này rất lớn, thổi đổ nhiều cây.
+hsk7-4146|Thầy hiệu trưởng già này rất có uy tín với học sinh.
+hsk7-4147|Chuyện nhỏ này không đáng kể, bạn đừng để trong lòng.
+hsk7-4148|Môn này chủ yếu dạy nguyên lý cơ bản của kinh tế học vi mô.
+hsk7-4153|Chúng ta không thể làm trái lời hứa của mình.
+hsk7-4157|Anh ta bị cảnh sát bắt vì làm giả chứng minh thư.
+hsk7-4162|Cô ấy chịu ấm ức, trốn trong phòng khóc một mình.
+hsk7-4173|Trước khó khăn, anh ấy không hề sợ hãi.
+hsk7-4189|Bây giờ tìm việc, chỉ có bằng cấp thôi là chưa đủ.
+hsk7-4192|Trước khi viết luận văn, phải tra cứu nhiều tài liệu.
+hsk7-4193|Anh ấy nói năng rất tao nhã, nhìn là biết người đọc nhiều sách.
+hsk7-4197|Mẹ khẽ hôn lên trán con.
+hsk7-4204|Cuốn tiểu thuyết này ra đời lập tức gây chấn động.
+hsk7-4207|Cống thoát nước đầy thứ bẩn thỉu, mùi rất khó ngửi.
+hsk7-4211|Đứng trên đỉnh núi, lòng anh ấy vô cùng xúc động.
+hsk7-4213|Bác sĩ này thường khám bệnh miễn phí cho người già.
+hsk7-4223|Tối qua cậu ấy ngủ không ngon, hôm nay đi học uể oải.
+hsk7-4231|Với bệnh này, y học hiện nay vẫn bất lực.
+hsk7-4239|Khi cô ấy ốm, chồng chăm sóc từng li từng tí.
+hsk7-4246|Bọn trẻ đã có một kỳ nghỉ hè vô lo vô nghĩ ở quê.
+hsk7-4248|Những lời này của anh ta đã để lộ sự thiếu hiểu biết.
+hsk7-4253|Đội quân này trang bị tinh nhuệ, vũ trang đến tận răng.
+hsk7-4254|Anh ấy thấy lời đối phương là sự sỉ nhục với mình.
+hsk7-4257|Đây là công trường đang thi công, người không phận sự miễn vào.
+hsk7-4263|Sai số của chiếc cân này không quá một gam.
+hsk7-4267|Chúng ta phải rút ra kinh nghiệm hữu ích từ thất bại.
+hsk7-4268|Làng chài nhỏ ngày xưa nay đã trở thành thành phố lớn.
+hsk7-4282|Từ khi về làm dâu nhà họ Vương, cô ấy là nàng dâu ai cũng khen.
+hsk7-4293|Thấy con thi đỗ đại học, lòng cha mẹ tràn ngập niềm vui.
+hsk7-4297|Con tự lo được, bạn đừng lo hão nữa.
+hsk7-4299|Con sông này chảy qua một hẻm núi sâu.
+hsk7-4300|Cách nhìn của anh ta quá hẹp hòi, chỉ nghĩ đến lợi ích của mình.
+hsk7-4302|Con ngõ này rất hẹp, ô tô không vào được.
+hsk7-4310|Vị tướng ra lệnh cho bộ đội lập tức rút lui.
+hsk7-4317|Biểu diễn xong, các diễn viên cúi chào khán giả rồi xuống sân khấu.
+hsk7-4326|Hè năm nay, con trai tôi tham gia một trại hè tiếng Anh.
+hsk7-4331|Ăn nhiều rau có thể bổ sung chất xơ.
+hsk7-4333|Bộ phim này dấy lên cơn sốt du lịch trên cả nước.
+hsk7-4337|Một dây đàn ghi-ta bị đứt, tôi phải đi thay.
+hsk7-4338|Hai đoạn văn này nối với nhau chưa được tự nhiên.
+hsk7-4340|Cảnh sát đã loại trừ nghi vấn đối với anh ấy.
+hsk7-4346|Trong tủ lạnh có sẵn cơm canh, hâm nóng là ăn được.
+hsk7-4353|Hiến pháp là đạo luật gốc của một quốc gia.
+hsk7-4355|Quảng cáo giá rẻ này thật ra là cái bẫy.
+hsk7-4356|Sủi cảo mẹ gói là nhân cải thảo thịt lợn.
+hsk7-4359|Trong cơ thể người có nhiều loại tuyến, chúng tiết ra các chất khác nhau.
+hsk7-4364|Nhiệt độ của hai thành phố này chênh nhau mười độ.
+hsk7-4367|Giá nhà ở đây tương đối rẻ hơn một chút.
+hsk7-4369|Học tập và thực hành bổ trợ cho nhau.
+hsk7-4383|Nhẫn của cô ấy nạm một viên kim cương nhỏ.
+hsk7-4384|Trên cánh cửa cổ này khảm đá quý tinh xảo.
+hsk7-4389|Bọn trẻ trả lời câu hỏi của cô giáo thật to, rõ ràng.
+hsk7-4391|Mọi người tích cực hưởng ứng lời kêu gọi của trường, tham gia trồng cây.
+hsk7-4393|Anh ấy xưa nay nói lời giữ lời, không bao giờ thất tín.
+hsk7-4394|Cô ấy luôn khao khát được đi du lịch Tây Tạng.
+hsk7-4396|Sợi dây chuyền này là quà sinh nhật mẹ tặng cô ấy.
+hsk7-4400|Tôi viết sai chữ, cho tôi mượn cục tẩy một chút.
+hsk7-4401|Mẹ gọt cho tôi một quả táo.
+hsk7-4407|Cảnh sát tiêu hủy công khai một lô thuốc giả.
+hsk7-4409|Anh ấy mặc âu phục trông rất phong độ.
+hsk7-4416|Anh ta keo kiệt lắm, một xu cũng tiếc.
+hsk7-4418|Bà vừa nấu cơm vừa ngâm nga khúc hát.
+hsk7-4421|Cạnh làng có một con suối nhỏ trong vắt.
+hsk7-4422|Anh ấy hết sức cẩn thận đặt lọ hoa lên bàn.
+hsk7-4426|Trên tường treo một bức chân dung cụ già.
+hsk7-4435|Tên côn đồ bắt giữ một con tin, trốn vào tòa nhà lớn.
+hsk7-4442|Mới thất bại một lần đã nản chí, thế thì không được.
+hsk7-4449|Mỗi bạn hãy viết một bài cảm nhận đọc sách nộp cho tôi.
+hsk7-4460|Anh ấy tấm lòng rộng rãi, không bao giờ so đo với người khác.
+hsk7-4462|Người này tốt bụng, luôn sẵn lòng giúp người khác.
+hsk7-4465|Nông dân lao động cần cù cả năm, cuối cùng đón mùa bội thu.
+hsk7-4467|Nhìn con trai trưởng thành, người mẹ rất vui lòng.
+hsk7-4469|Xuân về, trên đồng ruộng một khung cảnh tươi tốt tràn sức sống.
+hsk7-4471|Tuổi càng cao, sự trao đổi chất của con người càng chậm.
+hsk7-4478|Ý tưởng của quảng cáo này rất mới mẻ.
+hsk7-4481|Anh ấy là người bạn đáng tin cậy.
+hsk7-4487|Con cá này hơi tanh, cho thêm ít gừng đi.
+hsk7-4490|Cô ấy phụ trách công việc hành chính ở công ty.
+hsk7-4496|Bọn trẻ hớn hở đi công viên du xuân.
+hsk7-4503|Anh ấy liều mình cứu người, suýt mất mạng.
+hsk7-4507|Con chó đó trông rất hung dữ, bọn trẻ không dám lại gần.
+hsk7-4508|Anh ta hung hăng lườm tôi một cái, không nói gì.
+hsk7-4509|Hổ là loài động vật hung dữ.
+hsk7-4511|Anh ấy ưỡn ngực, sải bước lên bục nhận giải.
+hsk7-4513|Công ty này vốn liếng hùng hậu, phát triển rất nhanh.
+hsk7-4519|Cô ấy dáng người cao thon, rất hợp làm người mẫu.
+hsk7-4527|Bà thêu một bông mẫu đơn đỏ lên gối.
+hsk7-4529|Khứu giác của chó nhạy hơn người nhiều.
+hsk7-4534|Công ty này bị phạt tiền vì đăng quảng cáo sai sự thật.
+hsk7-4537|Anh ta trước mặt nói tốt, sau lưng nói xấu, thật giả tạo.
+hsk7-4544|Mời bạn thuật lại chi tiết diễn biến sự việc.
+hsk7-4545|Anh ấy nghiện rượu lâu năm nên sức khỏe ngày càng kém.
+hsk7-4551|Các cảnh sát mới nhận việc giơ tay phải tuyên thệ.
+hsk7-4554|Anh ta đi đâu cũng rêu rao thành tích của mình, khiến người ta rất phản cảm.
+hsk7-4555|Trong bệnh viện xin giữ yên tĩnh, đừng làm ồn.
+hsk7-4558|Ngày lễ, hai bên đường treo đèn lồng đỏ.
+hsk7-4560|Thực lực hai đội chênh lệch lớn, trận đấu chẳng có gì hồi hộp.
+hsk7-4567|Anh ấy luôn khoe chiếc xe mới trước mặt bạn bè.
+hsk7-4568|Thức khuya lâu ngày làm suy giảm sức đề kháng của cơ thể.
+hsk7-4571|Bây giờ nhiều công ty khi tuyển dụng rất coi trọng bằng cấp.
+hsk7-4573|Học thuyết của nhà triết học này ảnh hưởng đến mấy thế hệ.
+hsk7-4575|Vì bị ốm, anh ấy buộc phải tạm dừng việc học.
+hsk7-4579|Anh ấy vừa mất việc lại đổ bệnh, đúng là họa vô đơn chí.
+hsk7-4582|Sáng nào ông nội cũng đo huyết áp một lần.
+hsk7-4586|Được cha mẹ hun đúc, cô ấy từ nhỏ đã yêu âm nhạc.
+hsk7-4589|Anh ấy lục tìm rất lâu ở hiệu sách cũ, cuối cùng thấy cuốn sách này.
+hsk7-4596|Trong lòng cô ấy rất bức bối, muốn tìm ai đó tâm sự.
+hsk7-4597|Giáo viên không nên chèn ép ý kiến khác của học sinh.
+hsk7-4599|Thầy vừa bước vào, lớp học lập tức im phăng phắc.
+hsk7-4601|Kem đánh răng sắp hết, nhớ mua thêm một tuýp.
+hsk7-4609|Vận động vừa phải có thể làm chậm lão hóa.
+hsk7-4610|Để bảo đảm an toàn, nghiêm cấm hút thuốc trong trạm xăng.
+hsk7-4611|Mưa lớn liên tục khiến công tác cứu hộ ở bản làng đối mặt thử thách khắc nghiệt.
+hsk7-4612|Kỳ thi lần này tổ chức rất chặt chẽ, không ai gian lận.
+hsk7-4614|Mỗi người phải chịu trách nhiệm về phát ngôn của mình trên mạng.
+hsk7-4616|Nham thạch ven biển được sóng bào rất nhẵn.
+hsk7-4617|Mùa hè ở đây rất nóng, nhiệt độ cao nhất vượt quá bốn mươi độ.
+hsk7-4619|Dọc bờ Trường Giang có nhiều thành phố xinh đẹp.
+hsk7-4624|Nhờ đồng đội yểm trợ, anh ấy rút về an toàn.
+hsk7-4628|Mẹ đưa mắt ra hiệu cho tôi đừng nói.
+hsk7-4629|Từ ánh mắt của cô ấy, tôi nhận ra sự bất an.
+hsk7-4636|Quân đội tiến hành một cuộc diễn tập chung trên biển.
+hsk7-4639|Bài hát cũ này được cô ấy thể hiện lại, lại nổi lên.
+hsk7-4646|Các nhà khoa học kiểm chứng lý thuyết này bằng thí nghiệm.
+hsk7-4659|Bị muỗi đốt, cánh tay ngứa lắm.
+hsk7-4665|Gió lớn thổi cây nhỏ lắc lư qua lại.
+hsk7-4666|Anh ấy thích nghe rock từ nhỏ, còn từng lập một ban nhạc.
+hsk7-4670|Chiếc ô tô đồ chơi này có thể điều khiển từ xa bằng điện thoại.
+hsk7-4674|Đi nhanh lên, nếu không sẽ không kịp tàu.
+hsk7-4676|Hãy tóm tắt các ý chính của bài viết này.
+hsk7-4680|Hôm nay nóng muốn chết, tôi chẳng muốn ra ngoài chút nào.
+hsk7-4683|Nắng trưa chói mắt quá, tốt nhất nên đeo kính râm.
+hsk7-4688|Vứt đồ bừa bãi nơi công cộng là hành vi rất thiếu văn minh.
+hsk7-4691|Chàng trai này rất có tham vọng, muốn mở công ty riêng.
+hsk7-4693|Gia đình họ đời đời làm nghề đánh cá.
+hsk7-4701|Khi đi máy bay không được mang theo người quá nhiều chất lỏng.
+hsk7-4707|Thị trấn nhỏ này phát triển du lịch dựa vào suối nước nóng địa phương.
+hsk7-4725|Đây đều là những vấn đề giám đốc trước để lại.
+hsk7-4734|Anh ấy nhìn tôi đầy nghi hoặc, hình như không hiểu ý tôi.
+hsk7-4739|Cụ già thở dài nói: việc đã đến nước này, hối hận cũng muộn rồi.
+hsk7-4741|Cô ấy tỉ mỉ kể cho chúng tôi nghe những điều mắt thấy tai nghe trên đường đi.
+hsk7-4744|Chúc bạn chuyến đi nước ngoài lần này thuận buồm xuôi gió!
+hsk7-4758|Chúng tôi sẽ luôn ủng hộ bạn như trước nay.
+hsk7-4779|Anh ấy là thầy của tôi, cũng là bạn của tôi.
+hsk7-4792|Kết quả trận đấu hoàn toàn nằm ngoài dự đoán của mọi người.
+hsk7-4794|Tôi không hiểu ý đồ của anh ta khi làm vậy là gì.
+hsk7-4795|Hai bên đều bày tỏ ý định hợp tác sâu hơn.
+hsk7-4797|Học giỏi một ngoại ngữ cần nghị lực rất lớn.
+hsk7-4798|Để chăm sóc cha mẹ, anh ấy dứt khoát bỏ công việc ở thành phố.
+hsk7-4802|Bộ loa này hiệu quả âm thanh rất tốt.
+hsk7-4805|Ông ấy giảng bài thích trích dẫn kinh điển, học sinh đều khâm phục.
+hsk7-4807|Động cơ ô tô bỗng phát ra tiếng lạ.
+hsk7-4808|Cuốn tiểu thuyết trinh thám này tình tiết rất cuốn hút.
+hsk7-4814|Chú chim xây tổ ở một nơi rất kín đáo.
+hsk7-4817|Loại máy bay này có khả năng tàng hình, ra-đa rất khó phát hiện.
+hsk7-4818|Có một số bệnh ở dạng ẩn, bình thường không có triệu chứng gì.
+hsk7-4819|Từ xa văng vẳng vọng lại tiếng hát.
+hsk7-4826|Bạn trai cô ấy vừa cao vừa điển trai.
+hsk7-4837|Anh ấy có nhiều tiệc tùng xã giao vì công việc, thường về nhà rất muộn.
+hsk7-4839|Anh ấy nhận lời mời dự đám cưới của bạn.
+hsk7-4844|Chính sách này được người dân ủng hộ.
+hsk7-4845|Giờ đi làm và tan tầm, tàu điện ngầm luôn rất chật chội.
+hsk7-4846|Nội dung bộ phim truyền hình này tầm thường quá.
+hsk7-4847|Anh ấy thề không bao giờ từ bỏ ước mơ của mình.
+hsk7-4848|Tình mẹ là đề tài vĩnh hằng trong tác phẩm văn học.
+hsk7-4851|Lãnh đạo giỏi phải dám gánh vác trách nhiệm.
+hsk7-4853|Mấy năm nay, lĩnh vực này xuất hiện nhiều nhân tài trẻ.
+hsk7-4854|Các bạn hăng hái đăng ký tham gia đại hội thể thao.
+hsk7-4861|Cô ấy cử chỉ tao nhã, nói năng cũng rất dịu dàng.
+hsk7-4862|Cô ấy thi đỗ đại học với thành tích xuất sắc.
+hsk7-4863|Nơi đây vị trí địa lý thuận lợi, giao thông rất tiện.
+hsk7-4866|Giai điệu bài hát này rất u buồn, nghe mà muốn khóc.
+hsk7-4867|Trung Quốc có lịch sử lâu đời và nền văn hóa rực rỡ.
+hsk7-4876|Mùa xuân nơi đây giống như một bức tranh đẹp.
+hsk7-4878|Chúng tôi ngồi du thuyền ngắm trọn Tây Hồ.
+hsk7-4897|Anh ta ba mươi tuổi rồi mà nói năng vẫn trẻ con thế.
+hsk7-4899|Trước cám dỗ của tiền bạc, anh ấy trước sau không động lòng.
+hsk7-4907|Đây là quyết định ngu ngốc nhất tôi từng làm.
+hsk7-4912|Anh ấy ngày càng hứng thú với văn hóa Trung Quốc.
+hsk7-4917|Giọng nói của anh ấy có chút mất kiên nhẫn.
+hsk7-4923|Diễn biến sự việc hoàn toàn nằm ngoài dự liệu của chúng tôi.
+hsk7-4927|Trước khi đi, tốt nhất nên gọi điện hỏi trước.
+hsk7-4928|Lời tiên đoán của ông ấy sau này quả thật thành hiện thực.
+hsk7-4929|Người già cho rằng chim khách kêu là điềm lành.
+hsk7-4930|Trẻ em có khát khao tìm hiểu mạnh mẽ với những điều mới.
+hsk7-4934|Cuốn sách này tập hợp nhiều truyện ngụ ngôn thú vị.
+hsk7-4940|Tôi không lấy tiền của bạn, đừng đổ oan cho tôi.
+hsk7-4943|Nguyên thủ hai nước đã hội đàm tại Bắc Kinh.
+hsk7-4948|Món Tứ Xuyên của quán này giữ nguyên hương vị gốc, rất chuẩn vị.
+hsk7-4952|Cuộc sống là nguồn cội của sáng tác nghệ thuật.
+hsk7-4957|Bánh bao của tiệm này nổi tiếng gần xa.
+hsk7-4966|Cô ấy học nhạc từ nhỏ, biết chơi mấy loại nhạc cụ.
+hsk7-4968|Mẹ vợ tôi lần nào đến cũng mang nhiều đồ ăn ngon cho chúng tôi.
+hsk7-4976|Hoàng Hà đã nuôi dưỡng nền văn minh Trung Hoa cổ xưa.
+hsk7-4980|Kế hoạch này anh ấy đã ấp ủ từ lâu.
+hsk7-4982|Dưới mảnh đất này ẩn chứa nguồn dầu mỏ dồi dào.
+hsk7-4984|Bọn trẻ xem xiếc không chớp mắt.
+hsk7-4985|Giống lúa này được tạo ra bằng kỹ thuật lai.
+hsk7-4987|Một quả bóng đá bay tới, đập trúng đầu anh ấy.
+hsk7-4989|Loài hoa này rất khó trồng, cần chăm sóc đặc biệt.
+hsk7-4990|Quán ăn này chuyên chặt chém khách du lịch nơi khác.
+hsk7-4999|Nhà thơ dùng lời lẽ đẹp đẽ ca ngợi quê hương.
+hsk7-5000|Nhìn thác nước hùng vĩ như vậy, mọi người đều trầm trồ.
+hsk7-5006|Nhà máy ở thượng nguồn làm ô nhiễm nước sông, nông dân hạ nguồn gặp họa theo.
+hsk7-5018|Việc này không phải lỗi của bạn, đừng tự trách nữa.
+hsk7-5019|Mẹ không trách cậu ấy, chỉ bảo lần sau cẩn thận.
+hsk7-5020|Cảnh sát bắt được tên trộm xe đạp.
+hsk7-5022|Đèn màu ngày lễ tô thêm không khí vui tươi cho thành phố.
+hsk7-5030|Con đường này hẹp quá, hai xe không đi song song được.
+hsk7-5034|Anh trai làm ông chủ, cậu ấy cũng được thơm lây.
+hsk7-5036|Mỗi năm có nhiều người đến đây chiêm ngưỡng tượng đài anh hùng.
+hsk7-5037|Trong truyền thuyết, người anh hùng một kiếm chém con rồng ác.
+hsk7-5042|Năm mới đến, mọi người đều hướng về tương lai.
+hsk7-5043|Cô ấy mặc bộ quần áo mới tinh đi dự đám cưới.
+hsk7-5054|Chúng tôi dựng một chiếc lều bên hồ.
+hsk7-5059|Chính phủ đang mở thầu công khai cho công trình này.
+hsk7-5065|Trường đại học này năm nay tuyển năm nghìn sinh viên mới.
+hsk7-5067|Trong khuôn viên trường đâu đâu cũng là người trẻ tràn đầy sức sống.
+hsk7-5070|Bọn trẻ mê câu chuyện này, nghe mãi đến hết.
+hsk7-5075|Dù mưa to, cửa hàng vẫn mở cửa như thường.
+hsk7-5081|Anh ấy loay hoay cả buổi tối, cuối cùng sửa xong máy tính.
+hsk7-5083|Cô ấy dùng khăn quàng che vết sẹo trên cổ.
+hsk7-5085|Một trăm đô la Mỹ quy đổi khoảng bảy trăm Nhân dân tệ.
+hsk7-5087|Căn bệnh này giày vò anh ấy mấy năm trời.
+hsk7-5091|Bộ đội cử người lặng lẽ đi trinh sát trận địa của địch.
+hsk7-5100|Giữa họ có tình bạn chân thành.
+hsk7-5103|Dàn diễn viên của bộ phim này rất hùng hậu, có mấy ngôi sao.
+hsk7-5105|Tin vui này khiến cả làng phấn chấn.
+hsk7-5106|Chính phủ đưa ra chính sách chấn hưng kinh tế nông thôn.
+hsk7-5108|Ngoài tòa nhà có chiếc xe tải lớn chạy qua, cửa sổ rung bần bật.
+hsk7-5112|Hai nước giải quyết tranh chấp biên giới bằng đàm phán.
+hsk7-5115|Đứa trẻ này thật có chí, thi đỗ trường đại học tốt nhất.
+hsk7-5116|Chuông tan học vừa reo, bọn trẻ tranh nhau chạy ra khỏi lớp.
+hsk7-5120|Chính phủ quyết định đánh thuế cao hơn với loại hàng này.
+hsk7-5121|Một chú chim bị lưới mắc, đang ra sức vùng vẫy.
+hsk7-5131|Vịt quay Bắc Kinh của quán này rất chính gốc.
+hsk7-5135|Giờ rất ít người trả tiền bằng séc.
+hsk7-5136|Du lịch là trụ cột kinh tế của thành phố này.
+hsk7-5141|Anh ấy bị thương nặng trong tai nạn xe, mất đi tri giác.
+hsk7-5145|Ăn nhiều rau, ăn ít đồ nhiều chất béo.
+hsk7-5149|Sự kiên định của anh ấy với âm nhạc thật cảm động.
+hsk7-5166|Robot hoàn thành nhiệm vụ theo chỉ lệnh.
+hsk7-5168|Khi lạc đường trong rừng, la bàn rất hữu ích.
+hsk7-5170|Việc này đừng trông mong anh ấy, bản thân anh ấy còn không xuể.
+hsk7-5177|Công ty vi phạm quy định sẽ bị chế tài.
+hsk7-5182|Dân làng ở đây chất phác, nhiệt tình hiếu khách.
+hsk7-5192|Mưa lớn liên tục khiến nước sông dâng cao.
+hsk7-5195|IQ cao chưa chắc đã thành công.
+hsk7-5199|Trong việc này, anh ấy luôn giữ trung lập.
+hsk7-5202|Chiếc áo này kiểu trung tính, nam nữ đều mặc được.
+hsk7-5203|Trung tuần tháng này chúng tôi phải đi Thượng Hải họp.
+hsk7-5204|Trung dung là quan niệm rất quan trọng trong tư tưởng Nho gia.
+hsk7-5206|Chó là loài vật trung thành nhất với chủ.
+hsk7-5207|Anh ấy là khán giả trung thành của chương trình này.
+hsk7-5211|Dù anh ta che đậy thế nào, lời nói dối cuối cùng cũng bị vạch trần.
+hsk7-5214|Bác sĩ phát hiện một khối u nhỏ trong phổi anh ấy.
+hsk7-5215|Người thuộc các chủng tộc khác nhau nên tôn trọng lẫn nhau.
+hsk7-5218|Ai cũng biết hút thuốc có hại cho sức khỏe.
+hsk7-5224|Gần đây anh ấy đặt trọng tâm công việc vào phát triển thị trường.
+hsk7-5227|Dịch vụ của khách sạn này rất chu đáo.
+hsk7-5228|Hoạt động lần này đã được sắp xếp kỹ lưỡng.
+hsk7-5230|Phòng cấp cứu của bệnh viện mở cửa ngày đêm.
+hsk7-5234|Trong sân nhà bà trồng hai cây đào.
+hsk7-5238|Dân số thành phố này tăng dần từng năm.
+hsk7-5243|Mỗi quốc gia đều có chủ quyền riêng.
+hsk7-5248|Anh ấy cho rằng không chủ nghĩa nào thay thế được tư duy độc lập.
+hsk7-5250|Ông nội chống gậy chậm rãi bước tới.
+hsk7-5261|Chiếc chuông lớn này được đúc bằng đồng.
+hsk7-5264|Đứa bé níu áo mẹ không cho mẹ đi.
+hsk7-5265|Ai cũng có sở trường riêng.
+hsk7-5266|Anh ấy đặc biệt từ Thượng Hải đến dự đám cưới của chúng tôi.
+hsk7-5275|Bức tường này được xây bằng gạch đỏ.
+hsk7-5277|Nhờ bạn chuyển lời hỏi thăm của tôi đến bố mẹ bạn.
+hsk7-5283|Thất bại lần này là một bước ngoặt trong cuộc đời anh ấy.
+hsk7-5285|Gần đây tôi đang đọc một cuốn tiểu sử danh nhân.
+hsk7-5288|Năm nay mưa đủ, hoa màu phát triển rất tốt.
+hsk7-5296|Đứng trên đỉnh núi có thể ngắm cảnh mặt trời mọc tráng lệ.
+hsk7-5300|Trên con phố này mới xây mấy tòa nhà cao tầng.
+hsk7-5309|Táo chín rồi, trĩu cong cả cành.
+hsk7-5311|Trung thực là chuẩn mực cơ bản để làm người.
+hsk7-5315|Nhà khoa học này đã có đóng góp xuất sắc cho đất nước.
+hsk7-5320|Cô ấy làm việc gì cũng nghĩ cho người khác.
+hsk7-5323|Thầy tập trung giảng kỹ cách giải bài này.
+hsk7-5324|Giữ một tư thế trong thời gian dài không tốt cho cơ thể.
+hsk7-5325|Trước lời phê bình, anh ấy tỏ thái độ khiêm tốn.
+hsk7-5329|Cô ấy là phóng viên kỳ cựu, từng phỏng vấn nhiều người nổi tiếng.
+hsk7-5331|Sau trận mưa xuân, mảnh đất khô cằn được tưới mát.
+hsk7-5334|Chúng ta phải bảo vệ tốt môi trường cho con cháu đời sau.
+hsk7-5335|Cô ấy vì thấp bé nên từ nhỏ đã rất tự ti.
+hsk7-5337|Sau động đất, nhiều người dân tự phát đi hiến máu.
+hsk7-5340|Ngôi làng này dựa vào sức mình làm xong một con đường.
+hsk7-5342|Anh ấy khuyết tật nhưng không ngừng vươn lên, trở thành nhà văn.
+hsk7-5347|Anh ta ích kỷ quá, chỉ quan tâm lợi ích của mình.
+hsk7-5359|Bộ phim nước ngoài này có phụ đề tiếng Trung.
+hsk7-5363|Tôn chỉ của công ty chúng tôi là khách hàng là trên hết.
+hsk7-5364|Tóm lại những điều trên, phương án này khả thi.
+hsk7-5380|Tên trộm đó bị bắt, suýt nữa bị người ta đánh cho một trận.
+hsk7-5381|Công ty này cung cấp dịch vụ cho thuê ô tô.
+hsk7-5385|Mẹ muốn ngăn nhưng anh ấy vẫn đi.
+hsk7-5387|Có người cố tình cản trở việc thi công công trình này.
+hsk7-5392|Vào tiết Thanh minh, mọi người đi cúng tế tổ tiên.
+hsk7-5394|Có người chuyên lách kẽ hở để trốn nộp thuế.
+hsk7-5395|Anh ấy luôn miệt mài nghiên cứu kỹ thuật này.
+hsk7-5397|Trời hanh quá, môi cô ấy nứt cả ra.
+hsk7-5398|Cảnh sát cuối cùng đã bắt được tên tội phạm này.
+hsk7-5401|Ai cũng có lòng tự trọng của mình.
+hsk7-5403|Vấn đề này tôi nghiền ngẫm mấy ngày mà vẫn chưa hiểu.
+hsk7-5408|Vị lãnh đạo này tác phong giản dị, rất được mọi người quý mến.
+hsk7-5413|Phương châm sống của anh ấy là "không bao giờ bỏ cuộc".
+hsk7-5436|Cuộc sống ngoài giờ của anh ấy đầy thú vị.
+hsk7-5437|Sự nhẫn nại của mỗi người đều có giới hạn nhất định.
+hsk7-5445|Con vật này không phải ngựa cũng chẳng phải lừa, hình dáng rất kỳ quái.
+hsk7-5447|Anh ấy nhất thời hồ đồ, bị những lời đường mật đó lừa.
+hsk7-5456|May mà lính cứu hỏa đến nhanh, không thì cả tòa nhà bị thiêu rụi.
+hsk7-5457|Dù gặp trắc trở lớn thế nào, bạn cũng không được mất ý chí.
+hsk7-5458|Dù thời tiết xấu đến đâu, anh ấy vẫn có mặt đúng giờ.
+hsk7-5460|Mặc ngoài kia mưa gió lớn thế nào, trong nhà vẫn ấm như xuân.
+hsk7-5463|Kết quả này cố nhiên đáng tiếc, nhưng cũng cho chúng ta nhiều bài học.
+hsk7-5471|Cách của anh ấy hơi vụng thật, nhưng nói đi cũng phải nói lại, hiệu quả quả là tốt.
+hsk7-5474|Cười cũng không được, không cười cũng không xong, lúc đó tôi ngượng chết đi được.
+hsk7-5481|Không hiểu sao dạo này anh ấy cứ vô cớ nổi nóng.
+hsk7-5482|Không biết ai chơi ác, xê lệch hết chậu hoa trước cửa.
+hsk7-5486|Nhìn bộ dạng nhếch nhác của bạn kìa, có phải ngã trên đường không?
+hsk7-5487|Nể mặt bạn cũ, lần này bỏ qua cho anh ấy đi.
+hsk7-5496|Thắng thua không quan trọng, cốt là tham gia, đừng quá để ý thứ hạng.
+hsk7-5502|Trong tất cả các môn, thành tích toán của cậu ấy đặc biệt xuất sắc.
+hsk7-5504|Mọi khách hàng có thẻ này đều được giảm giá khi mua sắm.
+hsk7-5506|Mọi người đều đồng ý kế hoạch này, riêng anh ấy vẫn im lặng.
+hsk7-5511|Thấy gương mặt tươi cười của bọn trẻ, cô giáo bất giác cũng cười.
+hsk7-5512|Tan làm đi ngang bưu điện, tôi tiện thể gửi lá thư này.
+hsk7-5515|Nếu chưa quyết được, bạn thử nghe ý kiến bố mẹ xem.
+hsk7-5521|Đã muộn lâu thế này rồi, anh ấy dứt khoát không đi nữa.
+hsk7-5523|Chỉ vì một lần thất bại mà bỏ cuộc thì thật đáng tiếc.
+hsk7-5529|Đợi đến khi thật sự có chuyện mới khắc phục, e là hối cũng đã muộn.
+hsk7-5532|Nghe tiếng chó sủa sau lưng, anh ấy ba chân bốn cẳng chạy trốn vào sân.
+hsk7-5534|Bọn trẻ chỉ mong ngày nào cũng được nghỉ để ở nhà chơi game.
+hsk7-5566|Dù đường sá xa xôi, năm nào anh ấy cũng về thăm bố mẹ.
+hsk7-5572|Anh ấy ăn khỏe lắm, lần nào ăn mì cũng ăn bát to.
+hsk7-5574|Người canh gác nhất thời sơ suất, để phạm nhân chạy mất.
