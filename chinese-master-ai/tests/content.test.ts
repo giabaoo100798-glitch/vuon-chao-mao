@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { expect, it } from 'vitest'
-import { explainWrong, isPunct, isReadable, lessonSentences, lessonSource, makeQuiz, parsePinyin, plain, type Lesson, type LevelInfo, type Sentence, type Word } from '@cma/core'
+import { clipId, explainWrong, isPunct, isReadable, lessonSentences, lessonSource, makeQuiz, parsePinyin, plain, type Lesson, type LevelInfo, type Sentence, type Word } from '@cma/core'
 import { ROOT } from './helpers.ts'
 
 const dir = join(ROOT, 'app/public/content')
@@ -100,4 +100,18 @@ it('âm tiết ở bài luyện âm đều có bản ghi, chữ nào cũng có n
   const strokes = new Set(readdirSync(join(dir, 'strokes')))
   const miss = [...new Set([...words.keys()].flatMap((h) => [...h]))].filter((c) => /\p{Script=Han}/u.test(c) && !strokes.has(`${c.codePointAt(0)!.toString(16)}.json`))
   expect(miss).toEqual([])
+})
+it('mọi câu, và mọi từ không có giọng người thật, đều có bản đọc đóng sẵn', () => {
+  const missing = new Set<string>()
+  const walk = (o: unknown): void => {
+    if (Array.isArray(o)) return o.forEach(walk)
+    if (!o || typeof o !== 'object') return
+    const x = o as Record<string, unknown>
+    const sentence = Array.isArray(x.w) && Array.isArray(x.p)
+    const t = sentence ? (x.w as string[]).join('') : typeof x.h === 'string' && typeof x.p === 'string' && !x.a ? x.h : ''
+    if (t && !existsSync(join(ROOT, 'app/public/audio/c', `${clipId(t)}.mp3`))) missing.add(t)
+    if (!sentence) Object.values(x).forEach(walk)
+  }
+  for (const { l } of levels) { walk(json(`lessons/${l.id}.json`)); walk(json(`words/${l.id}.json`)) }
+  expect([...missing].slice(0, 20), `${missing.size} thiếu`).toEqual([])
 })

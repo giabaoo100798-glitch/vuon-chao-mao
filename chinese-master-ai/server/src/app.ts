@@ -54,7 +54,7 @@ export async function buildApp({ db, config, speech = makeSpeech(config), tutor,
   syncRoutes(app, db, requireUser)
   speechRoutes(app, speech, requireUser)
   aiRoutes(app, tutor, requireUser)
-  app.get('/api/health', async () => ({ ok: true, version: '1.0.3', features: { ai: tutor.enabled, asr: speech.asr, tts: speech.tts, mail: mailer.enabled } }))
+  app.get('/api/health', async () => ({ ok: true, version: '1.0.4', features: { ai: tutor.enabled, asr: speech.asr, tts: speech.tts, mail: mailer.enabled } }))
 
   if (hasWeb()) {
     await app.register(fastifyStatic, {
