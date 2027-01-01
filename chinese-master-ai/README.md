@@ -7,7 +7,7 @@
 | Phần | Nội dung |
 |---|---|
 | Lộ trình | 82 bài: Mất gốc, HSK 1–6, Tiếng Trung công xưởng. Mỗi bài có mục tiêu, từ vựng, ngữ pháp, hội thoại, bài kiểm tra |
-| Từ vựng | 5.236 từ: chữ giản thể, pinyin, nghĩa Việt, âm thanh, câu ví dụ, cách nhớ (Hán Việt, bộ thủ, ghép nghĩa). 4.466 từ có bản ghi giọng người thật |
+| Từ vựng | 5.467 từ: chữ giản thể, pinyin, nghĩa Việt, âm thanh, câu ví dụ, cách nhớ (Hán Việt, bộ thủ, ghép nghĩa). 4.525 từ có bản ghi giọng người thật |
 | Luyện viết | 2.679 chữ: hoạt hình thứ tự nét, viết theo mẫu, tự viết rồi chấm điểm, 214 bộ thủ |
 | Nghe và nói | Chấm thanh điệu, âm đầu, vần; giải thích lỗi bằng tiếng Việt |
 | Phòng nói chuyện | Nói trực tiếp với 4 nhân vật AI: chữ hiện dần khi nói, đáp bằng giọng nói, gợi ý câu, sửa câu, chế độ rảnh tay |

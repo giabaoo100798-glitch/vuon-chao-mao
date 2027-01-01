@@ -1,6 +1,6 @@
 # goc-01 | Tiếng Trung là gì? Pinyin và 4 thanh | 拼音和声调
-> Hiểu pinyin là gì; Đọc được 4 thanh và thanh nhẹ; Phân biệt mā má mǎ mà
-= 妈妈 爸爸 马 骂 妈 吗
+> Hiểu pinyin là gì; Đọc được 4 thanh và thanh nhẹ; Phân biệt mā má mǎ mà; Nói được câu “Ai là ai” và hỏi với 吗
+= 妈妈 爸爸 马 骂 妈 吗 我 你 他 是 不是 好
 % Thanh 1 – cao và ngang :: Giữ giọng cao, ngang, đều như khi bác sĩ bảo “A…”. Cao hơn thanh ngang tiếng Việt. :: mā bā tā gāo shū
 % Thanh 2 – đi lên :: Từ trung bình kéo lên cao, gần như dấu sắc nhưng dài hơn, như khi hỏi “Hả?”. :: má bá tá rén lái
 % Thanh 3 – xuống thấp rồi lên :: Hạ giọng xuống thấp, giữ ở đáy rồi nhấc nhẹ, gần giống dấu hỏi. :: mǎ bǎ tǎ hǎo wǒ
@@ -8,39 +8,68 @@
 * Pinyin là gì? :: Pinyin là cách ghi âm chữ Hán bằng chữ cái Latinh. Mỗi chữ Hán đọc thành MỘT âm tiết, gồm thanh mẫu (phụ âm đầu) + vận mẫu (vần) + thanh điệu. Ví dụ 好 = h + ao + thanh 3 = hǎo.
 * Thanh điệu thay đổi nghĩa :: Giống tiếng Việt, đổi thanh là đổi nghĩa: 妈 mā là mẹ, 马 mǎ là ngựa, 骂 mà là mắng. Thanh nhẹ không có dấu, đọc ngắn và lướt: 妈妈 māma.
 + 妈妈 骂 马 吗 ？ | Mẹ mắng ngựa à?
+* Mẫu câu 1: Ai + 是 + ai :: 是 (shì) nghĩa là “là”. Trật tự giống hệt tiếng Việt: 我 (tôi) + 是 (là) + 妈妈 (mẹ). Muốn nói “không phải là” thì đổi 是 thành 不是 (bú shì).
++ 我 是 妈妈 。 | Tôi là mẹ.
++ 他 是 爸爸 。 | Ông ấy là bố.
++ 他 不是 爸爸 。 | Ông ấy không phải là bố.
+* Mẫu câu 2: câu kể + 吗 ？ :: Thêm 吗 (ma) vào CUỐI câu kể là thành câu hỏi “…không?”, các từ khác giữ nguyên chỗ: 你 好 (bạn khoẻ) → 你 好 吗？ (bạn khoẻ không?).
++ 你 好 吗 ？ | Bạn khoẻ không?
++ 你 是 妈妈 吗 ？ | Chị là mẹ phải không?
++ 他 是 爸爸 吗 ？ | Ông ấy là bố phải không?
 
 # goc-02 | Vận mẫu đơn: a o e i u ü | 单韵母
-> Đọc đúng 6 nguyên âm cơ bản; Phân biệt e với ê, u với ü
-= 一 五 鱼 饿 二
+> Đọc đúng 6 nguyên âm cơ bản; Phân biệt e với ê, u với ü; Nói “Tôi ăn…”, “Tôi không…”
+= 一 五 鱼 饿 二 我 她 去 爱 不 吃
 % a o e :: a như “a” tiếng Việt. o như “ô” hơi tròn môi. e KHÔNG phải “e” mà gần “ơ” kéo dài, môi dẹt. :: bā pō gē hē kě
 % i u ü :: i như “i”. u như “u” tròn môi. ü: giữ lưỡi ở vị trí “i” rồi tròn môi, gần “uy” đọc liền. :: bǐ mǐ shū lǜ nǚ
 % er :: er: đọc “ơ” rồi cong lưỡi lên. :: ér ěr èr
 * Cách viết khi không có phụ âm đầu :: i, u, ü đứng một mình viết thành yi, wu, yu. Ví dụ 一 yī, 五 wǔ, 鱼 yú. Chữ yu thực chất đọc là ü.
 * ü bị mất hai chấm :: Sau j, q, x, chữ ü viết thành u nhưng VẪN đọc là ü: 去 qù đọc “chuỳ” bật hơi, không phải “khu”. Chỉ n và l giữ hai chấm: 女 nǚ, 绿 lǜ.
 + 我 去 。 | Tôi đi.
+* Mẫu câu: Ai + làm gì + cái gì :: Người làm đứng trước, rồi đến hành động, rồi đến vật – giống tiếng Việt: 我 (tôi) + 吃 (ăn) + 鱼 (cá).
++ 我 吃 鱼 。 | Tôi ăn cá.
++ 我 爱 妈妈 。 | Tôi yêu mẹ.
++ 她 吃 鱼 吗 ？ | Cô ấy ăn cá không?
+* Nói “không” với 不 :: 不 (bù) đứng NGAY TRƯỚC hành động hoặc tính chất: 我 不 去 (tôi không đi), 我 不 饿 (tôi không đói).
++ 我 不 去 。 | Tôi không đi.
++ 她 不 吃 鱼 。 | Cô ấy không ăn cá.
++ 我 不 饿 。 | Tôi không đói.
 
 # goc-03 | Thanh mẫu dễ: b p m f – d t n l – g k h | 声母（一）
-> Phân biệt âm bật hơi và không bật hơi; Đọc đúng b/p, d/t, g/k
-= 爸爸 怕 大 他 哥哥 看 喝
+> Phân biệt âm bật hơi và không bật hơi; Đọc đúng b/p, d/t, g/k; Ghép câu Ai + làm gì + cái gì
+= 爸爸 怕 大 他 哥哥 弟弟 看 喝 打 茶 不
 % b – p :: b đọc như “p” nhẹ không rung, KHÔNG phải “b” tiếng Việt. p bật hơi mạnh: đặt tờ giấy trước miệng phải thấy bay. :: bā pá bù pǎo bái pái
 % d – t :: d đọc như “t” tiếng Việt. t đọc như “th” tiếng Việt. :: dà tā dōu tóu dì tī
 % g – k – h :: g như “c/k” tiếng Việt. k tắc ở cuống họng rồi bật hơi. h xát nhẹ, giữa “h” và “kh”. :: gē kě hē gāo kāi hǎo
 % m f n l :: Gần giống tiếng Việt: f như “ph”. Chú ý không lẫn n với l. :: mā fēi nǐ lǐ nán lán
 * Mẹo bật hơi :: Tiếng Trung không phân biệt rung/không rung mà phân biệt BẬT HƠI hay không. Các cặp b–p, d–t, g–k, j–q, zh–ch, z–c chỉ khác nhau ở luồng hơi.
 + 他 怕 ， 我 不 怕 。 | Nó sợ, tôi không sợ.
+* Ôn mẫu câu: Ai + làm gì + cái gì :: Vẫn trật tự cũ, thay bằng từ mới: 爸爸 (bố) + 喝 (uống) + 茶 (trà). Thêm 不 trước động từ để phủ định, thêm 吗 cuối câu để hỏi.
++ 爸爸 喝 茶 。 | Bố uống trà.
++ 哥哥 不 喝 茶 。 | Anh trai không uống trà.
++ 你 喝 茶 吗 ？ | Bạn uống trà không?
++ 弟弟 看 哥哥 。 | Em trai nhìn anh trai.
++ 哥哥 打 弟弟 。 | Anh trai đánh em trai.
++ 你 怕 他 吗 ？ | Bạn sợ anh ấy không?
 
 # goc-04 | Thanh mẫu khó: j q x – zh ch sh r – z c s | 声母（二）
-> Đặt lưỡi đúng cho ba nhóm âm; Không đọc z thành “d”, c thành “k”
-= 七 小 中国 吃 是 人 字 菜 四
+> Đặt lưỡi đúng cho ba nhóm âm; Không đọc z thành “d”, c thành “k”; Nói mình là người nước nào
+= 七 小 中国 越南 吃 是 人 字 菜 四 十 书
 % j – q – x :: Mặt lưỡi áp vòm cứng, miệng dẹt như cười. j gần “ch” tiếng Việt, q như j nhưng bật hơi, x gần “x/s” nhẹ. :: jī qī xī jiā qù xiǎo
 % zh – ch – sh – r :: Cong đầu lưỡi lên vòm cứng. zh gần “tr” miền Trung, ch như zh bật hơi, sh gần “s” nặng, r như sh có rung dây thanh. :: zhōng chī shì rén zhè chē
 % z – c – s :: Đầu lưỡi sau răng. z là “ts” không bật hơi, c là “ts” bật hơi mạnh, s như “x”. :: zì cài sì zǒu cóng sān
 * Vần i đặc biệt :: Sau zh ch sh r z c s, chữ i KHÔNG đọc là “i” mà gần “ư”: 是 shì ≈ “sư”, 四 sì ≈ “xư”, 吃 chī ≈ “trư” bật hơi.
 + 四 是 四 ， 十 是 十 。 | Bốn là bốn, mười là mười. (câu luyện lưỡi nổi tiếng)
+* Nói mình là người nước nào :: Tên nước đứng TRƯỚC 人 (người), ngược với tiếng Việt: 越南 人 = người Việt Nam, 中国 人 = người Trung Quốc.
++ 我 是 越南 人 。 | Tôi là người Việt Nam.
++ 他 是 中国 人 。 | Anh ấy là người Trung Quốc.
++ 你 是 中国 人 吗 ？ | Bạn là người Trung Quốc à?
++ 我 不是 中国 人 。 | Tôi không phải người Trung Quốc.
++ 我 吃 菜 。 | Tôi ăn rau.
 
 # goc-05 | Vận mẫu ghép và âm mũi | 复韵母和鼻韵母
-> Đọc đúng ai ei ao ou, ia ie iao iou, ua uo; Phân biệt -n và -ng
-= 好 有 谢谢 水 人 冷 忙 钱
+> Đọc đúng ai ei ao ou, ia ie iao iou, ua uo; Phân biệt -n và -ng; Tả tính chất với 很; Nói có và không có
+= 好 有 没有 谢谢 水 人 冷 忙 钱 很 狗
 % ai ei ao ou :: ai như “ai”, ei như “ây”, ao như “ao”, ou như “âu”. :: hái bēi hǎo dōu shǒu
 % iu ui un – viết tắt :: iu thực ra là iou (≈ iêu/iâu), ui là uei (≈ uây), un là uen (≈ uân). :: liù jiǔ shuǐ duì chūn
 % an – ang :: -n: đầu lưỡi chạm lợi trên. -ng: cuống lưỡi nâng, miệng mở, hơi ra mũi. :: bān bāng fàn fàng shān shāng
@@ -48,10 +77,19 @@
 % ong, iong, üan, ün :: ong gần “ung”; üan gần “uyên”; ün gần “uyn”. :: zhōng dōng yuǎn yuè yún
 * Vị trí đặt dấu thanh :: Ưu tiên a, rồi đến o, e. Với iu và ui, dấu đặt ở chữ đứng SAU: liù, shuǐ. Khi i mang dấu thanh thì bỏ dấu chấm: nǐ.
 + 我 很 忙 。 | Tôi rất bận.
+* Mẫu câu: Ai + 很 + thế nào :: Khi tả tính chất, thêm 很 (hěn) trước tính từ và KHÔNG dùng 是: 我 很 忙 (tôi bận), không nói 我 是 忙.
++ 水 很 冷 。 | Nước rất lạnh.
++ 他 很 好 。 | Anh ấy rất tốt.
++ 你 忙 吗 ？ | Bạn bận không?
+* Có và không có :: “Có” là 有 (yǒu). “Không có” là 没有 (méiyǒu), không nói 不 有.
++ 我 有 钱 。 | Tôi có tiền.
++ 他 没有 钱 。 | Anh ấy không có tiền.
++ 你 有 水 吗 ？ | Bạn có nước không?
++ 我 有 狗 。 | Tôi có chó.
 
 # goc-06 | Quy tắc biến điệu | 变调
 > Đọc đúng hai thanh 3 đi liền; Biết cách đổi thanh của 不 và 一
-= 你好 很 不 一 一下 不是
+= 你好 很 不 一 一下 不是 水果 喝 去 看 等
 % Thanh 3 + thanh 3 → thanh 2 + thanh 3 :: 你好 viết nǐ hǎo nhưng đọc ní hǎo. :: nǐ hǎo hěn shuǐ guǒ
 * Hai thanh 3 đi liền nhau :: Chữ đầu đọc thành thanh 2. Pinyin vẫn viết thanh 3. Ví dụ 你好 → ní hǎo; 很好 → hén hǎo; 水果 → shuí guǒ.
 + 你 好 ！ | Xin chào!
@@ -61,31 +99,52 @@
 + 他 不 喝 水 。 | Anh ấy không uống nước.
 * Biến điệu của 一 :: 一 đứng một mình hoặc đếm số là thanh 1 (yī). Trước thanh 4 đọc yí (一下 yí xià). Trước thanh 1, 2, 3 đọc yì (一天 yì tiān).
 + 等 一下 ！ | Đợi một chút!
+* Ghép vào câu :: Đọc các câu sau và chú ý chỗ đổi thanh: 很好 đọc hén hǎo, 不是 đọc bú shì, 不去 đọc bú qù, 不喝 giữ nguyên bù hē.
++ 水果 很 好 。 | Hoa quả rất tốt.
++ 他 不是 哥哥 。 | Anh ấy không phải anh trai.
++ 你 去 吗 ？ | Bạn đi không?
++ 我 看 一下 。 | Tôi xem một chút.
 
 # goc-07 | Nét cơ bản và quy tắc viết chữ Hán | 笔画和笔顺
-> Nhận ra 8 nét cơ bản; Nắm quy tắc thứ tự nét; Viết được 10 chữ đầu tiên
-= 一 二 三 十 人 大 小 口 日 中
+> Nhận ra 8 nét cơ bản; Nắm quy tắc thứ tự nét; Viết được 10 chữ đầu tiên; Đếm người với 个
+= 一 二 三 十 人 大 小 口 日 中 上 下 个 有
 * Tám nét cơ bản :: Ngang 横 (一), sổ 竖 (丨), phẩy 撇 (丿), mác 捺 (㇏), chấm 点 (丶), hất 提 (㇀), gập 折 (𠃍), móc 钩 (亅). Mọi chữ Hán đều ghép từ các nét này.
 * Quy tắc thứ tự nét :: 1) Ngang trước sổ sau: 十. 2) Phẩy trước mác sau: 人. 3) Trên trước dưới sau: 三. 4) Trái trước phải sau: 好. 5) Ngoài trước trong sau: 月. 6) Vào nhà rồi mới đóng cửa: 日, 国. 7) Giữa trước hai bên sau: 小.
 * Vì sao phải viết đúng thứ tự? :: Viết đúng thứ tự giúp chữ cân đối, nhớ lâu hơn và gõ chữ viết tay trên điện thoại nhận đúng. Hãy vào mục Luyện viết để xem hoạt hình từng nét và tự viết.
-+ 大 人 小 人 | người lớn, người nhỏ
++ 上 ， 中 ， 下 。 | Trên, giữa, dưới.
+* Đếm người và vật: số + 个 + danh từ :: Giữa số và danh từ phải có một từ đệm gọi là lượng từ. Dùng nhiều nhất là 个 (gè): 三 个 人 = ba người.
++ 三 个 人 。 | Ba người.
++ 十 个 人 。 | Mười người.
++ 人 有 一 个 口 。 | Người có một cái miệng.
 
 # goc-08 | Bộ thủ – chìa khoá nhớ chữ Hán | 部首
-> Hiểu bộ thủ là gì; Nhớ 12 bộ thường gặp; Đoán nghĩa chữ qua bộ thủ
-= 你 妈 吃 河 打 说 想 树 饭 钱
+> Hiểu bộ thủ là gì; Nhớ 12 bộ thường gặp; Đoán nghĩa chữ qua bộ thủ; Nói mình muốn làm gì
+= 你 妈 吃 喝 河 打 说 想 树 饭 钱 水
 * Bộ thủ là gì? :: Bộ thủ là phần gợi NGHĨA của chữ. Khoảng 80% chữ Hán là chữ hình thanh: một phần gợi nghĩa (bộ thủ) + một phần gợi âm. Ví dụ 妈 = 女 (phụ nữ) + 马 mǎ (gợi âm) → mā, mẹ.
 * Mười hai bộ nên nhớ trước :: 亻 người, 女 nữ, 口 miệng, 氵 nước, 扌 tay, 讠 lời nói, 心/忄 tim – cảm xúc, 木 cây, 饣 ăn uống, 钅 kim loại, 火/灬 lửa, 辶 đi lại.
 * Thử đoán nghĩa :: 河 có 氵 → liên quan đến nước (sông). 打 có 扌 → hành động bằng tay (đánh). 说 có 讠 → nói. 钱 có 钅 → kim loại, tiền.
 + 妈妈 说 ： “ 吃 饭 ！ ” | Mẹ nói: “Ăn cơm!”
+* Mẫu câu: 想 + hành động :: 想 (xiǎng) là “muốn”, đặt trước hành động: 我 想 喝 水 = tôi muốn uống nước. “Không muốn” là 不 想.
++ 我 想 吃 饭 。 | Tôi muốn ăn cơm.
++ 我 想 喝 水 。 | Tôi muốn uống nước.
++ 你 想 喝 水 吗 ？ | Bạn muốn uống nước không?
++ 我 不 想 吃 饭 。 | Tôi không muốn ăn cơm.
++ 河 很 大 ， 树 很 大 。 | Con sông rất lớn, cái cây rất to.
 
 # goc-09 | Số đếm, ngày tháng, tiền | 数字
 > Đếm từ 0 đến 100; Nói ngày tháng; Hỏi giá tiền
-= 零 一 二 三 四 五 六 七 八 九 十 百 块 月 号 多少
+= 零 一 二 两 三 四 五 六 七 八 九 十 百 块 月 号 今天 几 多少
 * Ghép số :: 11 = 十一 (mười + một), 20 = 二十, 35 = 三十五. 100 = 一百. Số 2 đứng trước lượng từ dùng 两: 两 个 人 (hai người).
 + 二十五 块 钱 。 | 25 tệ.
 + 两 个 人 。 | Hai người.
 * Ngày tháng :: Tiếng Trung nói từ LỚN đến NHỎ: năm – tháng – ngày. Văn nói dùng 号 cho ngày. Tháng 1 đến 12 là 一月 đến 十二月.
 + 今天 八 月 十 号 。 | Hôm nay là ngày 10 tháng 8.
+* Hỏi số với 几 và 多少 :: 几 (jǐ) hỏi số nhỏ, khoảng dưới 10, hoặc hỏi ngày: 几 号 = ngày mấy. 多少 (duōshao) hỏi số bất kỳ: 多少 钱 = bao nhiêu tiền. Từ để hỏi đứng đúng chỗ của con số.
++ 今天 几 号 ？ | Hôm nay ngày mấy?
++ 今天 五 号 。 | Hôm nay ngày 5.
++ 几 个 人 ？ | Mấy người?
++ 茶 两 块 ， 水 一 块 。 | Trà 2 tệ, nước 1 tệ.
++ 一百 块 钱 。 | 100 tệ.
 ~ Ở cửa hàng
 Lan: 这个 多少 钱 ？ | Cái này bao nhiêu tiền?
 Người bán: 十五 块 。 | 15 tệ.
@@ -93,11 +152,16 @@ Lan: 好 ， 谢谢 ！ | Được, cảm ơn!
 
 # goc-10 | Chào hỏi và lịch sự | 打招呼
 > Chào, cảm ơn, xin lỗi, tạm biệt; Nói câu đầu tiên hoàn chỉnh
-= 你好 您 谢谢 不客气 对不起 没关系 再见 请 老师
+= 你好 您 谢谢 不客气 对不起 没关系 再见 请 坐 喝 茶 老师 学生
 * Chào lịch sự với 您 :: 您 (nín) là cách nói kính trọng của 你, dùng với người lớn tuổi, cấp trên, khách hàng. 您好 trang trọng hơn 你好.
 + 老师 ， 您 好 ！ | Em chào thầy/cô ạ!
 * Cặp câu đáp lại :: 谢谢 → 不客气 (không có gì). 对不起 → 没关系 (không sao). Học theo cặp để phản xạ nhanh.
 + 对不起 ！ — 没关系 。 | Xin lỗi! – Không sao.
+* Mời lịch sự với 请 :: 请 (qǐng) + hành động = mời, xin mời: 请 坐 (mời ngồi), 请 喝 茶 (mời uống trà).
++ 请 坐 ！ | Mời ngồi!
++ 请 喝 茶 。 | Mời uống trà.
++ 您 是 老师 吗 ？ | Thầy là giáo viên ạ?
++ 我 是 学生 。 | Tôi là học sinh.
 ~ Gặp thầy giáo ở trường
 Nam: 老师 ， 您 好 ！ | Em chào thầy ạ!
 Thầy Vương: 你 好 ！ 请 坐 。 | Chào em! Mời ngồi.

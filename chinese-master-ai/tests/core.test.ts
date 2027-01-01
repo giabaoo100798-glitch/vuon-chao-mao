@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import {
-  applySandhi, assess, checkWriting, dueCards, gradeOrder, gradeTranslationOffline, makeQuiz, markTone, newCard, parsePinyin, previewIntervals, review, similarity, streak, summarise, trackPitch,
+  applySandhi, assess, checkWriting, dueCards, explainWrong, gradeOrder, gradeTranslationOffline, makeQuiz, markTone, newCard, parsePinyin, previewIntervals, review, similarity, streak, summarise, trackPitch,
   type OrderQuestion, type Pt, type Sentence, type StudyEvent, type TranslateQuestion, type Word,
 } from '@cma/core'
 import { decodeWav } from '../server/src/speech/wav.ts'
@@ -81,6 +81,23 @@ describe('bài kiểm tra', () => {
     expect(new Set(q.map((x) => x.kind)).size).toBe(6)
     for (const x of q) if ('options' in x) { expect(new Set(x.options).size).toBe(4); expect(x.options[x.answer]).toBeTruthy() }
     expect(makeQuiz(src, 12, 7)).toEqual(q)
+  })
+  it('trả lời sai thì chỉ rõ sai ở đâu và sửa thế nào', () => {
+    const s: Sentence = { w: ['妈妈', '骂', '马', '吗', '？'], p: ['mā ma', 'mà', 'mǎ', 'ma', ''], vi: 'Mẹ mắng ngựa à?' }
+    const find = (h: string) => ({ h, p: 'x', vi: 'nghĩa ' + h })
+    const base = { id: '', prompt: '', explain: '', s }
+    const order = (t: string) => explainWrong({ ...base, kind: 'sap-xep', vi: s.vi, tokens: [], answer: ['妈妈', '骂', '马', '吗'] }, t, find)
+    expect(order('妈妈 吗 骂 马').where).toEqual(['“吗” phải đứng cuối câu, sau “马”.'])
+    expect(order('妈妈 吗 骂 马').fix.join()).toContain('CUỐI câu')
+    expect(order('骂 妈妈 马 吗').where).toHaveLength(1)
+    const from = [{ h: '妈', p: 'mā', vi: 'mẹ' }, { h: '吗', p: 'ma', vi: '…không?' }, { h: '马', p: 'mǎ', vi: 'con ngựa' }]
+    const q = { ...base, kind: 'dien-tu' as const, text: '', from, options: ['妈', '吗', '马'], answer: 1 }
+    const x = explainWrong(q, '马', find)
+    expect(x.where[0]).toContain('妈妈骂马马？'); expect(x.where[1]).toContain('chỉ khác thanh điệu')
+    expect(x.gloss.map((g) => g.h)).toEqual(['妈妈', '骂', '马', '吗'])
+    const t = { ...base, kind: 'dich' as const, dir: 'vi-zh' as const, source: s.vi, answer: '妈妈骂马吗？' }
+    expect(explainWrong(t, '妈妈骂马', find).where.join()).toContain('thiếu: 吗')
+    expect(explainWrong(t, 'mama', find).where.join()).toContain('chữ Hán')
   })
   it('chấm sắp xếp và dịch', () => {
     const o = makeQuiz(src, 4, 1, ['sap-xep'])[0] as OrderQuestion

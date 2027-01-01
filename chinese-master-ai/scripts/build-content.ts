@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { basename } from 'node:path'
 import { pinyin as pinyinPro } from 'pinyin-pro'
 import { markTone, parsePinyin, parseSyllable } from '../packages/core/src/pinyin.ts'
-import { isPunct, type CharInfo, type Lesson, type LevelId, type LevelInfo, type Radical, type Sentence, type Word } from '../packages/core/src/types.ts'
+import { isFree, isPunct, type CharInfo, type Lesson, type LevelId, type LevelInfo, type Radical, type Sentence, type Word } from '../packages/core/src/types.ts'
 import { isHan, lessonFiles, lines, ROOT } from './lib/content.ts'
 
 const OUT = `${ROOT}/app/public/content`
@@ -102,15 +102,18 @@ function checkSentence(s: Sentence, where: string): void {
   })
 }
 
+/** Từ ngoài danh sách HSK: cấp lấy theo bài đầu tiên dùng đến. */
+const floating = new Set<string>()
 const own = new Map<string, Sentence[]>()
 const addOwn = (h: string, s: Sentence) => { (own.get(h) ?? own.set(h, []).get(h)!).push(s) }
 {
   const pending: Array<[string, string, string]> = []
-  for (const [level, file] of [...LEVELS.filter((l) => l.id.startsWith('hsk')).map((l) => [l.id, l.id] as const), ['xuong', 'xuong'] as const, ['goc', 'khac'] as const]) {
+  for (const [level, file] of [...LEVELS.filter((l) => l.id.startsWith('hsk')).map((l) => [l.id, l.id] as const), ['xuong', 'xuong'] as const, ['goc', 'khac'] as const, ['goc', 'trong-bai'] as const]) {
     for (const l of lines(`${ROOT}/content/words/${file}.txt`)) {
       const [h, vi, exZh, exVi, p] = l.split('|').map((x) => x.trim())
       if (!h || !vi) { warn(`${file}: dòng hỏng "${l}"`); continue }
       if (!entries.has(h)) entries.set(h, { h, vi: overrides.get(h)?.vi || vi, level })
+      if (level === 'goc') floating.add(h)
       if (p) overrides.set(h, { p, vi: undefined })
       if (exZh) pending.push([h, exZh, exVi ?? ''])
     }
@@ -173,6 +176,28 @@ for (const file of lessonFiles()) {
   }
   for (const l of list) if (!l.goals.length || !l.words.length || !l.grammar.length) warn(`${l.id}: thiếu mục tiêu, từ vựng hoặc ngữ pháp`)
   lessons.set(level, list)
+}
+
+/** Những từ đã dạy tính tới lúc gặp mỗi từ lần đầu, để chọn câu ví dụ vừa sức. */
+const taughtAt = new Map<string, Set<string>>()
+{
+  let path = new Set<string>()
+  for (const { id } of LEVELS) {
+    if (id === 'xuong') path = new Set(['goc', 'hsk1'].flatMap((x) => lessons.get(x as LevelId)!.flatMap((l) => [...l.words, ...l.extra!])))
+    for (const l of lessons.get(id) ?? []) {
+      for (const h of l.words) path.add(h)
+      const used = [...l.grammar.flatMap((g) => g.ex), ...(l.dialogue?.lines.map((x) => x.s) ?? [])].flatMap((s) => s.w)
+      l.extra = [...new Set(used)].filter((h) => !path.has(h) && entries.has(h))
+      for (const h of used) if (!entries.has(h) && !isFree(h)) warn(`${l.id}: câu có từ "${h}" chưa có nghĩa, hãy thêm vào content/words/trong-bai.txt`)
+      for (const h of l.extra) path.add(h)
+      const now = new Set(path)
+      for (const h of [...l.words, ...l.extra]) {
+        if (!taughtAt.has(h)) taughtAt.set(h, now)
+        if (floating.delete(h)) entries.get(h)!.level = id
+      }
+    }
+  }
+  for (const h of floating) warn(`"${h}" không có trong bài học nào`)
 }
 
 // ───── 3. Câu ví dụ từ hsk-sentences-audio, bản dịch tiếng Việt của dự án ─────
@@ -297,8 +322,12 @@ function build(e: Entry): Word {
     if (hard && uniq.length > 1) mem.push(`${hard}: ${structure(hard)}`)
   }
   const seen = new Set<string>()
+  const at = taughtAt.get(e.h)
+  const strange = (s: Sentence) => (at ? s.w.filter((w) => !at.has(w) && !isFree(w)).length : 0)
   const ex = [...(own.get(e.h) ?? []), ...(bySentenceWord.get(e.h) ?? [])].filter((s) => { const k = s.w.join(''); if (seen.has(k)) return false; seen.add(k); return true })
-    .sort((a, b) => score(a) - score(b)).slice(0, 2)
+    .sort((a, b) => strange(a) - strange(b) || score(a) - score(b))
+    // Người mới chỉ xem câu đọc được hết; từ ở cấp cao hơn thì giữ thêm một câu khó.
+    .filter((s, i) => i === 0 || !at || at.size > 320 || strange(s) === 0).slice(0, 2)
   const a = audioOf(e.h, p)
   const w: Word = { h: e.h, p, vi: e.vi, level: e.level, ex, mem: mem.filter(Boolean).join(' ') }
   if (hv) w.hv = hv
@@ -325,7 +354,7 @@ for (const d of ['lessons', 'words', 'strokes']) mkdirSync(`${OUT}/${d}`, { recu
 const files = new Map<string, string>()
 const emit = (f: string, data: unknown) => files.set(f, JSON.stringify(data))
 
-const inLesson = new Set([...lessons.values()].flat().flatMap((l) => l.words))
+const inLesson = new Set([...lessons.values()].flat().flatMap((l) => [...l.words, ...(l.extra ?? [])]))
 const PACK = 20
 const info: LevelInfo[] = LEVELS.map((L) => {
   const ls = lessons.get(L.id) ?? []
@@ -333,7 +362,7 @@ const info: LevelInfo[] = LEVELS.map((L) => {
   const rest = all.filter((w) => !inLesson.has(w.h))
   emit(`lessons/${L.id}.json`, ls)
   emit(`words/${L.id}.json`, { words: all, rest: rest.map((w) => w.h) })
-  return { id: L.id, name: L.name, desc: L.desc, lessons: ls.map((l) => ({ id: l.id, title: l.title, zh: l.zh, count: l.words.length })), wordCount: all.length, packs: Math.ceil(rest.length / PACK) }
+  return { id: L.id, name: L.name, desc: L.desc, lessons: ls.map((l) => ({ id: l.id, title: l.title, zh: l.zh, count: l.words.length })), wordCount: new Set([...all.map((w) => w.h), ...ls.flatMap((l) => [...l.words, ...l.extra!])]).size, packs: Math.ceil(rest.length / PACK) }
 })
 emit('chars.json', chars)
 emit('radicals.json', radicals)

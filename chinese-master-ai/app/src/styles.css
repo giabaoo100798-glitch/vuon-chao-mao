@@ -134,6 +134,11 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: .85; }
 .opt.zh { font-size: 1.25rem; }
 .opt.right { background: var(--jade-soft); box-shadow: inset 0 0 0 2px var(--jade); }
 .opt.wrong { background: var(--red-soft); box-shadow: inset 0 0 0 2px var(--red); }
+.token .py { display: block; font: 500 .8125rem/1.3 'Be Vietnam Pro', sans-serif; text-align: center; }
+.why h3 { display: flex; align-items: center; gap: 6px; margin-bottom: 2px; }
+.why > div + div { margin-top: 4px; }
+.gloss { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.gloss li { display: flex; align-items: baseline; gap: 6px; }
 .slots { min-height: 62px; border-radius: 14px; background: var(--sunk); padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; }
 .token { min-height: 42px; padding: 6px 14px; border-radius: 10px; background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--line); font: 500 1.1875rem/1.4 var(--zh); }
 .foot { position: sticky; bottom: 0; margin: 0 calc(var(--gut) * -1); padding: 12px var(--gut) calc(12px + env(safe-area-inset-bottom)); background: var(--bg); z-index: 4; }

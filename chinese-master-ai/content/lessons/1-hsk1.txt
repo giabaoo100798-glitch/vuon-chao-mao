@@ -7,6 +7,12 @@
 * Hỏi với 什么 :: 什么 (cái gì) đứng đúng chỗ của câu trả lời, không đảo lên đầu câu – giống tiếng Việt: “Bạn tên là gì?”
 + 你 叫 什么 名字 ？ | Bạn tên là gì?
 + 这 是 什么 ？ | Đây là cái gì?
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 你 是 老师 吗 ？ | Bạn là giáo viên à?
++ 她 叫 什么 名字 ？ | Cô ấy tên là gì?
++ 我 认识 他 。 | Tôi quen anh ấy.
++ 你 认识 她 吗 ？ | Bạn có quen cô ấy không?
++ 她 是 中国 人 。 | Cô ấy là người Trung Quốc.
 ~ Ngày đầu đi học
 Vương Phương: 你 好 ！ 你 叫 什么 名字 ？ | Xin chào! Bạn tên là gì?
 Nam: 我 叫 阿南 。 你 呢 ？ | Mình tên Nam. Còn bạn?
@@ -24,6 +30,12 @@ Nam: 我 也 很 高兴 ！ | Mình cũng rất vui!
 * Có và không có :: “có” là 有, phủ định là 没有, KHÔNG nói 不有.
 + 我 有 一 个 儿子 。 | Tôi có một con trai.
 + 他 没有 女儿 。 | Anh ấy không có con gái.
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 这 是 我 妈妈 。 | Đây là mẹ tôi.
++ 我 爱 我 的 家 。 | Tôi yêu gia đình tôi.
++ 你 有 儿子 吗 ？ | Bạn có con trai không?
++ 她 的 女儿 五 岁 。 | Con gái cô ấy 5 tuổi.
++ 他 妈妈 不 是 医生 。 | Mẹ anh ấy không phải bác sĩ.
 ~ Xem ảnh gia đình
 Lan: 你 家 有 几 个 人 ？ | Nhà bạn có mấy người?
 Tiểu Vương: 我 家 有 四 个 人 ： 爸爸 、 妈妈 、 妹妹 和 我 。 | Nhà mình có bốn người: bố, mẹ, em gái và mình.
@@ -41,6 +53,12 @@ Tiểu Vương: 他 是 医生 。 | Bố mình là bác sĩ.
 * Thời gian đứng trước động từ :: Tiếng Việt nói “Tôi đi làm lúc 7 giờ”, tiếng Trung phải nói “Tôi 7 giờ đi làm”. Thời gian đặt sau chủ ngữ hoặc đầu câu, không đặt cuối câu.
 + 我 七 点 去 工作 。 | Tôi đi làm lúc 7 giờ.
 + 明天 下午 我 没有 时间 。 | Chiều mai tôi không có thời gian.
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 今天 是 几 月 几 号 ？ | Hôm nay là ngày mấy tháng mấy?
++ 现在 是 中午 。 | Bây giờ là buổi trưa.
++ 你 几 点 睡觉 ？ | Mấy giờ bạn đi ngủ?
++ 我 十 点 睡觉 。 | Tôi đi ngủ lúc 10 giờ.
++ 昨天 我 没有 时间 。 | Hôm qua tôi không có thời gian.
 ~ Hẹn giờ xem phim
 Lan: 今天 星期 几 ？ | Hôm nay thứ mấy?
 Tiểu Vương: 今天 星期五 。 | Hôm nay thứ Sáu.
@@ -58,6 +76,12 @@ Tiểu Vương: 在 学校 前面 。 | Ở trước cổng trường.
 * Câu hỏi với 吗 :: Thêm 吗 vào cuối câu trần thuật để hỏi có/không, không đổi trật tự từ.
 + 你 喝 水 吗 ？ | Bạn uống nước không?
 + 中国 菜 好吃 吗 ？ | Món Trung Quốc ngon không?
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 你 喜欢 什么 水果 ？ | Bạn thích hoa quả gì?
++ 我 喜欢 喝 茶 。 | Tôi thích uống trà.
++ 今天 很 热 ， 我 想 喝 水 。 | Hôm nay nóng, tôi muốn uống nước.
++ 他 不 想 吃 米饭 。 | Anh ấy không muốn ăn cơm.
++ 饭店 的 菜 很 好吃 。 | Món ăn của quán rất ngon.
 ~ Trong quán ăn
 Phục vụ: 您 好 ！ 您 想 吃 什么 ？ | Chào anh! Anh muốn ăn gì?
 Nam: 我 想 吃 米饭 和 中国 菜 。 | Tôi muốn ăn cơm với món Trung Quốc.
@@ -74,6 +98,12 @@ Nam: 我 想 吃 两 个 苹果 。 | Tôi muốn ăn hai quả táo.
 + 这 件 衣服 很 漂亮 。 | Cái áo này rất đẹp.
 * 这 và 那 :: 这 = này, 那 = kia. Đứng TRƯỚC danh từ và cần lượng từ: 这 个 杯子 = cái cốc này.
 + 那 个 杯子 多少 钱 ？ | Cái cốc kia bao nhiêu tiền?
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 你 想 买 什么 ？ | Bạn muốn mua gì?
++ 我 去 商店 买 东西 。 | Tôi đi cửa hàng mua đồ.
++ 这 本 书 多少 钱 ？ | Quyển sách này bao nhiêu tiền?
++ 那 件 衣服 太 大 了 。 | Cái áo kia to quá.
++ 这 个 苹果 很 小 。 | Quả táo này rất nhỏ.
 ~ Ở cửa hàng quần áo
 Lan: 请问 ， 这 件 衣服 多少 钱 ？ | Cho hỏi, cái áo này bao nhiêu tiền?
 Người bán: 八十 块 。 | 80 tệ.
@@ -90,6 +120,12 @@ Lan: 很 漂亮 ！ 我 买 这 件 。 | Đẹp quá! Tôi mua cái này.
 * 在 + nơi chốn + động từ :: Nơi chốn đứng TRƯỚC động từ: 我 在 学校 学习 = Tôi học ở trường.
 + 他 在 医院 工作 。 | Anh ấy làm việc ở bệnh viện.
 + 我 住 在 北京 。 | Tôi sống ở Bắc Kinh.
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 你 家 在 哪儿 ？ | Nhà bạn ở đâu?
++ 医院 在 学校 后面 。 | Bệnh viện ở phía sau trường học.
++ 狗 在 椅子 下面 。 | Con chó ở dưới ghế.
++ 杯子 里 有 水 。 | Trong cốc có nước.
++ 桌子 上 有 三 本 书 。 | Trên bàn có ba quyển sách.
 ~ Tìm con mèo
 Mẹ: 小猫 在 哪儿 ？ | Con mèo con ở đâu?
 Con: 在 桌子 下面 吗 ？ | Ở dưới bàn à?
@@ -105,6 +141,12 @@ Con: 看见 了 ！ 它 在 椅子 上 睡觉 。 | Thấy rồi! Nó đang ng�
 * 会 và 能 :: 会 = biết làm nhờ học; 能 = có thể (điều kiện, khả năng). 我 会 开车 = tôi biết lái xe; 今天 不 能 开车 = hôm nay không thể lái.
 + 我 会 说 汉语 。 | Tôi biết nói tiếng Trung.
 + 明天 你 能 来 吗 ？ | Ngày mai bạn đến được không?
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 我 坐 飞机 去 中国 。 | Tôi đi Trung Quốc bằng máy bay.
++ 火车站 在 哪儿 ？ | Ga tàu ở đâu?
++ 他 今天 不 能 来 。 | Hôm nay anh ấy không đến được.
++ 你 会 开车 吗 ？ | Bạn có biết lái xe không?
++ 我 明天 回 北京 。 | Ngày mai tôi về Bắc Kinh.
 ~ Ra sân bay
 Nam: 你 明天 怎么 去 北京 ？ | Mai bạn đi Bắc Kinh bằng gì?
 Tiểu Lý: 坐 飞机 去 。 | Đi máy bay.
@@ -122,6 +164,12 @@ Tiểu Lý: 星期六 回来 。 | Thứ Bảy về.
 * 太…了 :: 太 + tính từ + 了 = quá…: 太 热 了! = Nóng quá! Phủ định 不 太 = không… lắm.
 + 这 个 菜 太 多 了 ！ | Món này nhiều quá!
 + 我 不 太 高兴 。 | Tôi không vui lắm.
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 今天 天气 很 好 。 | Hôm nay thời tiết rất đẹp.
++ 明天 下雨 吗 ？ | Ngày mai có mưa không?
++ 水 太 少 了 。 | Nước ít quá.
++ 北京 很 冷 。 | Bắc Kinh rất lạnh.
++ 昨天 天气 怎么样 ？ | Hôm qua thời tiết thế nào?
 ~ Gọi điện hỏi thăm
 Mẹ: 喂 ， 北京 天气 怎么样 ？ | Alo, thời tiết Bắc Kinh thế nào?
 Con: 太 冷 了 ！ 昨天 下雪 了 。 | Lạnh lắm ạ! Hôm qua có tuyết rơi.
@@ -137,6 +185,12 @@ Mẹ: 多 喝 热水 ！ | Nhớ uống nhiều nước ấm!
 + 他 没 来 学校 。 | Anh ấy không đến trường.
 * 一点儿 :: “Một chút”. Đứng sau động từ hoặc tính từ: 我 会 说 一点儿 汉语 = Tôi biết nói một chút tiếng Trung.
 + 请 喝 一点儿 茶 。 | Mời uống chút trà.
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 我 在 学校 学习 汉语 。 | Tôi học tiếng Trung ở trường.
++ 你 会 写 这 个 字 吗 ？ | Bạn biết viết chữ này không?
++ 我 的 同学 会 说 汉语 。 | Bạn học của tôi biết nói tiếng Trung.
++ 我 买 了 电脑 。 | Tôi đã mua máy tính.
++ 老师 说 汉语 ， 我 听 。 | Thầy giáo nói tiếng Trung, tôi nghe.
 ~ Hỏi chuyện học hành
 Cô Lý: 你 会 说 汉语 吗 ？ | Em biết nói tiếng Trung không?
 Nam: 会 说 一点儿 。 | Em biết nói một chút ạ.
@@ -153,6 +207,12 @@ Nam: 我 学习 了 十 个 字 。 | Em học được mười chữ ạ.
 + 她 在 打电话 。 | Cô ấy đang gọi điện thoại.
 * 都 – đều :: 都 đứng SAU chủ ngữ và TRƯỚC động từ: 我们 都 是 学生 = Chúng tôi đều là học sinh.
 + 他们 都 喜欢 看 电影 。 | Họ đều thích xem phim.
+* Luyện thêm mẫu câu :: Các câu dưới đây chỉ dùng từ và mẫu câu đã học. Nghe từng câu, đọc theo 2–3 lần, rồi che tiếng Việt thử nhớ nghĩa.
++ 他 是 我 的 朋友 。 | Anh ấy là bạn của tôi.
++ 你 喜欢 看 电影 吗 ？ | Bạn có thích xem phim không?
++ 谁 会 说 汉语 ？ | Ai biết nói tiếng Trung?
++ 我 请 你 吃 米饭 。 | Tôi mời bạn ăn cơm.
++ 我们 都 是 学生 。 | Chúng tôi đều là học sinh.
 ~ Rủ đi xem phim
 Lan: 喂 ， 你 好 ！ 你 在 做 什么 呢 ？ | Alo, chào bạn! Bạn đang làm gì đấy?
 Tiểu Vương: 我 在 家 看 书 呢 。 | Mình đang đọc sách ở nhà.

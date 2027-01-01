@@ -1,5 +1,5 @@
 import { isPunct, plain, type Lesson, type Word } from '@cma/core'
-import { BookText, Check, ChevronRight, ClipboardCheck, GraduationCap, MessagesSquare, Mic, PenLine, Play, Volume2 } from 'lucide-react'
+import { BookPlus, BookText, Check, ChevronRight, ClipboardCheck, GraduationCap, MessagesSquare, Mic, PenLine, Play, Volume2 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { play, stopAudio } from '../lib/audio.ts'
@@ -9,11 +9,11 @@ import { Loading, Page, Pinyin, Say, SaySyllable, SentenceView, sentenceSound, T
 import { SpeakPad } from '../ui/SpeakPad.tsx'
 import { WritePad } from '../ui/WritePad.tsx'
 
-type Step = 'am' | 'tu' | 'ngu-phap' | 'hoi-thoai' | 'viet' | 'noi'
+type Step = 'am' | 'tu' | 'them' | 'ngu-phap' | 'hoi-thoai' | 'viet' | 'noi'
 const STEP: Record<Step, [string, typeof Mic]> = {
-  am: ['Luyện âm', Volume2], tu: ['Từ vựng', BookText], 'ngu-phap': ['Ngữ pháp', GraduationCap], 'hoi-thoai': ['Hội thoại', MessagesSquare], viet: ['Viết chữ', PenLine], noi: ['Luyện nói', Mic],
+  am: ['Luyện âm', Volume2], tu: ['Từ vựng', BookText], them: ['Từ mới trong câu', BookPlus], 'ngu-phap': ['Ngữ pháp', GraduationCap], 'hoi-thoai': ['Hội thoại', MessagesSquare], viet: ['Viết chữ', PenLine], noi: ['Luyện nói', Mic],
 }
-const stepsOf = (l: Lesson): Step[] => [...(l.sounds ? ['am' as const] : []), ...(l.words.length ? ['tu' as const] : []), ...(l.grammar.length ? ['ngu-phap' as const] : []), ...(l.dialogue ? ['hoi-thoai' as const] : []), ...(l.words.length ? ['viet' as const, 'noi' as const] : [])]
+const stepsOf = (l: Lesson): Step[] => [...(l.sounds ? ['am' as const] : []), ...(l.words.length ? ['tu' as const] : []), ...(l.extra?.length ? ['them' as const] : []), ...(l.grammar.length ? ['ngu-phap' as const] : []), ...(l.dialogue ? ['hoi-thoai' as const] : []), ...(l.words.length ? ['viet' as const, 'noi' as const] : [])]
 
 export function LessonPage() {
   const { id = '' } = useParams()
@@ -21,11 +21,11 @@ export function LessonPage() {
   const { data, error, retry } = useLoad(async () => {
     const f = await findLesson(id)
     if (!f) throw new Error('Không tìm thấy bài học này.')
-    return { ...f, words: await getWords(f.lesson.words) }
+    return { ...f, words: await getWords(f.lesson.words), extra: await getWords(f.lesson.extra ?? []) }
   }, [id])
   const p = useStore(() => lessonOf(id))
   if (!data) return <Page title="Bài học" back="/hoc"><Loading error={error} retry={retry} /></Page>
-  const { lesson, level, words, next } = data
+  const { lesson, level, words, extra, next } = data
   const steps = stepsOf(lesson)
   const step = q.get('phan') as Step | null
   const go = (s: Step | null) => { if (step) touchLesson(id, step); setQ(s ? { phan: s } : {}, { replace: !!step && !!s }); scrollTo(0, 0) }
@@ -36,6 +36,7 @@ export function LessonPage() {
       <Page title={STEP[step][0]} back={`/bai/${id}`}>
         {step === 'am' && <Sounds l={lesson} />}
         {step === 'tu' && <Words words={words} onEnd={() => touchLesson(id, 'tu')} />}
+        {step === 'them' && <><p className="muted">Những từ này có trong câu mẫu và hội thoại của bài. Xem qua trước để đọc câu nào cũng hiểu.</p><Words words={extra} onEnd={() => touchLesson(id, 'them')} /></>}
         {step === 'ngu-phap' && lesson.grammar.map((g, i) => <section key={i} className="card stack"><h2>{g.title}</h2><p>{g.body}</p>{g.ex.map((s, k) => <SentenceView key={k} s={s} />)}</section>)}
         {step === 'hoi-thoai' && <DialogueView l={lesson} />}
         {step === 'viet' && <Writing words={words} />}
@@ -49,7 +50,7 @@ export function LessonPage() {
       <div className="stack"><h1>{lesson.title}</h1><p className="zh muted" style={{ fontSize: '1.25rem' }}>{lesson.zh}</p></div>
       <section className="card stack"><h2>Sau bài này bạn sẽ</h2><ul className="stack tight">{lesson.goals.map((g) => <li key={g} className="row" style={{ alignItems: 'flex-start' }}><Check size={19} color="var(--jade)" style={{ flex: 'none', marginTop: 3 }} /><span>{g}</span></li>)}</ul></section>
       <ol className="list">
-        {steps.map((s) => { const [t, Icon] = STEP[s]; return <li key={s} className="item" style={{ padding: 0 }}><button className="item" onClick={() => go(s)}><Icon size={22} /><span className="grow"><b>{t}</b>{s === 'tu' && <span className="muted small"> · {words.length} từ</span>}</span>{p?.steps.includes(s) ? <Check size={20} color="var(--jade)" aria-label="Đã học" /> : <ChevronRight size={20} />}</button></li> })}
+        {steps.map((s) => { const [t, Icon] = STEP[s]; return <li key={s} className="item" style={{ padding: 0 }}><button className="item" onClick={() => go(s)}><Icon size={22} /><span className="grow"><b>{t}</b>{(s === 'tu' || s === 'them') && <span className="muted small"> · {(s === 'tu' ? words : extra).length} từ</span>}</span>{p?.steps.includes(s) ? <Check size={20} color="var(--jade)" aria-label="Đã học" /> : <ChevronRight size={20} />}</button></li> })}
         <li className="item" style={{ padding: 0 }}><Link className="item" to={`/kiem-tra/bai/${id}`}><ClipboardCheck size={22} /><span className="grow"><b>Kiểm tra</b><span className="muted small"> · cần 70 điểm{p?.best ? `, cao nhất ${p.best}` : ''}</span></span>{p?.done ? <Check size={20} color="var(--jade)" aria-label="Đã đạt" /> : <ChevronRight size={20} />}</Link></li>
       </ol>
       {p?.done && next && <Link className="btn soft full" to={`/bai/${next}`}>Sang bài tiếp theo</Link>}

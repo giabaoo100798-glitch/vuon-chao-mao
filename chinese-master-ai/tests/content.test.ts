@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { expect, it } from 'vitest'
-import { isPunct, lessonSource, makeQuiz, parsePinyin, plain, type Lesson, type LevelInfo, type Sentence, type Word } from '@cma/core'
+import { explainWrong, isPunct, isReadable, lessonSentences, lessonSource, makeQuiz, parsePinyin, plain, type Lesson, type LevelInfo, type Sentence, type Word } from '@cma/core'
 import { ROOT } from './helpers.ts'
 
 const dir = join(ROOT, 'app/public/content')
@@ -45,7 +45,30 @@ it('mỗi bài có mục tiêu, từ, ngữ pháp, tạo được bài kiểm tr
     for (const s of [...l.grammar.flatMap((g) => g.ex), ...(l.dialogue?.lines.map((y) => y.s) ?? [])]) checkSentence(s, l.id)
     const list = l.words.map((h) => words.get(h)!)
     expect(list.every(Boolean), l.id).toBe(true)
-    expect(makeQuiz(lessonSource(l, list, x.words), 12, 3).length, l.id).toBe(12)
+    expect(l.extra, l.id).toBeDefined()
+  }
+})
+it('bài học và bài kiểm tra chỉ dùng từ đã dạy', () => {
+  const path = (id: string) => (id === 'xuong' ? ['goc', 'hsk1', 'xuong'] : levels.map((x) => x.l.id).slice(0, levels.findIndex((x) => x.l.id === id) + 1))
+  for (const x of levels) {
+    const taught = new Set(levels.filter((y) => path(x.l.id).includes(y.l.id) && y !== x).flatMap((y) => y.lessons).flatMap((l) => [...l.words, ...l.extra!]))
+    for (const l of x.lessons) {
+      for (const h of [...l.words, ...l.extra!]) taught.add(h)
+      for (const s of lessonSentences(l)) expect(isReadable(s, taught), `${l.id}: ${plain(s)}`).toBe(true)
+      const src = lessonSource(l, l.words.map((h) => words.get(h)!), [...taught].map((h) => words.get(h)!))
+      for (let seed = 1; seed <= 12; seed++) {
+        const q = makeQuiz(src, 12, seed)
+        expect(q.length, l.id).toBe(12)
+        for (const y of q) {
+          if (y.s) expect(isReadable(y.s, taught), `${l.id}: ${plain(y.s)}`).toBe(true)
+          if ('from' in y) for (const f of y.from) expect(taught.has(f.h), `${l.id}: ${f.h}`).toBe(true)
+          if (x.l.id === 'goc') expect(y.kind, l.id).not.toBe('dich')
+          const e = explainWrong(y, y.kind === 'sap-xep' ? [...y.answer].reverse().join(' ') : 'from' in y ? y.options[(y.answer + 1) % 4]! : '', (h) => words.get(h))
+          if (y.kind !== 'noi') expect(e.fix.length, `${l.id} ${y.kind}`).toBeGreaterThan(0)
+          if (y.kind !== 'noi' && y.kind !== 'dich') expect(e.where.length, `${l.id} ${y.kind} ${y.explain}`).toBeGreaterThan(0)
+        }
+      }
+    }
   }
 })
 it('âm tiết ở bài luyện âm đều có bản ghi, chữ nào cũng có nét', () => {

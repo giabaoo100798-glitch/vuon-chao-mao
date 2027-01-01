@@ -1,4 +1,4 @@
-import type { CharInfo, Lesson, LevelId, LevelInfo, Radical, Word } from '@cma/core'
+import type { CharInfo, Gloss, Lesson, LevelId, LevelInfo, Radical, Word } from '@cma/core'
 
 /** Nội dung học nằm sẵn trong ứng dụng; mỗi tệp chỉ tải khi cần. */
 const cache = new Map<string, Promise<unknown>>()
@@ -45,6 +45,17 @@ export async function findLesson(id: string): Promise<{ lesson: Lesson; level: L
   const list = await getLessons(level.id)
   const i = list.findIndex((l) => l.id === id)
   return { lesson: list[i]!, level, next: list[i + 1]?.id ?? null }
+}
+
+const ORDER: LevelId[] = ['goc', 'hsk1', 'hsk2', 'hsk3', 'hsk4', 'hsk5', 'hsk6']
+/** Các từ đã được dạy theo lộ trình, tính hết bài `until`, hoặc hết cấp nếu không nêu bài. */
+export async function getTaught(level: LevelId, until?: string): Promise<Gloss[]> {
+  const path: LevelId[] = level === 'xuong' ? ['goc', 'hsk1', 'xuong'] : ORDER.slice(0, ORDER.indexOf(level) + 1)
+  const [{ words }, ...all] = await Promise.all([getIndex(), ...path.map(getLessons)])
+  const lessons = all.flat()
+  const end = lessons.findIndex((l) => l.id === until)
+  const seen = new Set((end < 0 ? lessons : lessons.slice(0, end + 1)).flatMap((l) => [...l.words, ...(l.extra ?? [])]))
+  return [...seen].filter((h) => words[h]).map((h) => ({ h, p: words[h]![0], vi: words[h]![1] }))
 }
 
 export async function getPack(level: LevelId, n: number): Promise<Word[]> {

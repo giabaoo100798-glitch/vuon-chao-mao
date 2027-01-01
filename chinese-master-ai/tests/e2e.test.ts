@@ -29,7 +29,7 @@ describe.skipIf(!ready)('ứng dụng trên trình duyệt', () => {
         await p.getByRole('button', { name: 'Kiểm tra' }).click()
       } else if (kind === 'Dịch câu') await p.getByText('Chưa biết').click()
       else await p.locator('.opt').first().click()
-      await p.getByText('Giải thích:').waitFor()
+      await p.getByText(/^(Giải thích:|Sửa thế nào)$/).first().waitFor()
       await p.getByRole('button', { name: /Câu tiếp|Xem kết quả/ }).click()
     }
     await p.getByRole('heading', { name: 'Kết quả' }).waitFor()
