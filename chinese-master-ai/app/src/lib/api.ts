@@ -14,10 +14,12 @@ export interface Session {
   /** Địa chỉ máy chủ; '' = cùng nguồn với trang web. null = chưa cấu hình. */
   base: string | null
   features: Features | null
+  /** Người học đã nhập khoá Claude API của mình: AI chạy thẳng từ máy, không qua máy chủ. */
+  own: boolean
 }
 
 const BUILD_URL = (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/+$/, '') || null
-let session: Session = { user: null, token: null, base: null, features: null }
+let session: Session = { user: null, token: null, base: null, features: null, own: false }
 const subs = new Set<() => void>()
 function set(p: Partial<Session>) { session = { ...session, ...p }; subs.forEach((f) => f()) }
 export const getSession = () => session
@@ -38,7 +40,8 @@ export async function initSession(): Promise<void> {
     token = await loadSecret('token')
     user = JSON.parse(localStorage.getItem('cma.user') ?? 'null') as User | null
   } catch { /* kho khoá không mở được: coi như chưa đăng nhập */ }
-  set({ base, token: user ? token : null, user: token ? user : null })
+  const own = !!(await loadSecret('claude').catch(() => null))
+  set({ base, own, token: user ? token : null, user: token ? user : null })
   void refreshFeatures()
 }
 
@@ -75,6 +78,14 @@ export async function signOut(): Promise<void> {
   set({ token: null, user: null })
 }
 
+/** Lưu (hoặc xoá) khoá Claude API trong kho khoá của máy. Khoá không bao giờ được gửi đi đâu ngoài Claude. */
+export async function setOwnKey(key: string | null): Promise<void> {
+  await saveSecret('claude', key)
+  set({ own: !!key })
+}
+const isOwn = (path: string) => session.own && path.startsWith('/api/ai/')
+const ownAi = () => import('./own-ai.ts')
+
 interface Opts { method?: string; json?: unknown; body?: BodyInit; type?: string; signal?: AbortSignal; timeout?: number }
 export async function request(path: string, o: Opts = {}): Promise<Response> {
   if (session.base === null) throw new ApiError(0, 'Chưa cấu hình địa chỉ máy chủ. Vào Tôi → Máy chủ để nhập.')
@@ -101,10 +112,11 @@ export async function request(path: string, o: Opts = {}): Promise<Response> {
   }
   return r
 }
-export const api = async <T>(path: string, o: Opts = {}): Promise<T> => (await request(path, o)).json() as Promise<T>
+export const api = async <T>(path: string, o: Opts = {}): Promise<T> => (isOwn(path) ? (await ownAi()).ownCall(path, o.method ?? (o.json ? 'POST' : 'GET'), o.json) : (await request(path, o)).json()) as Promise<T>
 
 /** Đọc luồng sự kiện SSE từ phản hồi của gia sư AI. */
 export async function stream<T>(path: string, json: unknown, on: (e: T) => void, signal: AbortSignal): Promise<void> {
+  if (isOwn(path)) return (await ownAi()).ownChat(json, on as (e: unknown) => void, signal)
   const r = await request(path, { json, signal, timeout: 300_000 })
   const reader = r.body!.pipeThrough(new TextDecoderStream()).getReader()
   let buf = ''

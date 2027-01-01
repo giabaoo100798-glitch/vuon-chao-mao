@@ -1,6 +1,6 @@
 {
   "name": "chinese-master-ai",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "type": "module",
   "description": "Chinese Master AI – ứng dụng học tiếng Trung cho người Việt",
@@ -18,7 +18,7 @@
     "dev:server": "npm run dev -w server",
     "dev:app": "npm run dev -w app",
     "build": "npm run content && npm run build -w app",
-    "typecheck": "tsc --noEmit -p packages/core && tsc --noEmit -p server && tsc --noEmit -p app",
+    "typecheck": "tsc --noEmit -p packages/core && tsc --noEmit -p packages/ai && tsc --noEmit -p server && tsc --noEmit -p app",
     "test": "vitest run",
     "start": "npm run start -w server"
   },

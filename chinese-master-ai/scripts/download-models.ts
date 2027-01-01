@@ -3,14 +3,16 @@
  * Phiên bản được cố định và kiểm tra mã băm; tệp đã có và đúng thì bỏ qua.
  *
  *   npm run models
+ *   npm run models -- --phone   (bộ giọng nói của điện thoại, chỉ cần khi chạy kiểm thử)
  */
 import { createHash } from 'node:crypto'
-import { createReadStream, createWriteStream, existsSync, mkdirSync, renameSync, rmSync } from 'node:fs'
+import { createReadStream, createWriteStream, existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { Readable, Transform } from 'node:stream'
 import { pipeline } from 'node:stream/promises'
 
-const dir = resolve(process.env.MODEL_DIR ?? resolve(import.meta.dirname, '../models'))
+const phone = process.argv.includes('--phone')
+const dir = resolve(process.env.MODEL_DIR ?? resolve(import.meta.dirname, '../models'), phone ? 'phone' : '.')
 const ASR = 'csukuangfj/sherpa-onnx-streaming-zipformer-ctc-zh-int8-2025-06-30/resolve/3717d18b4a5ed7f0988942e50aa17ec92a44af06'
 const TTS = 'csukuangfj/kokoro-multi-lang-v1_1/resolve/ab6064781289267ddf04cba00aeb701911449da0'
 const FILES: Array<[repo: string, to: string, sha256: string]> = [
@@ -32,27 +34,42 @@ async function hash(f: string): Promise<string> {
   return h.digest('hex')
 }
 
-for (const [repo, to, sha] of FILES) {
+type Item = { url: string; to: string; ok: (file: string) => Promise<boolean> }
+const items: Item[] = []
+if (phone) {
+  // Cùng danh sách với ứng dụng: mỗi đoạn 8 MB một mã băm.
+  const list = JSON.parse(readFileSync(resolve(import.meta.dirname, '../app/src/lib/voice/files.json'), 'utf8')) as Record<string, Array<{ name: string; url: string; size: number; sha256: string[] }>>
+  for (const [g, files] of Object.entries(list)) for (const f of files) {
+    items.push({
+      url: f.url, to: `${g}/${f.name}`,
+      ok: async (file) => {
+        let i = 0
+        if (statSync(file).size !== f.size) return false
+        for await (const c of createReadStream(file, { highWaterMark: 8 << 20 })) if (createHash('sha256').update(c as Buffer).digest('hex') !== f.sha256[i++]) return false
+        return i === f.sha256.length
+      },
+    })
+  }
+} else for (const [repo, to, sha] of FILES) items.push({ url: `https://huggingface.co/${repo}/${to.split('/')[1]}`, to, ok: async (file) => (await hash(file)) === sha })
+
+for (const { url, to, ok } of items) {
   const file = join(dir, to)
-  if (existsSync(file) && (await hash(file)) === sha) { console.log(`✓ ${to}`); continue }
+  if (existsSync(file) && (await ok(file))) { console.log(`✓ ${to}`); continue }
   mkdirSync(dirname(file), { recursive: true })
-  const url = `https://huggingface.co/${repo}/${to.split('/')[1]}`
   const r = await fetch(url)
   if (!r.ok || !r.body) throw new Error(`Không tải được ${url}: HTTP ${r.status}`)
   const total = Number(r.headers.get('content-length')) || 0
-  const h = createHash('sha256')
   let got = 0
   let shown = 0
   const count = new Transform({
     transform(c: Buffer, _, done) {
-      h.update(c)
       got += c.length
       if (process.stdout.isTTY && Date.now() - shown > 300) { shown = Date.now(); process.stdout.write(`\r↓ ${to} ${(got / 1e6).toFixed(0)}${total ? ` / ${(total / 1e6).toFixed(0)}` : ''} MB`) }
       done(null, c)
     },
   })
   await pipeline(Readable.fromWeb(r.body as import('node:stream/web').ReadableStream), count, createWriteStream(`${file}.tmp`))
-  if (h.digest('hex') !== sha) { rmSync(`${file}.tmp`); throw new Error(`Tệp ${to} không khớp mã băm, hãy chạy lại.`) }
+  if (!(await ok(`${file}.tmp`))) { rmSync(`${file}.tmp`); throw new Error(`Tệp ${to} không khớp mã băm, hãy chạy lại.`) }
   renameSync(`${file}.tmp`, file)
   console.log(`\r✓ ${to} (${(got / 1e6).toFixed(1)} MB)`)
 }

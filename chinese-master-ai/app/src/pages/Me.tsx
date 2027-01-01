@@ -1,24 +1,26 @@
 import type { LevelId } from '@cma/core'
-import { ChartNoAxesColumn, ChevronRight, CircleHelp, CloudOff, RefreshCw, UserRound } from 'lucide-react'
+import { ChartNoAxesColumn, ChevronRight, CircleHelp, CloudOff, RefreshCw, Sparkles, UserRound } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { errorText, setBase, useSession } from '../lib/api.ts'
 import { native, scheduleReminder } from '../lib/native.ts'
 import { setSettings, useSettings } from '../lib/store.ts'
 import { syncNow, useSync } from '../lib/sync.ts'
+import { useVoiceKit } from '../lib/voice/index.ts'
 import { Page, toast } from '../ui/kit.tsx'
 
 export function Me() {
   const s = useSettings()
   const ses = useSession()
   const sync = useSync()
+  const kit = useVoiceKit()
   return (
     <Page title="Tôi">
       {ses.user ? (
         <section className="card stack"><Link to="/tai-khoan" className="row"><UserRound size={26} /><div className="grow"><h2>{ses.user.name}</h2><p className="small muted">{ses.user.email}</p></div><ChevronRight size={20} /></Link>
           <div className="row between small"><span className="muted">{sync.running ? 'Đang đồng bộ…' : sync.error ?? (sync.last ? `Đồng bộ lúc ${new Date(sync.last).toLocaleString('vi', { hour: '2-digit', minute: '2-digit', day: 'numeric', month: 'numeric' })}` : 'Chưa đồng bộ')}</span><button className="btn quiet" disabled={sync.running} onClick={() => void syncNow()}><RefreshCw size={16} />Đồng bộ</button></div></section>
-      ) : <section className="card stack"><div className="row"><CloudOff size={24} color="var(--muted)" /><div className="grow"><h2>Chế độ khách</h2><p className="small muted">Tiến độ chỉ lưu trên máy này</p></div></div>{ses.base === null ? <p className="small">Không cần đăng nhập vẫn học được mọi bài. Tài khoản chỉ dùng được sau khi bạn nhập địa chỉ máy chủ ở mục Máy chủ bên dưới.</p> : <Link className="btn full" to="/dang-nhap">Đăng nhập hoặc tạo tài khoản</Link>}</section>}
-      <nav className="list"><Link className="item" to="/tien-do"><ChartNoAxesColumn size={22} /><span className="grow">Tiến độ và lịch sử</span><ChevronRight size={20} /></Link><Link className="item" to="/gioi-thieu"><CircleHelp size={22} /><span className="grow">Giới thiệu, quyền riêng tư, nguồn dữ liệu</span><ChevronRight size={20} /></Link></nav>
+      ) : <section className="card stack"><div className="row"><CloudOff size={24} color="var(--muted)" /><div className="grow"><h2>Chế độ khách</h2><p className="small muted">Tiến độ chỉ lưu trên máy này</p></div></div>{ses.base === null ? <p className="small">Không cần đăng nhập vẫn học được mọi bài. Muốn dùng AI, hãy mở mục AI của bạn.</p> : <Link className="btn full" to="/dang-nhap">Đăng nhập hoặc tạo tài khoản</Link>}</section>}
+      <nav className="list"><Link className="item" to="/ai"><Sparkles size={22} /><span className="grow">AI của bạn<br /><span className="small muted">{ses.own ? 'Đã có khoá' : 'Chưa có khoá'} · {kit.job ? 'đang tải bộ giọng nói' : kit.ear && kit.mouth ? 'đã có bộ giọng nói' : 'chưa có bộ giọng nói'}</span></span><ChevronRight size={20} /></Link><Link className="item" to="/tien-do"><ChartNoAxesColumn size={22} /><span className="grow">Tiến độ và lịch sử</span><ChevronRight size={20} /></Link><Link className="item" to="/gioi-thieu"><CircleHelp size={22} /><span className="grow">Giới thiệu, quyền riêng tư, nguồn dữ liệu</span><ChevronRight size={20} /></Link></nav>
 
       <h2>Học tập</h2>
       <section className="list">
@@ -71,10 +73,10 @@ function Server() {
   const save = async () => { setBusy(true); try { toast((await setBase(url)) ? 'Đã kết nối máy chủ' : 'Chưa kết nối được máy chủ này') } catch (e) { toast(errorText(e)) } finally { setBusy(false) } }
   const yes = (b: boolean | undefined) => (b ? 'có' : 'chưa bật')
   return (
-    <details className="card" open={base === null}><summary><b>Máy chủ</b> <span className="muted small">{features ? '· đã kết nối' : '· chưa kết nối'}</span></summary>
+    <details className="card"><summary><b>Máy chủ</b> <span className="muted small">(không bắt buộc)</span> <span className="muted small">{features ? '· đã kết nối' : '· chưa kết nối'}</span></summary>
       <div className="stack" style={{ marginTop: 12 }}>
         <label className="field"><span>Địa chỉ</span><input type="url" inputMode="url" autoCapitalize="none" value={url} onChange={(e) => setUrl(e.target.value)} placeholder="https://tieng-trung.example.com" /></label>
-        {base === null && <p className="small muted">Máy chủ là máy bạn tự thuê để chạy Gia sư AI, Phòng nói chuyện và đồng bộ. Chưa có thì cứ để trống.</p>}
+        {base === null && <p className="small muted">Chỉ cần khi nhiều người cùng dùng hoặc muốn đồng bộ nhiều máy. Dùng một mình thì cứ để trống.</p>}
         <button className="btn soft sm" disabled={busy} onClick={() => void save()}>Lưu và kiểm tra</button>
         {features && <p className="small muted">Gia sư AI: {yes(features.ai)} · Nhận dạng giọng nói: {yes(features.asr)} · Giọng đọc câu: {yes(features.tts)} · Email: {yes(features.mail)}</p>}
       </div>

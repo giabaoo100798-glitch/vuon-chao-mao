@@ -53,6 +53,8 @@ export async function openStore(): Promise<void> {
 
 export const getMeta = <T>(k: string) => db.get('meta', k) as Promise<T | undefined>
 export const setMeta = (k: string, v: unknown) => db.put('meta', v, k)
+export const delMeta = (k: string) => db.delete('meta', k)
+export const allMeta = <T>(prefix: string) => db.getAll('meta', IDBKeyRange.bound(prefix, `${prefix}\uffff`)) as Promise<T[]>
 
 function write(list: Local[]): Promise<void> {
   for (const r of list) of(r.kind).set(r.id, r)

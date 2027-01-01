@@ -29,6 +29,7 @@ const Me = lazy(() => import('./pages/Me.tsx').then((m) => ({ default: m.Me })))
 const Login = lazy(() => import('./pages/Account.tsx').then((m) => ({ default: m.Login })))
 const Account = lazy(() => import('./pages/Account.tsx').then((m) => ({ default: m.Account })))
 const About = lazy(() => import('./pages/About.tsx').then((m) => ({ default: m.About })))
+const OwnAi = lazy(() => import('./pages/OwnAi.tsx').then((m) => ({ default: m.OwnAi })))
 
 class Guard extends Component<{ children: ReactNode; at: string }, { err: boolean }> {
   override state = { err: false }
@@ -82,6 +83,7 @@ export function App() {
               <Route path="/tien-do" element={<Progress />} />
               <Route path="/toi" element={<Me />} />
               <Route path="/tai-khoan" element={<Account />} />
+              <Route path="/ai" element={<OwnAi />} />
               <Route path="/gioi-thieu" element={<About />} />
               <Route path="*" element={<div className="empty"><h1>Không có trang này</h1><NavLink className="btn" to="/">Về trang chính</NavLink></div>} />
             </>}

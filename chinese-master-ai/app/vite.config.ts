@@ -1,10 +1,11 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { sherpa } from './sherpa-plugin.ts'
 
 export default defineConfig({
   plugins: [
-    react(),
+    react(), sherpa(),
     VitePWA({
       registerType: 'autoUpdate', injectRegister: null,
       manifest: {
@@ -28,6 +29,7 @@ export default defineConfig({
       },
     }),
   ],
+  worker: { format: 'es', plugins: () => [sherpa()] },
   build: { target: 'es2022', assetsInlineLimit: 0, chunkSizeWarningLimit: 600 },
   server: { proxy: { '/api': 'http://localhost:8787' } },
   preview: { proxy: { '/api': 'http://localhost:8787' } },

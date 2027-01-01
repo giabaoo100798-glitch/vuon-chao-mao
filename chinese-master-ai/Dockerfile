@@ -3,13 +3,14 @@ FROM node:24-bookworm-slim AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 COPY packages/core/package.json packages/core/
+COPY packages/ai/package.json packages/ai/
 COPY server/package.json server/
 COPY app/package.json app/
 RUN npm ci --no-audit --no-fund
 COPY . .
 RUN npm run build -w app
 # Cài lại riêng phần máy chủ cần khi chạy.
-RUN rm -rf node_modules && npm ci --omit=dev --workspace server --workspace packages/core --no-audit --no-fund
+RUN rm -rf node_modules && npm ci --omit=dev --workspace server --workspace packages/core --workspace packages/ai --no-audit --no-fund
 
 FROM node:24-bookworm-slim
 # ffmpeg nén giọng đọc để điện thoại tải nhanh hơn.

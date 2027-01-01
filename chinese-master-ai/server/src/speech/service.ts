@@ -4,6 +4,7 @@ import { existsSync } from 'node:fs'
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { Worker } from 'node:worker_threads'
+import type { Transcript } from '@cma/ai/speech'
 import type { Config } from '../config.ts'
 import { HttpError } from '../errors.ts'
 import { encodeWav } from './wav.ts'
@@ -60,7 +61,6 @@ class Lane<I, O> {
   }
 }
 
-export interface Transcript { chars: string[]; times: number[] }
 export interface Speech {
   asr: boolean
   tts: boolean

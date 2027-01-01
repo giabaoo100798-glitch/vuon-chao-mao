@@ -18,6 +18,7 @@ import { initSession } from './lib/api.ts'
 import { native, scheduleReminder, setBars, setupNative } from './lib/native.ts'
 import { hooks, openStore, settings, type Settings } from './lib/store.ts'
 import { initSync } from './lib/sync.ts'
+import { initVoice } from './lib/voice/index.ts'
 
 const media = matchMedia('(prefers-color-scheme: dark)')
 function applyTheme(s: Settings) {
@@ -39,7 +40,7 @@ async function start() {
   applyTheme(settings())
   hooks.settings = applyTheme
   media.addEventListener('change', () => applyTheme(settings()))
-  await initSession()
+  await Promise.all([initSession(), initVoice()])
   await initSync()
   createRoot(root).render(<BrowserRouter><App /></BrowserRouter>)
   void setupNative(() => { if (location.pathname === '/') return false; history.back(); return true })

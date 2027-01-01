@@ -6,9 +6,10 @@ import { api, errorText, stream, useSession } from '../lib/api.ts'
 import { playSpeech, stopAudio, unlockAudio } from '../lib/audio.ts'
 import { buzz } from '../lib/native.ts'
 import { Recorder, type Recording, toWav } from '../lib/recorder.ts'
-import { assessSpeech, LiveText, transcribe } from '../lib/speech.ts'
+import { assessSpeech, LiveText, transcribe, useCanHear } from '../lib/speech.ts'
 import { logEvent, settings } from '../lib/store.ts'
 import { syncNow } from '../lib/sync.ts'
+import { useVoiceKit, warmVoice } from '../lib/voice/index.ts'
 import { Loading, Page, SentenceText, Sheet, toast, useLoad, useSay } from '../ui/kit.tsx'
 import { SpeechReport } from '../ui/SpeakPad.tsx'
 import { useBlocked } from './Tutor.tsx'
@@ -62,7 +63,7 @@ export function Room() {
   const { id = 'moi' } = useParams()
   const [q] = useSearchParams()
   const blocked = useBlocked()
-  const { features } = useSession()
+  const kit = useVoiceKit()
   const [who, setWho] = useState<Persona>(() => { const p = q.get('ai') as Persona; return IDS.includes(p) ? p : 'diu-dang' })
   const topic = q.get('chuyen') ?? ''
   const chat = useRef<string | null>(id === 'moi' ? null : id)
@@ -87,9 +88,9 @@ export function Room() {
   freeNow.current = free
   const wave = useRef<HTMLDivElement>(null)
   const { say, busy } = useSay()
-  const canHear = !!features?.asr
+  const canHear = useCanHear()
 
-  useEffect(() => { alive.current = true; return () => { alive.current = false; rec.current?.cancel(); ac.current?.abort(); stopAudio() } }, [])
+  useEffect(() => { alive.current = true; return () => { alive.current = false; rec.current?.cancel(); live$.current?.stop(); ac.current?.abort(); stopAudio() } }, [])
   useEffect(() => { scrollTo(0, document.documentElement.scrollHeight) }, [turns, phase, hints, typing, vi])
 
   const level = (v: number) => {
@@ -124,11 +125,11 @@ export function Room() {
     const r = rec.current
     if (!r) return
     rec.current = null
-    live$.current?.stop()
+    const early = live$.current?.final()
     const sound = r.stop()
     setPhase('doan')
     try {
-      const t = await transcribe(sound)
+      const t = (await early) ?? (await transcribe(sound))
       await settled.current
       if (!alive.current) return
       setLive('')
@@ -191,6 +192,7 @@ export function Room() {
   useEffect(() => {
     if (blocked || began.current) return
     began.current = true
+    warmVoice()
     if (id === 'moi') { void latest.current(''); return }
     api<{ mode: string; turns?: RoomTurn[] }>(`/api/ai/chats/${id}`).then((c) => { setWho(c.mode.slice(6) as Persona); setTurns(c.turns ?? []) }, (e) => { setTurns([]); setErr({ text: errorText(e) }) })
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
@@ -209,6 +211,7 @@ export function Room() {
     <Page title={p.name} back="/phong" right={<><button className="icon" aria-label="Hiện nghĩa tiếng Việt" aria-pressed={vi} onClick={() => setVi(!vi)}><Languages size={22} /></button>{canHear && <button className="icon" aria-label="Rảnh tay: tự mở micro sau khi nghe xong" aria-pressed={free} onClick={() => { setFree(!free); toast(free ? 'Đã tắt rảnh tay' : 'Rảnh tay: micro tự mở sau mỗi câu trả lời') }}><Headphones size={22} /></button>}</>}>
       <div className="chat room" aria-live="polite">
         {topic && <p className="small muted" style={{ textAlign: 'center' }}>{topic}</p>}
+        {!canHear && <p className="note small">{kit.job ? 'Đang tải bộ giọng nói. Trong lúc chờ, bạn gõ chữ nhé.' : <>Muốn nói bằng micro và nghe trả lời, <Link className="link" to="/ai">tải bộ giọng nói</Link> về máy một lần.</>}</p>}
         {!turns && <Loading />}
         {turns?.map((t, i) => t.role === 'assistant'
           ? <div key={i} className="turn">

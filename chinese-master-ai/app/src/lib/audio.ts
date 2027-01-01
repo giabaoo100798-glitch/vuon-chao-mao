@@ -2,6 +2,7 @@ import { clipId, parsePinyin, type Voice } from '@cma/core'
 import { getSession, request } from './api.ts'
 import { native } from './native.ts'
 import { settings } from './store.ts'
+import { speakLocal, voiceKit } from './voice/index.ts'
 
 /** Nguồn giọng đọc đã dùng, để giao diện nói rõ cho người học. */
 export type VoiceSource = 'nguoi' | 'ai' | 'may' | 'ghep'
@@ -36,21 +37,31 @@ function playUrl(url: string, rate: number, id: number): Promise<void> {
   })
 }
 
+const query = (text: string, slow: boolean, voice: Voice) => new URLSearchParams({ text, voice, slow: slow ? '1' : '0' }).toString()
 async function serverVoice(text: string, slow: boolean, voice: Voice = settings().voice): Promise<string | null> {
   const s = getSession()
   if (!s.token || !s.features?.tts || !navigator.onLine) return null
-  const q = new URLSearchParams({ text, voice, slow: slow ? '1' : '0' }).toString()
+  const q = query(text, slow, voice)
+  return kept(q, async () => (await request(`/api/speech/tts?${q}`)).blob())
+}
+let speaking: Promise<unknown> = Promise.resolve()
+/** Giọng đọc chạy trên máy. Làm lần lượt từng câu, và bỏ những câu không còn cần khi người học đã ngắt lời. */
+async function localVoice(text: string, slow: boolean, id: number, voice: Voice = settings().voice): Promise<string | null> {
+  if (!voiceKit().mouth) return null
+  const job = speaking.then(() => (id === turn ? kept(`may=1&${query(text, slow, voice)}`, () => speakLocal(text, slow, voice), false) : null))
+  speaking = job
+  return job
+}
+async function kept(q: string, make: () => Promise<Blob>, save = true): Promise<string | null> {
   const hit = blobs.get(q)
   if (hit) return hit
-  const path = `/api/speech/tts?${q}`
   try {
     // Câu đã nghe được giữ lại để nghe lại khi mất mạng hoặc mạng chậm.
-    const store = await globalThis.caches?.open('giong-doc-v1').catch(() => null)
+    const store = save ? await globalThis.caches?.open('giong-doc-v1').catch(() => null) : null
     const key = new Request(`${location.origin}/__tts__?${q}`)
     let blob = await (await store?.match(key))?.blob()
     if (!blob) {
-      const r = await request(path)
-      blob = await r.blob()
+      blob = await make()
       void store?.put(key, new Response(blob)).catch(() => {})
     }
     const url = URL.createObjectURL(blob)
@@ -113,11 +124,14 @@ export async function play(u: Utterance, o: { slow?: boolean } = {}): Promise<Vo
     if (await from()) return 'ai'
     if (id !== turn) return null
   }
+  const mine = await localVoice(u.text, slow, id, u.v)
+  if (id !== turn) return null
+  if (mine) { await playUrl(mine, 1, id); return 'ai' }
   if (await deviceVoice(u.text, slow, id)) return 'may'
   if (id !== turn) return null
   const syl = parsePinyin(u.pinyin ?? '')
   // Chỉ ghép cho từ ngắn: ghép cả câu nghe rời rạc, sai ngữ điệu, học theo sẽ hỏng tai.
-  if (!syl.length || syl.length > 4) throw new Error('Chưa có giọng đọc tự nhiên cho câu này. Hãy đăng nhập máy chủ, hoặc cài giọng tiếng Trung trong cài đặt điện thoại.')
+  if (!syl.length || syl.length > 4) throw new Error('Chưa có giọng đọc tự nhiên cho câu này. Hãy tải bộ giọng nói ở Tôi → AI của bạn.')
   for (const s of syl) {
     if (id !== turn) return null
     await playUrl(syllableUrl(s.base, s.tone), slow ? 0.8 : 1.15, id).catch(() => {})
@@ -129,12 +143,12 @@ export async function playSpeech(text: string, voice: Voice): Promise<boolean> {
   stopAudio()
   const id = turn
   const parts = text.match(/[^。！？!?…]+[。！？!?…]*/g)?.filter((x) => /[\p{L}\p{N}]/u.test(x)) ?? []
-  const urls = parts.map((p) => serverVoice(p, false, voice))
+  const urls = parts.map(async (p) => (await serverVoice(p, false, voice)) ?? localVoice(p, false, id, voice))
   for (let i = 0; i < parts.length; i++) {
     const url = await urls[i]!
     if (id !== turn) return false
     if (url) await playUrl(url, 1, id)
-    else if (!(await deviceVoice(parts[i]!, false, id)) && id === turn) throw new Error('Chưa có giọng đọc trên thiết bị này. Bạn vẫn đọc được chữ trên màn hình.')
+    else if (!(await deviceVoice(parts[i]!, false, id)) && id === turn) throw new Error('Chưa có giọng đọc trên máy. Hãy tải bộ giọng nói ở Tôi → AI của bạn để nghe câu trả lời.')
     if (id !== turn) return false
   }
   return true

@@ -11,6 +11,9 @@
 | Lịch ôn tập | ts-fsrs | MIT |
 | Nhận dạng tiếng Trung | Zipformer CTC streaming zh, k2-fsa / sherpa-onnx | Apache-2.0 |
 | Giọng đọc | Kokoro-82M v1.1-zh | Apache-2.0 |
+| Bộ giọng nói trên điện thoại: nhận dạng | Zipformer CTC streaming zh (bản gọn 2025-04-01 và bản lớn 2025-06-30), k2-fsa / sherpa-onnx. Ứng dụng tải từ Hugging Face khi người dùng bấm tải, không đóng kèm | Apache-2.0 |
+| Bộ giọng nói trên điện thoại: giọng đọc | Matcha-TTS zh-en của dengcunqin, Vocos 16 kHz, bản chuyển đổi của csukuangfj. Tải từ Hugging Face, không đóng kèm | Trang mô hình trên Hugging Face không ghi giấy phép; cần kiểm tra lại trước khi kinh doanh |
+| Chạy mô hình trong ứng dụng | sherpa-onnx (WASM) | Apache-2.0 |
 | Mẫu đối chiếu thanh điệu | Google FLEURS | CC BY 4.0 |
 | Phông giao diện | Be Vietnam Pro | SIL OFL 1.1 |
 

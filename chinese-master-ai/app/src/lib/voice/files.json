@@ -1,0 +1,133 @@
+{
+ "nghe": [
+  {
+   "name": "model.onnx",
+   "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-small-ctc-zh-int8-2025-04-01/resolve/763e4e5169ede1a08c65ee03b20ee6adb797ad0a/model.int8.onnx",
+   "size": 26342340,
+   "sha256": [
+    "06e8cf8eca24ea4abf2db0ebaa59dcdc48d608013913350675e03a75e2bfed2f",
+    "3dab1806d2c15d88dca6eb07440a8b76b378706a8046202a25721691df9b3e51",
+    "5946da99b871b6ee8f4fc34c09797606f0778698b3e46d51ffd45ceafb068153",
+    "cc6648c81458d4db96e5b0c8cecfaff9f795090b6b5ae61580d85367d6725619"
+   ]
+  },
+  {
+   "name": "tokens.txt",
+   "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-small-ctc-zh-int8-2025-04-01/resolve/763e4e5169ede1a08c65ee03b20ee6adb797ad0a/tokens.txt",
+   "size": 13366,
+   "sha256": [
+    "6fed8c6c248516f38e7faa19404b57413e8ce259f1cbc1fa4aebc86eac32fdfd"
+   ]
+  }
+ ],
+ "nghe-ky": [
+  {
+   "name": "model.onnx",
+   "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-ctc-zh-int8-2025-06-30/resolve/3717d18b4a5ed7f0988942e50aa17ec92a44af06/model.int8.onnx",
+   "size": 162290887,
+   "sha256": [
+    "7b13ca4bd89513ec995e0271c019e43e29b1d2b14736a5d1a257196644b72cde",
+    "f1f874ed46b85f66ee69d06de9ff9451966be7725126c721eaa0f1c0ffe0f177",
+    "e4e781db8a055015034f5c0b182133b0090df4011feef9ee3836b0c7ca9e97ed",
+    "778f7b19df627207584f263d786b105caf069803a3b9a5ead68e9d451ec3e838",
+    "138d40ed0fb5ed5039bf13f176b3d8631dda5ef90c88903f2e5d2c950324ed1d",
+    "d354b2f48c33db62591f50a0b0a2fd8c40cb1d9b1facc02882ed45fb505d5df0",
+    "a5709222ac99806ef6d68fa47f23e322c2861efc2c4f6ba78f41a7f859802bd1",
+    "7e8c7cb2a3b804c7afc15dc232a572639ffe750e44b37fee7098276672feeaa1",
+    "9c09d5bfb825251777f3ffae0877e5683144f80d46c42f4a664daad4367c2218",
+    "0e6c337a238a2cc38ea623880fc57fd88ca3eef42cb1d524f7a419891e01d8d8",
+    "afcc454855b6719e7184ebc6f05012f76d309b1d4df3697d33582ae5c276bca3",
+    "163a27b1e576d5981d0580102116f295172952558af06a1a69170bbdf7aa34da",
+    "b90327c31d592b7dfada535f75878bafd67f8f5a30663acd0af985fdfeda99fa",
+    "0ceeb2ba02457e6ab8416f657ee341184e8de379e098c22381b9e5c2b194b782",
+    "b466a5acf3a2c384ba74e3247fdb408f57e96a3fcccb2c1e76d84ce367e49580",
+    "88d766ccea3c8df4b1568f62f35b0b0fe7c1498e84115cbbe6f4e86c5f11298d",
+    "342da3c266121b0270308e190eda6de085781419873d1bac68490b58b8656b58",
+    "1bfef437d77bb3406eb3d58ae33373eb9859a532ccb409657057928ed8de006e",
+    "1e35cfcbc02f6f7a218ba2f3531066d159077463b8ee7b6447cd0c41f0a6da68",
+    "83d6505c759287db3744d273fab8e17826199ddd9b3c07a857374effd2439316"
+   ]
+  },
+  {
+   "name": "tokens.txt",
+   "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-ctc-zh-int8-2025-06-30/resolve/3717d18b4a5ed7f0988942e50aa17ec92a44af06/tokens.txt",
+   "size": 20628,
+   "sha256": [
+    "6193c7ea1c96d0d9a1e9652789b40d13a8a913b434a5451e93158f5a09fd6652"
+   ]
+  }
+ ],
+ "doc": [
+  {
+   "name": "model.onnx",
+   "url": "https://huggingface.co/csukuangfj/matcha-icefall-zh-en/resolve/fbe59d77057428c32111d5f3ea4ed67a7d440c61/model-steps-3.onnx",
+   "size": 75717082,
+   "sha256": [
+    "82d15c6b1922edfd02a154fa9b9e63d5026d726199fe2326b0ee3cda264fd591",
+    "359f216a47e7f66ea05b47f557570e419b3756d4f6c848e1024825ebc04af20e",
+    "51e12bb0d43fe39e1f985283a0894e61cc272c300d1b8a67ddd6796d533fbef1",
+    "98a91fea2273d78d06338dc5927c86cc48059ab20e56ab00958150f7dbe1c7f3",
+    "a9ec561de26dbbcb1d3ca08956f88d52111bb4e2b94742262f5baa40742af21f",
+    "270b6175c30a2d555f2dbded8f3149a55513a5b0be3df866af26ff17f7542c10",
+    "b3137b4547e7b5ebcd7f439aa21d8436213fddb9414f808bb75a401c69411ebb",
+    "cb2533eb07626b81863a93a2340ee7bc4fb56addde8d0d740823c19470c12db4",
+    "98ad5a659fc4d138c07b320ca4ff3441334ad0ba260e1fc0235b9472c2230b58",
+    "10680655099c9764420f801f09abdd05dd9704b9345e276a7f5b9bb2cb48e182"
+   ]
+  },
+  {
+   "name": "lexicon.txt",
+   "url": "https://huggingface.co/csukuangfj/matcha-icefall-zh-en/resolve/fbe59d77057428c32111d5f3ea4ed67a7d440c61/lexicon.txt",
+   "size": 1400278,
+   "sha256": [
+    "599efdcdaff4df2a123ce988c2cb90abcd59b919ef609ce36eb587d68b7ca2c0"
+   ]
+  },
+  {
+   "name": "tokens.txt",
+   "url": "https://huggingface.co/csukuangfj/matcha-icefall-zh-en/resolve/fbe59d77057428c32111d5f3ea4ed67a7d440c61/tokens.txt",
+   "size": 21146,
+   "sha256": [
+    "77fee8e5e5dd96b3547119e6159292c648e99e065c54c97777722e3ce710b9a4"
+   ]
+  },
+  {
+   "name": "vocos.onnx",
+   "url": "https://huggingface.co/csukuangfj/sherpa-onnx-vocoders/resolve/ba83e216a24b2b756cccd01291cbd9953ba46079/vocos-16khz-univ.onnx",
+   "size": 53882848,
+   "sha256": [
+    "29f1460f4323df6607c02eaa954d85bcb458540dc4dd0f2ea2aa031085947614",
+    "1db5656719055899e8ef32801040926d3ae4bba0180671024a1850b3aaa869c5",
+    "b96202faed449ce0a795a0bd0ed8da61cf12ae0b9af6ee8306c342891faf700b",
+    "a15b5c99252ecd6b4fe95911c4726ce8114f495309a5c4c7706067bbb85c9141",
+    "60faf47c5a8abae387bc66c6ca2485f6ff81dde19104e968ac080775fa3d115a",
+    "5813413360ceebbf1d1b181bce616d02062b7743ac3050f7dcb3d221cf4a8bae",
+    "4a956b2830ffc5870af4a194b43192f5f1654ce25166186f88502c51d8c29f0a"
+   ]
+  },
+  {
+   "name": "date-zh.fst",
+   "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/ab6064781289267ddf04cba00aeb701911449da0/date-zh.fst",
+   "size": 59154,
+   "sha256": [
+    "eb8aa079ae3cb81d8f4404992f39d61a0cb990947512b5b8d1e54d1f6980e718"
+   ]
+  },
+  {
+   "name": "number-zh.fst",
+   "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/ab6064781289267ddf04cba00aeb701911449da0/number-zh.fst",
+   "size": 64482,
+   "sha256": [
+    "743f402181fcfebf76cc2f0546b71fa26476e626fbe4e460fb7b4c3a7a8bd5bd"
+   ]
+  },
+  {
+   "name": "phone-zh.fst",
+   "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/ab6064781289267ddf04cba00aeb701911449da0/phone-zh.fst",
+   "size": 88630,
+   "sha256": [
+    "1ac2b6fa56b1442320c4de7db08353bab8963a2b57f365eebcdd3a2d3562f8d7"
+   ]
+  }
+ ]
+}

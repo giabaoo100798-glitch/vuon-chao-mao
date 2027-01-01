@@ -1,5 +1,5 @@
 {
   "extends": "../tsconfig.base.json",
-  "compilerOptions": { "jsx": "react-jsx", "lib": ["ES2024", "DOM", "DOM.Iterable"], "types": ["vite/client", "vite-plugin-pwa/client"], "noEmit": true },
-  "include": ["src", "vite.config.ts", "capacitor.config.ts"]
+  "compilerOptions": { "jsx": "react-jsx", "lib": ["ES2024", "DOM", "DOM.Iterable"], "types": ["vite/client", "vite-plugin-pwa/client", "node"], "noEmit": true },
+  "include": ["src", "vite.config.ts", "sherpa-plugin.ts", "capacitor.config.ts"]
 }

@@ -5,6 +5,9 @@ import {
   applySandhi, assess, checkWriting, dueCards, explainWrong, gradeOrder, gradeTranslationOffline, makeQuiz, markTone, newCard, parsePinyin, previewIntervals, review, similarity, streak, summarise, trackPitch,
   type OrderQuestion, type Pt, type Sentence, type StudyEvent, type TranslateQuestion, type Word,
 } from '@cma/core'
+import Anthropic from '@anthropic-ai/sdk'
+import { explainAiError } from '@cma/ai'
+import { readResult } from '../app/src/lib/voice/transcript.ts'
 import { decodeWav } from '../server/src/speech/wav.ts'
 import { ROOT } from './helpers.ts'
 
@@ -120,4 +123,23 @@ it('chuỗi ngày và tổng kết', () => {
   expect(streak([e(0), e(1), e(2)], now)).toBe(3)
   expect(streak([e(3)], now)).toBe(0)
   expect(summarise({ cards: [], events: [], lessons: [], quizzes: [], mistakes: [] }, now)).toMatchObject({ learned: 0, quizAverage: null })
+})
+
+describe('báo lỗi khi dùng khoá Claude API riêng', () => {
+  const err = (status: number, type: string, message: string) => Anthropic.APIError.generate(status, { type: 'error', error: { type, message } }, undefined, new Headers())
+  it.each([
+    [err(400, 'invalid_request_error', 'Your credit balance is too low to access the Anthropic API.'), 402, /hết tiền/],
+    [err(401, 'authentication_error', 'invalid x-api-key'), 401, /không đúng/],
+    [err(403, 'permission_error', 'no'), 403, /không được phép/],
+    [err(429, 'rate_limit_error', 'x'), 429, /hơi nhanh/],
+    [new Anthropic.APIConnectionError({ message: 'x' }), 0, /kiểm tra mạng/],
+  ])('%s', (e, status, text) => {
+    const r = explainAiError(e, true)
+    expect(r.statusCode).toBe(status); expect(r.message).toMatch(text)
+  })
+  it('mô hình tách theo byte vẫn ra đúng chữ và thời điểm', async () => {
+    // 你 = 3 byte, 好 = 3 byte; ký hiệu lạ bị bỏ.
+    expect(readResult({ text: '你<unk>好', tokens: ['▁abc', '<unk>', '▁de', 'f'], timestamps: [0.2, 0.3, 0.5, 0.6] })).toEqual({ chars: ['你', '好'], times: [0.2, 0.5] })
+    expect(readResult({ text: '你好', tokens: ['你', '好'], timestamps: [0.1, 0.4] })).toEqual({ chars: ['你', '好'], times: [0.1, 0.4] })
+  })
 })

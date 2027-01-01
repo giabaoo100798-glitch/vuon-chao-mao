@@ -61,7 +61,7 @@ export function SpeechReport({ r }: { r: PronunciationReport & { offline: boolea
     <div className="stack">
       <div className="row">
         <span className="score" aria-label={`Điểm ${r.total} trên 100`}>{r.total}</span>
-        <div className="grow"><p>{r.summary}</p><p className="muted small">{r.offline ? `Thanh điệu ${r.tone}. Chưa chấm âm đầu và vần vì không có máy chủ nhận dạng.` : `Âm ${r.sound} · Thanh điệu ${r.tone}`}</p></div>
+        <div className="grow"><p>{r.summary}</p><p className="muted small">{r.offline ? `Thanh điệu ${r.tone}. Chưa chấm âm đầu và vần vì máy chưa có bộ giọng nói.` : `Âm ${r.sound} · Thanh điệu ${r.tone}`}</p></div>
       </div>
       <div className="syls">
         {r.syllables.map((s, i) => (

@@ -4,7 +4,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
 import { api, errorText, stream, useSession } from '../lib/api.ts'
 import { play, stopAudio } from '../lib/audio.ts'
 import type { Recording } from '../lib/recorder.ts'
-import { transcribe } from '../lib/speech.ts'
+import { transcribe, useCanHear } from '../lib/speech.ts'
 import { logEvent, settings } from '../lib/store.ts'
 import { syncNow } from '../lib/sync.ts'
 import { Loading, Page, Sheet, toast, useLoad, useSay } from '../ui/kit.tsx'
@@ -27,8 +27,9 @@ const SCENES: Partial<Record<Mode, string[]>> = {
 
 /** Lý do chưa dùng được gia sư, hoặc null nếu sẵn sàng. */
 export function useBlocked() {
-  const { token, features, base } = useSession()
-  if (base === null) return { text: 'Phần này cần máy chủ AI, và ứng dụng chưa được nối với máy chủ nào nên chưa đăng nhập được. Nếu bạn đã có địa chỉ máy chủ thì nhập vào mục Tôi → Máy chủ. Bài học, kiểm tra, luyện viết, ôn từ và luyện thanh điệu vẫn dùng được, không cần đăng nhập.', to: '/toi', label: 'Nhập địa chỉ máy chủ' }
+  const { token, features, base, own } = useSession()
+  if (own) return null
+  if (base === null) return { text: 'Để nói chuyện với AI, bạn cần dán khoá Claude API của mình một lần. Không cần máy chủ, không cần đăng nhập. Các bài học, kiểm tra, luyện viết và ôn từ vẫn dùng được mà không cần khoá.', to: '/ai', label: 'Nhập khoá Claude API' }
   if (!features) return { text: 'Chưa kết nối được máy chủ. Các phần học khác vẫn dùng được khi không có mạng.', to: '/toi', label: 'Kiểm tra máy chủ' }
   if (!token) return { text: 'Gia sư AI cần tài khoản để nhớ trình độ và lỗi sai của bạn.', to: '/dang-nhap', label: 'Đăng nhập hoặc tạo tài khoản' }
   if (!features.ai) return { text: 'Máy chủ này chưa bật Gia sư AI. Người quản trị cần cấu hình khoá Claude API.', to: '/', label: 'Về trang chính' }
@@ -82,6 +83,7 @@ export function Chat() {
   const role = mode === 'hoi-thoai' || mode === 'cong-xuong'
   const [voice, setVoice] = useState(role)
   const ac = useRef<AbortController | null>(null)
+  const canHear = useCanHear()
   const end = useRef<HTMLDivElement>(null)
   const began = useRef(false)
 
@@ -124,6 +126,7 @@ export function Chat() {
   useEffect(() => { if (id === 'moi' && scene && !blocked && !began.current) { began.current = true; void send(role ? `Mình bắt đầu tình huống: ${scene}. Mời thầy nói trước.` : `Em muốn học: ${scene}`) } }, []) // eslint-disable-line react-hooks/exhaustive-deps
   const heard = async (r: Recording) => {
     setBusy(true); setErr(null)
+    if (!canHear) { setBusy(false); setErr('Muốn nói bằng micro, hãy tải bộ giọng nói ở Tôi → AI của bạn.'); return }
     try { const t = await transcribe(r); setBusy(false); if (t) { if (role) void send(t); else setText(t) } else setErr('Chưa nghe rõ. Bạn nói lại nhé.') } catch (e) { setBusy(false); setErr(errorText(e)) }
   }
   if (blocked) return <Page title="Gia sư AI" back="/gia-su"><div className="empty"><p>{blocked.text}</p><Link className="btn" to={blocked.to}>{blocked.label}</Link></div></Page>

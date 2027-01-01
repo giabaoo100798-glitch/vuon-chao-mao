@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { playSyllable } from '../lib/audio.ts'
 import { getIndex, getLessons, getLevelWords, getWords } from '../lib/content.ts'
-import { useSession } from '../lib/api.ts'
+import { useCanHear } from '../lib/speech.ts'
 import { buzz } from '../lib/native.ts'
 import { list, logEvent, noteMistake, useSettings, useStore } from '../lib/store.ts'
 import { Loading, Page, Pinyin, SaySyllable, toast, useLoad } from '../ui/kit.tsx'
@@ -13,11 +13,11 @@ type Tab = 'cau' | 'thanh' | 'nghe' | 'loi'
 export function Speak() {
   const [p, set] = useSearchParams()
   const tab = (p.get('muc') ?? 'cau') as Tab
-  const { features, token, base } = useSession()
+  const canHear = useCanHear()
   return (
     <Page title="Nói và thanh điệu" back="/">
       <div className="scrollx">{([['cau', 'Nói theo câu'], ['thanh', 'Cặp thanh'], ['nghe', 'Nghe thanh'], ['loi', 'Lỗi của tôi']] as const).map(([k, t]) => <button key={k} className="chip" aria-pressed={tab === k} onClick={() => set({ muc: k }, { replace: true })}>{t}</button>)}</div>
-      {tab !== 'nghe' && !(token && features?.asr) && <p className="note small">Đang chấm thanh điệu ngay trên máy. {base === null ? 'Chấm phụ âm và vần cần có máy chủ.' : <><Link className="link" to="/dang-nhap">Đăng nhập</Link> để chấm thêm phụ âm và vần.</>}</p>}
+      {tab !== 'nghe' && !canHear && <p className="note small">Đang chấm thanh điệu ngay trên máy. <Link className="link" to="/ai">Tải bộ giọng nói</Link> để chấm thêm phụ âm và vần.</p>}
       {tab === 'cau' ? <Sentences /> : tab === 'thanh' ? <Pairs /> : tab === 'nghe' ? <Ear /> : <Mine />}
     </Page>
   )

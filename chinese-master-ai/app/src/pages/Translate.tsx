@@ -4,7 +4,7 @@ import { Link, useSearchParams } from 'react-router'
 import { api, errorText, useSession } from '../lib/api.ts'
 import { search, type SearchHit } from '../lib/content.ts'
 import type { Recording } from '../lib/recorder.ts'
-import { transcribe } from '../lib/speech.ts'
+import { transcribe, useCanHear } from '../lib/speech.ts'
 import { useSettings } from '../lib/store.ts'
 import { Page, Pinyin, Say, WordSheet } from '../ui/kit.tsx'
 import { MicButton, SpeakPad } from '../ui/SpeakPad.tsx'
@@ -12,12 +12,12 @@ import { MicButton, SpeakPad } from '../ui/SpeakPad.tsx'
 export function Translate() {
   const [p, set] = useSearchParams()
   const make = p.get('muc') === 'hoi-thoai'
-  const { token, features, base } = useSession()
-  const ready = !!token && !!features?.ai
+  const { token, features, base, own } = useSession()
+  const ready = own || (!!token && !!features?.ai)
   return (
     <Page title={make ? 'Tạo hội thoại' : 'Dịch Việt – Trung'} back>
       <div className="chips"><button className="chip" aria-pressed={!make} onClick={() => set({}, { replace: true })}>Dịch</button><button className="chip" aria-pressed={make} onClick={() => set({ muc: 'hoi-thoai' }, { replace: true })}>Tạo hội thoại</button></div>
-      {!ready && <p className="note">{base === null ? 'Dịch cả câu bằng AI cần có máy chủ.' : token ? 'Máy chủ chưa bật AI.' : <><Link className="link" to="/dang-nhap">Đăng nhập</Link> để dịch cả câu bằng AI.</>} {!make && 'Hiện chỉ tra được từng từ trong từ điển của ứng dụng.'}</p>}
+      {!ready && <p className="note">{base === null ? <><Link className="link" to="/ai">Nhập khoá Claude API</Link> để dịch cả câu bằng AI.</> : token ? 'Máy chủ chưa bật AI.' : <><Link className="link" to="/dang-nhap">Đăng nhập</Link> để dịch cả câu bằng AI.</>} {!make && 'Hiện chỉ tra được từng từ trong từ điển của ứng dụng.'}</p>}
       {make ? <Make ready={ready} /> : <Tr ready={ready} />}
     </Page>
   )
@@ -25,6 +25,7 @@ export function Translate() {
 
 interface Out { translation: string; hanzi: string; pinyin: string; words: Array<{ hanzi: string; pinyin: string; vi: string }>; note: string }
 function Tr({ ready }: { ready: boolean }) {
+  const canHear = useCanHear()
   const [to, setTo] = useState<'zh' | 'vi'>('zh')
   const [text, setText] = useState('')
   const [out, setOut] = useState<Out | null>(null)
@@ -44,7 +45,7 @@ function Tr({ ready }: { ready: boolean }) {
   return <>
     <div className="row between"><b>{to === 'zh' ? 'Tiếng Việt' : 'Tiếng Trung'}</b><button className="btn soft sm" onClick={() => { setTo(to === 'zh' ? 'vi' : 'zh'); setOut(null); setText('') }} aria-label="Đổi chiều dịch"><ArrowLeftRight size={18} /></button><b>{to === 'zh' ? 'Tiếng Trung' : 'Tiếng Việt'}</b></div>
     <textarea rows={3} aria-label="Nội dung cần dịch" className={to === 'vi' ? 'zh' : ''} maxLength={1000} value={text} onChange={(e) => setText(e.target.value)} placeholder={to === 'zh' ? 'Ví dụ: Lô hàng này bị lệch kích thước.' : 'Ví dụ：这批货尺寸不对。'} />
-    <div className="row"><button className="btn grow" disabled={!text.trim() || busy} onClick={() => void run()}>{busy ? <><span className="spin" />Đang dịch</> : 'Dịch'}</button>{to === 'vi' && ready && <div style={{ transform: 'scale(.72)', margin: '-10px' }}><MicButton disabled={busy} onDone={(r) => void heard(r)} onError={setErr} /></div>}</div>
+    <div className="row"><button className="btn grow" disabled={!text.trim() || busy} onClick={() => void run()}>{busy ? <><span className="spin" />Đang dịch</> : 'Dịch'}</button>{to === 'vi' && ready && canHear && <div style={{ transform: 'scale(.72)', margin: '-10px' }}><MicButton disabled={busy} onDone={(r) => void heard(r)} onError={setErr} /></div>}</div>
     {err && <p className="note bad" role="alert">{err}</p>}
     {out && <section className="card stack" aria-live="polite">
       {to === 'vi' && <p style={{ fontSize: '1.1875rem', fontWeight: 600 }}>{out.translation}</p>}

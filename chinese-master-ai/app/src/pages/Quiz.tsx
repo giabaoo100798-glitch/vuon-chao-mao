@@ -170,7 +170,7 @@ function TranslateQ({ q, meta, cur, finish }: { q: Question & { kind: 'dich' }; 
   const check = async () => {
     const offline = gradeTranslationOffline(q, t)
     const s = getSession()
-    if (offline.score < 100 && s.token && s.features?.ai && navigator.onLine) {
+    if (offline.score < 100 && (s.own || (s.token && s.features?.ai)) && navigator.onLine) {
       setBusy(true)
       try {
         const r = await api<{ score: number; correct: boolean; feedback: string; better: string }>('/api/ai/grade', { json: { source: q.source, dir: q.dir, reference: q.answer, answer: t, level: level === 'xuong' ? 'xuong' : settings().level }, timeout: 45_000 })

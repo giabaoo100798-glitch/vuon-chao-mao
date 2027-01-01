@@ -31,8 +31,8 @@ export async function buildApp({ db, config, speech = makeSpeech(config), tutor,
     contentSecurityPolicy: {
       useDefaults: false,
       directives: {
-        defaultSrc: ["'self'"], scriptSrc: ["'self'"], styleSrc: ["'self'", "'unsafe-inline'"], imgSrc: ["'self'", 'data:', 'blob:'],
-        mediaSrc: ["'self'", 'blob:', 'data:'], connectSrc: ["'self'"], workerSrc: ["'self'", 'blob:'], objectSrc: ["'none'"], baseUri: ["'self'"], frameAncestors: ["'none'"],
+        defaultSrc: ["'self'"], scriptSrc: ["'self'", "'wasm-unsafe-eval'"], styleSrc: ["'self'", "'unsafe-inline'"], imgSrc: ["'self'", 'data:', 'blob:'],
+        mediaSrc: ["'self'", 'blob:', 'data:'], connectSrc: ["'self'", 'https://api.anthropic.com', 'https://huggingface.co', 'https://*.hf.co'], workerSrc: ["'self'", 'blob:'], objectSrc: ["'none'"], baseUri: ["'self'"], frameAncestors: ["'none'"],
       },
     },
     crossOriginResourcePolicy: { policy: 'cross-origin' },
@@ -54,7 +54,7 @@ export async function buildApp({ db, config, speech = makeSpeech(config), tutor,
   syncRoutes(app, db, requireUser)
   speechRoutes(app, speech, requireUser)
   aiRoutes(app, tutor, requireUser)
-  app.get('/api/health', async () => ({ ok: true, version: '1.0.2', features: { ai: tutor.enabled, asr: speech.asr, tts: speech.tts, mail: mailer.enabled } }))
+  app.get('/api/health', async () => ({ ok: true, version: '1.0.3', features: { ai: tutor.enabled, asr: speech.asr, tts: speech.tts, mail: mailer.enabled } }))
 
   if (hasWeb()) {
     await app.register(fastifyStatic, {

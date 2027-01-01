@@ -15,7 +15,10 @@
 | Kiểm tra | Trắc nghiệm, nghe, điền từ, sắp xếp câu, dịch, nói; chấm điểm kèm giải thích |
 | Quản lý | Ôn tập ngắt quãng (FSRS), lịch sử, thống kê, nhắc học mỗi ngày, đồng bộ nhiều máy |
 
-Học, viết chữ, ôn tập và chấm thanh điệu dùng được **không cần mạng, không cần tài khoản**. Gia sư AI, Phòng nói chuyện, dịch và nhận dạng tiếng nói cần máy chủ của bạn.
+Học, viết chữ, ôn tập và chấm thanh điệu dùng được **không cần mạng, không cần tài khoản**. Gia sư AI, Phòng nói chuyện và dịch có hai cách dùng:
+
+- **Dùng một mình, không máy chủ**: trong app mở **Tôi → AI của bạn**, dán khoá Claude API của mình và tải bộ giọng nói (160–320 MB, một lần). Khoá nằm trong kho khoá của điện thoại và chỉ được gửi tới Claude; nhận dạng và đọc thành tiếng chạy ngay trên máy (sherpa-onnx WASM).
+- **Nhiều người dùng hoặc đồng bộ nhiều máy**: chạy máy chủ của bạn theo hướng dẫn bên dưới.
 
 ## Chạy thử trên máy tính
 
@@ -24,6 +27,7 @@ Cần Node.js 22.18 trở lên (lệnh `cap` cần Node 24).
 ```bash
 npm install
 npm run models          # tải mô hình giọng nói, khoảng 550 MB, chỉ một lần
+npm run models -- --phone   # bộ giọng nói của điện thoại, chỉ cần để chạy kiểm thử
 cp .env.example .env    # điền ANTHROPIC_API_KEY để bật phần AI
 npm run build           # dựng nội dung và giao diện
 npm start               # mở http://localhost:8787
@@ -104,13 +108,14 @@ Trong Xcode: chọn target **App → Signing & Capabilities**, chọn Team, rồ
 ```
 content/          Bài học, nghĩa từ, câu ví dụ dạng văn bản (nguồn gốc của mọi nội dung)
 scripts/          Dựng và kiểm tra nội dung, tải mô hình
+packages/ai/      Gia sư AI và phòng nói chuyện, dùng chung cho máy chủ và ứng dụng
 packages/core/    Lõi dùng chung: pinyin, chấm thanh điệu, chấm chữ viết, FSRS, tạo đề
 server/           API: tài khoản, đồng bộ, giọng nói, gia sư AI (Fastify, SQLite)
 app/              Giao diện React; android/ và ios/ là dự án Capacitor
 tests/            Kiểm thử lõi, máy chủ, nội dung và trên trình duyệt
 ```
 
-**Thêm bài học**: sửa tệp trong `content/lessons/`, chạy `npm run content`. Lệnh này dừng lại nếu pinyin lệch số chữ, thiếu bản dịch, thiếu ví dụ hoặc đáp án sai. **Thêm nhân vật**: `packages/core/src/personas.ts` và `server/src/ai/room.ts`.
+**Thêm bài học**: sửa tệp trong `content/lessons/`, chạy `npm run content`. Lệnh này dừng lại nếu pinyin lệch số chữ, thiếu bản dịch, thiếu ví dụ hoặc đáp án sai. **Thêm nhân vật**: `packages/core/src/personas.ts` và `packages/ai/src/room.ts`.
 
 ## Kiểm thử
 
@@ -121,7 +126,7 @@ npm test        # phần trình duyệt cần npm run build trước và Chromiu
 
 ## Bảo mật
 
-Mật khẩu băm bằng scrypt; mã phiên chỉ lưu dạng băm trên máy chủ, nằm trong Keychain/Keystore trên điện thoại; khoá Claude chỉ ở máy chủ; có giới hạn tần suất, CSP và kiểm tra dữ liệu vào. Âm thanh xử lý trên máy chủ của bạn rồi bỏ, không lưu. Tên và email không gửi cho AI.
+Mật khẩu băm bằng scrypt; mã phiên chỉ lưu dạng băm trên máy chủ, nằm trong Keychain/Keystore trên điện thoại; khoá Claude của máy chủ chỉ ở máy chủ, khoá riêng của người dùng chỉ ở điện thoại của họ; có giới hạn tần suất, CSP và kiểm tra dữ liệu vào. Âm thanh xử lý trên máy chủ của bạn rồi bỏ, không lưu. Tên và email không gửi cho AI.
 
 ## Giấy phép dữ liệu
 
