@@ -61,12 +61,36 @@ it('bài học và bài kiểm tra chỉ dùng từ đã dạy', () => {
         expect(q.length, l.id).toBe(12)
         for (const y of q) {
           if (y.s) expect(isReadable(y.s, taught), `${l.id}: ${plain(y.s)}`).toBe(true)
-          if ('from' in y) for (const f of y.from) expect(taught.has(f.h), `${l.id}: ${f.h}`).toBe(true)
+          if ('from' in y && !(y.kind === 'trac-nghiem' && y.s)) for (const f of y.from) expect(taught.has(f.h), `${l.id}: ${f.h}`).toBe(true)
           if (x.l.id === 'goc') expect(y.kind, l.id).not.toBe('dich')
           const e = explainWrong(y, y.kind === 'sap-xep' ? [...y.answer].reverse().join(' ') : 'from' in y ? y.options[(y.answer + 1) % 4]! : '', (h) => words.get(h))
           if (y.kind !== 'noi') expect(e.fix.length, `${l.id} ${y.kind}`).toBeGreaterThan(0)
           if (y.kind !== 'noi' && y.kind !== 'dich') expect(e.where.length, `${l.id} ${y.kind} ${y.explain}`).toBeGreaterThan(0)
         }
+      }
+    }
+  }
+})
+it('bài kiểm tra theo gói từ và tổng hợp: đủ câu, không lặp, không có từ chưa dạy', () => {
+  const ids = levels.map((x) => x.l.id)
+  for (const x of levels) {
+    const path = x.l.id === 'xuong' ? ['goc', 'hsk1', 'xuong'] : ids.slice(0, ids.indexOf(x.l.id) + 1)
+    const taught = new Set(levels.filter((y) => path.includes(y.l.id)).flatMap((y) => y.lessons).flatMap((l) => [...l.words, ...l.extra!]))
+    const pool = [...taught].map((h) => words.get(h)!)
+    const rest = x.words.filter((w) => !taught.has(w.h))
+    const all = Array.from({ length: Math.ceil(rest.length / 20) }, (_, n) => rest.slice(n * 20, n * 20 + 20)).filter((w) => w.length >= 10)
+    const sources = [
+      ...all.map((w) => { const known = new Set([...taught, ...w.map((y) => y.h)]); return { known, count: 14, src: { words: w, sentences: w.flatMap((y) => y.ex).filter((s) => isReadable(s, known)), pool, level: x.l.id } } }),
+      { known: taught, count: 24, src: { words: [...new Set(x.lessons.flatMap((l) => l.words))].map((h) => words.get(h)!), sentences: x.lessons.flatMap(lessonSentences), pool, level: x.l.id } },
+    ]
+    for (const { known, count, src } of sources) {
+      const q = makeQuiz(src, count, 11)
+      expect(q.length, x.l.id).toBe(count)
+      const keys = q.map((y) => `${y.kind} ${y.prompt} ${y.s ? plain(y.s) : ''} ${y.word ?? ''} ${'text' in y ? y.text : ''}`)
+      expect(new Set(keys).size, `${x.l.id}: ${keys.join('\n')}`).toBe(count)
+      for (const y of q) {
+        if (y.s) expect(isReadable(y.s, known), plain(y.s)).toBe(true)
+        if ('from' in y && !(y.kind === 'trac-nghiem' && y.s)) for (const f of y.from) expect(known.has(f.h), f.h).toBe(true)
       }
     }
   }

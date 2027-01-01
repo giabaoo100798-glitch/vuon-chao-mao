@@ -1,7 +1,7 @@
 import { parsePinyin } from './pinyin.ts'
 import type { Gloss, Question } from './quiz.ts'
 import { normHan } from './text.ts'
-import { isPunct, plain } from './types.ts'
+import { isPunct, plain, type Sentence } from './types.ts'
 
 /** Cách dùng và vị trí của các từ hay sai. Hiện khi người học chọn sai hoặc đặt sai chỗ. */
 export const USAGE: Record<string, string> = {
@@ -109,6 +109,12 @@ function inOrder(a: string[], b: string[]): Set<number> {
   return ok
 }
 
+/** Cách đọc và nghĩa ngắn của từng từ trong câu, bỏ dấu câu và từ lặp. */
+export function glossOf(s: Sentence, find: (h: string) => Gloss | undefined): Gloss[] {
+  const real = s.w.map((h, i) => ({ h, p: s.p[i]! })).filter((x) => !isPunct(x.h) && x.p)
+  return [...new Map(real.map((x) => [x.h, { ...x, vi: short(find(x.h)?.vi ?? '') }])).values()]
+}
+
 /**
  * Chỉ ra chỗ sai và cách sửa cho một câu trả lời sai. Chạy trên máy, không cần mạng.
  * @param given với câu trắc nghiệm là phương án đã chọn; với câu sắp xếp là các từ nối bằng dấu cách
@@ -116,7 +122,7 @@ function inOrder(a: string[], b: string[]): Set<number> {
  */
 export function explainWrong(q: Question, given: string, find: (h: string) => Gloss | undefined): Explanation {
   const real = (q.s?.w ?? []).map((h, i) => ({ h, p: q.s!.p[i]! })).filter((x) => !isPunct(x.h))
-  const gloss = [...new Map(real.map((x) => [x.h, { ...x, vi: short(find(x.h)?.vi ?? '') }])).values()]
+  const gloss = q.s ? glossOf(q.s, find) : []
   const out: Explanation = { where: [], fix: [], gloss }
   const note = (h: string) => { const u = USAGE[h]; if (u && !out.fix.includes(u)) out.fix.push(u) }
 

@@ -12,12 +12,12 @@ import { MicButton, SpeakPad } from '../ui/SpeakPad.tsx'
 export function Translate() {
   const [p, set] = useSearchParams()
   const make = p.get('muc') === 'hoi-thoai'
-  const { token, features } = useSession()
+  const { token, features, base } = useSession()
   const ready = !!token && !!features?.ai
   return (
     <Page title={make ? 'Tạo hội thoại' : 'Dịch Việt – Trung'} back>
       <div className="chips"><button className="chip" aria-pressed={!make} onClick={() => set({}, { replace: true })}>Dịch</button><button className="chip" aria-pressed={make} onClick={() => set({ muc: 'hoi-thoai' }, { replace: true })}>Tạo hội thoại</button></div>
-      {!ready && <p className="note">{token ? 'Máy chủ chưa bật AI.' : <><Link className="link" to="/dang-nhap">Đăng nhập</Link> để dịch cả câu bằng AI.</>} {!make && 'Hiện chỉ tra được từng từ trong từ điển của ứng dụng.'}</p>}
+      {!ready && <p className="note">{base === null ? 'Dịch cả câu bằng AI cần có máy chủ.' : token ? 'Máy chủ chưa bật AI.' : <><Link className="link" to="/dang-nhap">Đăng nhập</Link> để dịch cả câu bằng AI.</>} {!make && 'Hiện chỉ tra được từng từ trong từ điển của ứng dụng.'}</p>}
       {make ? <Make ready={ready} /> : <Tr ready={ready} />}
     </Page>
   )

@@ -29,7 +29,13 @@ describe.skipIf(!ready)('ứng dụng trên trình duyệt', () => {
         await p.getByRole('button', { name: 'Kiểm tra' }).click()
       } else if (kind === 'Dịch câu') await p.getByText('Chưa biết').click()
       else await p.locator('.opt').first().click()
-      await p.getByText(/^(Giải thích:|Sửa thế nào)$/).first().waitFor()
+      // Đúng hay sai cũng phải có giải thích; câu nào có câu mẫu thì nghe được cả câu và có cách đọc từng từ.
+      await p.getByText(/^(Chính xác!|Chưa đúng|\d+ điểm)$/).first().waitFor()
+      await p.locator('.why').first().waitFor()
+      if (['Điền từ', 'Sắp xếp câu', 'Dịch câu'].includes(kind!)) {
+        expect(await p.locator('.why .gloss li').count()).toBeGreaterThan(0)
+        expect(await p.locator('.why .gloss li .py').count()).toBeGreaterThan(0)
+      }
       await p.getByRole('button', { name: /Câu tiếp|Xem kết quả/ }).click()
     }
     await p.getByRole('heading', { name: 'Kết quả' }).waitFor()

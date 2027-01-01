@@ -103,6 +103,9 @@ describe('bài kiểm tra', () => {
     const o = makeQuiz(src, 4, 1, ['sap-xep'])[0] as OrderQuestion
     expect(gradeOrder(o, o.answer).correct).toBe(true)
     expect(gradeOrder(o, [...o.answer].reverse()).correct).toBe(false)
+    const g = { ...o, answer: ['明天', '我', '去', '学校'] }
+    expect(gradeOrder(g, ['我', '明天', '去', '学校']).correct).toBe(true)
+    expect(gradeOrder(g, ['我', '去', '学校', '明天']).correct).toBe(false)
     const t: TranslateQuestion = { id: '', kind: 'dich', dir: 'vi-zh', prompt: '', explain: '', source: 'Tôi là học sinh.', answer: '我是学生。' }
     expect(gradeTranslationOffline(t, '我是学生').score).toBe(100)
     expect(gradeTranslationOffline(t, '他是老师').correct).toBe(false)

@@ -54,7 +54,7 @@ export function Level() {
           )
         })}
       </ol>
-      <Link to={`/kiem-tra/tong/${l.id}`} className="card row"><ClipboardCheck size={24} color="var(--jade)" /><div className="grow"><h3>Kiểm tra tổng hợp</h3><p className="small muted">24 câu đủ 6 dạng, lấy ngẫu nhiên trong cấp</p></div><ChevronRight size={20} /></Link>
+      <Link to={`/kiem-tra/tong/${l.id}`} className="card row"><ClipboardCheck size={24} color="var(--jade)" /><div className="grow"><h3>Kiểm tra tổng hợp</h3><p className="small muted">24 câu đủ các dạng, lấy ngẫu nhiên trong cấp</p></div><ChevronRight size={20} /></Link>
       {l.packs > 0 && <>
         <h2>Gói từ vựng bổ sung</h2>
         <p className="muted small">Các từ {l.name} chưa xuất hiện trong bài học, mỗi gói tối đa 20 từ.</p>

@@ -28,8 +28,9 @@ const SCENES: Partial<Record<Mode, string[]>> = {
 /** Lý do chưa dùng được gia sư, hoặc null nếu sẵn sàng. */
 export function useBlocked() {
   const { token, features, base } = useSession()
+  if (base === null) return { text: 'Phần này cần máy chủ AI, và ứng dụng chưa được nối với máy chủ nào nên chưa đăng nhập được. Nếu bạn đã có địa chỉ máy chủ thì nhập vào mục Tôi → Máy chủ. Bài học, kiểm tra, luyện viết, ôn từ và luyện thanh điệu vẫn dùng được, không cần đăng nhập.', to: '/toi', label: 'Nhập địa chỉ máy chủ' }
+  if (!features) return { text: 'Chưa kết nối được máy chủ. Các phần học khác vẫn dùng được khi không có mạng.', to: '/toi', label: 'Kiểm tra máy chủ' }
   if (!token) return { text: 'Gia sư AI cần tài khoản để nhớ trình độ và lỗi sai của bạn.', to: '/dang-nhap', label: 'Đăng nhập hoặc tạo tài khoản' }
-  if (base === null || !features) return { text: 'Chưa kết nối được máy chủ. Các phần học khác vẫn dùng được khi không có mạng.', to: '/toi', label: 'Kiểm tra máy chủ' }
   if (!features.ai) return { text: 'Máy chủ này chưa bật Gia sư AI. Người quản trị cần cấu hình khoá Claude API.', to: '/', label: 'Về trang chính' }
   return null
 }

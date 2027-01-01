@@ -34,6 +34,8 @@ async function start() {
     root.innerHTML = '<div class="empty"><h1>Không mở được bộ nhớ của máy</h1><p>Ứng dụng cần lưu tiến độ học trên máy. Hãy tắt chế độ duyệt ẩn danh hoặc giải phóng dung lượng rồi mở lại.</p></div>'
     return
   }
+  // Trong ứng dụng, chạm đúp hay chụm tay làm cả trang phóng to và lệch khỏi màn hình.
+  if (native) document.querySelector('meta[name=viewport]')!.setAttribute('content', 'width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover')
   applyTheme(settings())
   hooks.settings = applyTheme
   media.addEventListener('change', () => applyTheme(settings()))

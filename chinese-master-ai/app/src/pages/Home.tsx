@@ -13,7 +13,7 @@ function Title({ zh }: { zh: string }) {
 }
 export function Home() {
   const s = useSettings()
-  const { user } = useSession()
+  const { user, base } = useSession()
   const { data, error, retry } = useLoad(getIndex, [])
   const today = useStore(todayCount)
   const due = useStore(dueCount)
@@ -54,7 +54,7 @@ export function Home() {
         <Link className="tile" to="/hoc/xuong"><Factory size={24} />Tiếng Trung công xưởng</Link>
         <Link className="tile" to="/dich"><Languages size={24} />Dịch Việt – Trung</Link>
       </nav>
-      {!user && <p className="muted small">Bạn đang học ở chế độ khách, tiến độ chỉ lưu trên máy này. <Link className="link" to="/dang-nhap">Tạo tài khoản</Link> để đồng bộ và dùng Gia sư AI.</p>}
+      {!user && <p className="muted small">Bạn đang học ở chế độ khách, tiến độ chỉ lưu trên máy này.{base !== null && <> <Link className="link" to="/dang-nhap">Tạo tài khoản</Link> để đồng bộ và dùng Gia sư AI.</>}</p>}
     </Page>
   )
 }
