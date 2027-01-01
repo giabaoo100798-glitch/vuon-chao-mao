@@ -1,0 +1,424 @@
+# Câu ví dụ tự soạn cho các từ HSK không xuất hiện trong nguồn câu nào.
+# Định dạng: từ|câu tách từ bằng dấu cách|bản dịch. Ép cách đọc bằng 字{pīnyīn}.
+夏|今年 的 夏 天 特别 热 。|Mùa hè năm nay đặc biệt nóng.
+冬|北方 的 冬 天 常常 下雪 。|Mùa đông miền Bắc thường có tuyết.
+指|他 用 手 指 着 地图 上 的 一 个 城市 。|Anh ấy lấy tay chỉ vào một thành phố trên bản đồ.
+底|我 打算 年 底 回 国 。|Tôi định cuối năm về nước.
+亚洲|越南 和 中国 都 在 亚洲 。|Việt Nam và Trung Quốc đều ở châu Á.
+垃圾桶|请 把 垃圾 扔 进 垃圾桶 。|Hãy vứt rác vào thùng rác.
+勺子|喝 汤 的 时候 要 用 勺子 。|Khi uống canh phải dùng thìa.
+礼拜天|礼拜天 我 常常 跟 朋友 去 爬山 。|Chủ nhật tôi thường đi leo núi với bạn.
+百分之|班 里 百分之 八十 的 学生 通过 了 考试 。|Tám mươi phần trăm học sinh trong lớp đã đỗ kỳ thi.
+登机牌|请 给 我 看 一下 您 的 护照 和 登机牌 。|Xin cho tôi xem hộ chiếu và thẻ lên máy bay của quý khách.
+占线|他 的 电话 一直 占线 ， 打 不 通 。|Điện thoại của anh ấy cứ bận máy suốt, gọi không được.
+弹钢琴|她 从 五 岁 就 开始 学习 弹钢琴 。|Cô ấy bắt đầu học chơi piano từ năm tuổi.
+放暑假|放暑假 以后 ， 我 想 去 北京 旅行 。|Sau khi nghỉ hè, tôi muốn đi du lịch Bắc Kinh.
+嗯|嗯 ， 我 知道 了 ， 马上 就 来 。|Ừ, tôi biết rồi, tôi tới ngay.
+哈|哈 哈 ， 你 说话 真 有意思 ！|Ha ha, bạn nói chuyện thú vị thật!
+雷|外面 又 打 雷 又 下雨 ， 别 出去 了 。|Bên ngoài vừa sấm vừa mưa, đừng ra ngoài nữa.
+运气|今天 运气 真 好 ， 一 到 车站 车 就 来 了 。|Hôm nay may thật, vừa đến bến thì xe tới.
+胸|他 胸 口 有点儿 疼 ， 去 医院 检查 了 。|Anh ấy hơi đau ngực nên đã đi bệnh viện khám.
+毛病|这 台 电脑 又 出 毛病 了 。|Cái máy tính này lại trục trặc rồi.
+猴子|动物园 里 的 猴子 很 喜欢 吃 香蕉 。|Khỉ trong sở thú rất thích ăn chuối.
+摩托车|在 越南 ， 很 多 人 骑 摩托车 上班 。|Ở Việt Nam, nhiều người đi xe máy đi làm.
+胆小鬼|他 是 个 胆小鬼 ， 晚上 不敢 一个 人 出门 。|Cậu ấy là đồ nhát gan, buổi tối không dám ra ngoài một mình.
+钓|爷爷 每 个 周末 都 去 河 边 钓 鱼 。|Cuối tuần nào ông cũng ra bờ sông câu cá.
+麦克风|麦克风 没有 声音 ， 请 检查 一下 。|Micro không có tiếng, làm ơn kiểm tra một chút.
+耳环|这 对 耳环 是 妈妈 送 给 我 的 。|Đôi bông tai này là mẹ tặng tôi.
+冰激凌|天气 这么 热 ， 我们 去 吃 冰激凌 吧 。|Trời nóng thế này, chúng ta đi ăn kem đi.
+劳驾|劳驾 ， 请问 地铁站 怎么 走 ？|Làm phiền, cho hỏi đến ga tàu điện ngầm đi thế nào?
+递|麻烦 你 把 那 本 词典 递 给 我 。|Phiền bạn đưa giúp tôi cuốn từ điển kia.
+报到|新 员工 明天 上午 九 点 来 公司 报到 。|Nhân viên mới chín giờ sáng mai đến công ty trình diện.
+钢铁|这 座 桥 用 了 很 多 钢铁 。|Cây cầu này dùng rất nhiều sắt thép.
+平方|这 个 房间 有 二十 平方 米 。|Căn phòng này rộng hai mươi mét vuông.
+空闲|空闲 的 时候 ， 我 喜欢 听 音乐 。|Lúc rảnh rỗi tôi thích nghe nhạc.
+桔子|这些 桔子 又 大 又 甜 。|Mấy quả quýt này vừa to vừa ngọt.
+夹子|她 用 夹子 把 文件 夹 好 。|Cô ấy dùng kẹp kẹp tài liệu lại.
+时差|越南 和 北京 的 时差 是 一 个 小时 。|Việt Nam và Bắc Kinh chênh nhau một tiếng.
+打喷嚏|他 感冒 了 ， 一直 打喷嚏 。|Anh ấy bị cảm, hắt hơi suốt.
+样式|这 件 衣服 的 样式 很 新 。|Kiểu dáng bộ quần áo này rất mới.
+结账|服务员 ， 我们 要 结账 。|Phục vụ ơi, chúng tôi muốn thanh toán.
+退步|如果 不 练习 ， 你 的 汉语 就 会 退步 。|Nếu không luyện tập, tiếng Trung của bạn sẽ thụt lùi.
+次要|质量 最 重要 ， 价格 是 次要 的 。|Chất lượng quan trọng nhất, giá cả là thứ yếu.
+着凉|晚上 冷 ， 盖 好 被子 ， 别 着凉 了 。|Buổi tối lạnh, đắp chăn cẩn thận kẻo nhiễm lạnh.
+声调|汉语 的 声调 很 重要 ， 说 错 了 意思 就 变 了 。|Thanh điệu tiếng Trung rất quan trọng, nói sai là nghĩa thay đổi.
+日用品|超市 的 日用品 正在 打折 。|Đồ dùng hằng ngày ở siêu thị đang giảm giá.
+提纲|写 文章 以前 ， 最好 先 写 一 个 提纲 。|Trước khi viết bài, tốt nhất nên lập dàn ý.
+粘贴|先 复制 这 段 文字 ， 再 粘贴 到 新 文件 里 。|Sao chép đoạn chữ này trước, rồi dán vào tệp mới.
+拼音|拼音 可以 帮助 我们 学习 发音 。|Pinyin có thể giúp chúng ta học phát âm.
+标点|这 句 话 的 标点 用 错 了 。|Câu này dùng sai dấu câu.
+名胜古迹|北京 有 许多 名胜古迹 。|Bắc Kinh có nhiều danh lam thắng cảnh.
+使劲儿|他 使劲儿 推 了 一下 ， 门 终于 开 了 。|Anh ấy ra sức đẩy một cái, cuối cùng cửa cũng mở.
+油炸|油炸 的 食物 吃 多 了 对 身体 不好 。|Ăn nhiều đồ chiên rán không tốt cho sức khỏe.
+系领带|爸爸 上班 的 时候 要 系领带 。|Khi đi làm bố phải thắt cà vạt.
+嗨|嗨 ， 好久不见 ， 你 最近 怎么样 ？|Chào, lâu rồi không gặp, dạo này bạn thế nào?
+啥|你 手 里 拿 着 啥 东西 ？|Trong tay cậu cầm cái gì thế?
+屁股|孩子 摔倒 了 ， 屁股 很 疼 。|Đứa bé bị ngã, mông rất đau.
+性感|她 穿 这 条 红 裙子 显得 很 性感 。|Cô ấy mặc chiếc váy đỏ này trông rất gợi cảm.
+州|美国 一共 有 五十 个 州 。|Nước Mỹ có tổng cộng năm mươi bang.
+系列|公司 推出 了 一 系列 新 产品 。|Công ty đã tung ra một loạt sản phẩm mới.
+标记|请 在 有 问题 的 地方 做 个 标记 。|Hãy đánh dấu vào chỗ có vấn đề.
+大不了|别 怕 ， 大不了 从头 再 来 。|Đừng sợ, cùng lắm là làm lại từ đầu.
+陷害|他 说 自己 是 被 别人 陷害 的 。|Anh ta nói mình bị người khác hãm hại.
+荒唐|这 种 说法 太 荒唐 了 ， 没有 人 相信 。|Cách nói này quá hoang đường, chẳng ai tin.
+犬|门口 写 着 “ 小心 犬 只{zhī} ” 。|Ở cửa có ghi "Cẩn thận chó".
+呵|他 呵 了 一 口 气 ， 擦 了 擦 眼镜 。|Anh ấy hà một hơi rồi lau mắt kính.
+侄子|我 侄子 今年 刚 上 小学 。|Cháu trai tôi năm nay vừa vào tiểu học.
+咋|你 咋 现在 才 来 ？|Sao giờ cậu mới đến?
+棕色|他 买 了 一 双 棕色 的 皮鞋 。|Anh ấy mua một đôi giày da màu nâu.
+厌恶|大家 都 厌恶 说谎 的 人 。|Mọi người đều ghét người nói dối.
+羞耻|他 为 自己 的 行为 感到 羞耻 。|Anh ấy thấy hổ thẹn vì hành vi của mình.
+版本|这 个 软件 有 新 的 版本 了 。|Phần mềm này có phiên bản mới rồi.
+正经|别 开玩笑 了 ， 我们 说 点 正经 事 。|Đừng đùa nữa, chúng ta nói chuyện nghiêm túc đi.
+气色|你 今天 气色 不错 ， 昨晚 睡 得 好 吧 ？|Hôm nay sắc mặt bạn tốt đấy, tối qua ngủ ngon chứ?
+玩弄|他 总是 玩弄 手段 ， 不 值得 信任 。|Anh ta luôn giở thủ đoạn, không đáng tin.
+无耻|偷 别人 的 成果 是 很 无耻 的 行为 。|Ăn cắp thành quả của người khác là hành vi rất vô liêm sỉ.
+镇静|遇到 火灾 时 ， 一定 要 保持 镇静 。|Khi gặp hỏa hoạn, nhất định phải giữ bình tĩnh.
+刑事|这 是 一 起 刑事 案件 ， 警察 正在 调查 。|Đây là một vụ án hình sự, cảnh sát đang điều tra.
+容器|请 用 干净 的 容器 装 水 。|Hãy dùng đồ đựng sạch để đựng nước.
+场所|公共 场所 禁止 吸烟 。|Nơi công cộng cấm hút thuốc.
+埋葬|人们 把 他 埋葬 在 家乡 的 山 上 。|Mọi người chôn cất ông ấy trên ngọn núi ở quê nhà.
+疤|他 的 手 上 有 一 道 疤 。|Trên tay anh ấy có một vết sẹo.
+粉色|妹妹 喜欢 粉色 的 裙子 。|Em gái thích váy màu hồng.
+蚂蚁|一 群 蚂蚁 正在 搬 食物 。|Một đàn kiến đang tha thức ăn.
+僵硬|坐 了 一 整天 ， 我 的 脖子 都 僵硬 了 。|Ngồi cả ngày, cổ tôi cứng đờ ra rồi.
+传单|有 人 在 超市 门口 发 传单 。|Có người phát tờ rơi trước cửa siêu thị.
+跟随|他 从小 跟随 父亲 学 做 木工 。|Từ nhỏ anh ấy đã theo cha học nghề mộc.
+片刻|请 稍 等 片刻 ， 经理 马上 就 到 。|Xin đợi một lát, quản lý sẽ đến ngay.
+方位|这 张 地图 标 出 了 各 个 车间 的 方位 。|Tấm bản đồ này đánh dấu phương vị của các phân xưởng.
+烹饪|他 对 中国 烹饪 很 感兴趣 。|Anh ấy rất hứng thú với nấu ăn Trung Quốc.
+案例|老师 用 一 个 真实 的 案例 来 说明 问题 。|Thầy giáo dùng một trường hợp thực tế để giải thích vấn đề.
+恼火|火车 又 晚点 了 ， 真 让 人 恼火 。|Tàu lại trễ, thật khiến người ta bực mình.
+迟钝|喝 酒 以后 ， 人 的 反应 会 变 得 迟钝 。|Sau khi uống rượu, phản ứng của con người trở nên chậm chạp.
+无赖|他 借 钱 不 还 ， 简直 是 个 无赖 。|Anh ta vay tiền không trả, đúng là đồ vô lại.
+奖赏|公司 给 优秀 员工 发 了 奖赏 。|Công ty trao thưởng cho nhân viên xuất sắc.
+共和国|中华 人民 共和国 成立 于 1949 年 。|Nước Cộng hòa Nhân dân Trung Hoa thành lập năm 1949.
+算数|你 说 过 的 话 要 算数 。|Lời bạn đã nói thì phải giữ lời.
+苍白|她 脸色 苍白 ， 好像 生病 了 。|Sắc mặt cô ấy trắng bệch, hình như bị ốm.
+踪迹|警察 没有 找到 小偷 的 踪迹 。|Cảnh sát không tìm thấy tung tích tên trộm.
+疏远|毕业 以后 ， 他们 的 关系 慢慢 疏远 了 。|Sau khi tốt nghiệp, quan hệ của họ dần xa cách.
+翼|飞机 的 两 翼 在 阳光 下 闪闪 发光 。|Hai cánh máy bay lấp lánh dưới nắng.
+致力|他 一生 致力 于 教育 事业 。|Cả đời ông ấy dốc sức cho sự nghiệp giáo dục.
+审理|法院 正在 审理 这 个 案件 。|Tòa án đang xét xử vụ án này.
+眨|她 对 我 眨 了 眨 眼睛 。|Cô ấy chớp chớp mắt với tôi.
+蒸发|太阳 一 出来 ， 地上 的 水 很快 就 蒸发 了 。|Mặt trời vừa lên, nước trên mặt đất bốc hơi rất nhanh.
+推理|这 本 推理 小说 非常 精彩 。|Cuốn tiểu thuyết trinh thám suy luận này rất hấp dẫn.
+不择手段|他 为了 赚钱 不择手段 。|Anh ta vì kiếm tiền mà bất chấp thủ đoạn.
+臂|他 张开 双 臂 ， 抱 住 了 孩子 。|Anh ấy dang hai cánh tay ôm lấy đứa bé.
+备忘录|会议 结束 后 ， 双方 签 了 一 份 备忘录 。|Sau cuộc họp, hai bên ký một bản ghi nhớ.
+奔驰|几 匹 马 在 草原 上 奔驰 。|Mấy con ngựa phi nhanh trên thảo nguyên.
+快活|孩子们 在 海边 玩 得 很 快活 。|Bọn trẻ chơi rất vui vẻ bên bờ biển.
+锋利|小心 ， 这 把 刀 很 锋利 。|Cẩn thận, con dao này rất sắc.
+笨拙|他 笨拙 地 拿 着 筷子 。|Anh ấy vụng về cầm đôi đũa.
+斑|你 衣服 上 有 一 块 油 斑 。|Trên áo bạn có một vết dầu.
+反射|镜子 可以 反射 光线 。|Gương có thể phản xạ ánh sáng.
+锤|他 用 铁 锤 把 钉子 敲 进去 。|Anh ấy dùng búa sắt đóng đinh vào.
+平行|这 两 条 线 是 平行 的 。|Hai đường thẳng này song song với nhau.
+做主|这 件 事 我 不能 做主 ， 得{děi} 问 经理 。|Việc này tôi không thể tự quyết, phải hỏi quản lý.
+熄灭|火 终于 熄灭 了 。|Ngọn lửa cuối cùng đã tắt.
+裁缝|这 个 裁缝 的 手艺 很 好 。|Người thợ may này tay nghề rất giỏi.
+淹没|洪水 淹没 了 整 个 村子 。|Lũ nhấn chìm cả ngôi làng.
+放射|太阳 放射 出 强烈 的 光 。|Mặt trời tỏa ra ánh sáng mạnh.
+屑|地上 都 是 铁 屑 ， 请 打扫 一下 。|Dưới đất toàn phoi sắt, làm ơn quét dọn một chút.
+断绝|他们 已经 断绝 了 来往 。|Họ đã cắt đứt qua lại.
+呻吟|病人 疼 得 不停 地 呻吟 。|Bệnh nhân đau đến mức rên rỉ không ngừng.
+失事|新闻 报道 了 一 架 飞机 失事 的 消息 。|Bản tin đưa tin một chiếc máy bay gặp nạn.
+喘气|他 跑 得 太 快 ， 一直 在 喘气 。|Anh ấy chạy nhanh quá, cứ thở hổn hển mãi.
+溪|村子 旁边 有 一 条 清澈 的 小 溪 。|Bên cạnh làng có một con suối nhỏ trong veo.
+藐视|他 的 行为 是 藐视 法律 。|Hành vi của anh ta là coi thường pháp luật.
+施展|这 份 工作 让 他 有 机会 施展 才能 。|Công việc này cho anh ấy cơ hội thi thố tài năng.
+草率|这么 大 的 事 ， 不能 草率 决定 。|Chuyện lớn thế này không thể quyết định qua loa.
+侥幸|安全 问题 上 不能 有 侥幸 心理 。|Về vấn đề an toàn không được có tâm lý cầu may.
+沐浴|整 个 城市 沐浴 在 阳光 里 。|Cả thành phố đắm mình trong ánh nắng.
+冷却|零件 要 完全 冷却 以后 才 能 测量 。|Linh kiện phải nguội hẳn mới đo được.
+山脉|这 条 山脉 从 南 到 北 有 一千 公里 。|Dãy núi này từ nam ra bắc dài một nghìn cây số.
+债券|他 把 一部分 钱 用来 买 债券 。|Anh ấy dùng một phần tiền để mua trái phiếu.
+方圆|方圆 十 里 之内 没有 人家 。|Trong vòng mười dặm không có nhà dân.
+巷|小 巷 里 有 一 家 很 有名 的 面馆 。|Trong con hẻm nhỏ có một quán mì rất nổi tiếng.
+四肢|每天 运动 可以 让 四肢 更 有力 。|Vận động mỗi ngày giúp tứ chi khỏe hơn.
+胡乱|他 胡乱 吃 了 几 口 饭 就 走 了 。|Anh ấy ăn qua loa mấy miếng cơm rồi đi.
+瘸|他 摔 伤 了 ， 走路 一 瘸 一 拐 的 。|Anh ấy bị ngã, đi khập khiễng.
+启程|代表团 明天 一早 启程 去 上海 。|Sáng sớm mai đoàn đại biểu khởi hành đi Thượng Hải.
+气概|他 说话 很 有 英雄 气概 。|Anh ấy nói năng rất có khí phách anh hùng.
+礼节|拜访 客户 时 要 注意 礼节 。|Khi đến thăm khách hàng phải chú ý lễ nghi.
+之际|新年 之际 ， 祝 您 身体 健康 。|Nhân dịp năm mới, chúc ông/bà mạnh khỏe.
+皮革|这 个 包 是 用 皮革 做 的 。|Chiếc túi này làm bằng da thuộc.
+记性|我 的 记性 不好 ， 得{děi} 写 下来 。|Trí nhớ tôi kém, phải viết ra.
+粉末|把 药 磨 成 粉末 ， 再 用 水 冲 开 。|Nghiền thuốc thành bột rồi hòa với nước.
+贬低|不要 为了 抬高 自己 而 贬低 别人 。|Đừng vì nâng mình lên mà hạ thấp người khác.
+国务院|国务院 公布 了 新 的 放假 安排 。|Quốc vụ viện đã công bố lịch nghỉ mới.
+胡须|爷爷 留 着 长长 的 白 胡须 。|Ông để bộ râu trắng dài.
+无动于衷|大家 都 哭 了 ， 只有 他 无动于衷 。|Mọi người đều khóc, chỉ mình anh ta dửng dưng.
+受罪|夏天 在 没有 空调 的 车间 干活 真 受罪 。|Mùa hè làm việc trong xưởng không điều hòa thật khổ sở.
+熨|她 每天 早上 都 给 衬衫 熨 一下 。|Sáng nào cô ấy cũng là áo sơ mi.
+急切|他 急切 地 想 知道 考试 结果 。|Anh ấy nóng lòng muốn biết kết quả thi.
+平庸|他 不 想 过 平庸 的 生活 。|Anh ấy không muốn sống một cuộc đời tầm thường.
+橙|早餐 我 喜欢 喝 一 杯 橙 汁 。|Bữa sáng tôi thích uống một cốc nước cam.
+糟蹋|别 糟蹋 粮食 ， 吃 多少 拿 多少 。|Đừng phí phạm lương thực, ăn bao nhiêu lấy bấy nhiêu.
+烘|把 湿 衣服 放 在 机器 里 烘 干{gān} 。|Cho quần áo ướt vào máy sấy khô.
+气压|高山 上 气压 很 低 ， 水 不到 一百 度 就 开 了 。|Trên núi cao khí áp thấp, nước chưa tới một trăm độ đã sôi.
+任性|这 孩子 太 任性 ， 谁 的 话 都 不 听 。|Đứa trẻ này quá bướng, chẳng nghe lời ai.
+情理|他 的 要求 很 合乎 情理 。|Yêu cầu của anh ấy rất hợp tình hợp lý.
+驻扎|军队 驻扎 在 城 外 。|Quân đội đóng quân ngoài thành.
+不愧|他 不愧 是 老 师傅 ， 一 看 就 知道 问题 在 哪儿 。|Bác ấy quả không hổ là thợ cả, nhìn qua là biết vấn đề ở đâu.
+安详|老人 安详 地 坐 在 树 下 。|Cụ già ngồi an nhiên dưới gốc cây.
+蔑视|他 用 蔑视 的 眼神 看 着 对手 。|Anh ta nhìn đối thủ bằng ánh mắt khinh miệt.
+片断|我 只 记得 电影 里 的 几 个 片断 。|Tôi chỉ nhớ vài đoạn trong bộ phim.
+践踏|请 不要 践踏 草地 。|Xin đừng giẫm lên bãi cỏ.
+甭|你 甭 担心 ， 我 来 处理 。|Bạn khỏi lo, để tôi xử lý.
+走漏|这 件 事 千万 不能 走漏 消息 。|Chuyện này tuyệt đối không được để lộ tin.
+推论|根据 这些 数据 ， 我们 得{dé} 出 一 个 推论 。|Dựa vào những số liệu này, chúng tôi rút ra một suy luận.
+颠簸|山路 不 平 ， 车子 一路 颠簸 。|Đường núi gập ghềnh, xe xóc suốt dọc đường.
+凝视|她 凝视 着 窗外 ， 一 句 话 也 不 说 。|Cô ấy đăm đăm nhìn ra ngoài cửa sổ, không nói một lời.
+哨|裁判 一 吹 哨 ， 比赛 就 开始 了 。|Trọng tài vừa thổi còi, trận đấu liền bắt đầu.
+挥霍|他 把 父母 留 下 的 钱 都 挥霍 光 了 。|Anh ta tiêu xài hoang phí hết số tiền cha mẹ để lại.
+精密|这 台 机床 可以 加工 精密 零件 。|Máy công cụ này có thể gia công linh kiện chính xác.
+瓦解|由于 内部 矛盾 ， 这 个 组织 很快 就 瓦解 了 。|Do mâu thuẫn nội bộ, tổ chức này nhanh chóng tan rã.
+裁员|公司 效益 不好 ， 准备 裁员 。|Công ty làm ăn không tốt, chuẩn bị cắt giảm nhân sự.
+垂直|这 条 线 必须 跟 底 面 垂直 。|Đường này phải vuông góc với mặt đáy.
+巢穴|狐狸 的 巢穴 在 山洞 里 。|Hang ổ của con cáo ở trong hang núi.
+规章|每 个 员工 都 要 遵守 工厂 的 规章 制度 。|Mỗi nhân viên đều phải tuân thủ quy chế của nhà máy.
+诬陷|他 没有 偷 东西 ， 是 被 人 诬陷 的 。|Anh ấy không ăn trộm, mà bị người ta vu oan.
+咀嚼|吃饭 时 要 慢慢 咀嚼 。|Khi ăn cơm phải nhai từ từ.
+桨|他们 用力 划 桨 ， 小船 走 得 很快 。|Họ ra sức chèo mái, con thuyền nhỏ đi rất nhanh.
+无理取闹|你 先 冷静 一下 ， 别 无理取闹 。|Bạn bình tĩnh trước đã, đừng gây sự vô cớ.
+捆绑|工人 把 货物 捆绑 得 很 结实 。|Công nhân buộc hàng hóa rất chắc.
+容貌|十 年 过去 了 ， 她 的 容貌 没有 什么 变化 。|Mười năm trôi qua, dung mạo cô ấy không thay đổi gì.
+敷衍|检查 质量 不能 敷衍 了事 。|Kiểm tra chất lượng không được làm qua loa cho xong.
+考古|考古 学家 发现 了 一 座 古代 城市 。|Các nhà khảo cổ phát hiện một thành phố cổ.
+破例|经理 破例 让 他 提前 下班 。|Quản lý phá lệ cho anh ấy tan làm sớm.
+候选|这次 选举 有 三 位 候选 人 。|Cuộc bầu cử lần này có ba ứng cử viên.
+连同|请 把 发票 连同 合同 一起 寄 给 我们 。|Hãy gửi hóa đơn kèm hợp đồng cho chúng tôi.
+干劲|年轻 人 工作 很 有 干劲 。|Người trẻ làm việc rất hăng hái.
+缠绕|电线 缠绕 在 一起 ， 很 危险 。|Dây điện quấn vào nhau, rất nguy hiểm.
+更正|报告 里 的 数据 有 错 ， 请 更正 。|Số liệu trong báo cáo có lỗi, xin đính chính.
+独裁|人民 反对 独裁 统治 。|Người dân phản đối sự cai trị độc tài.
+暧昧|他 的 态度 很 暧昧 ， 让 人 猜 不 透 。|Thái độ của anh ấy rất mập mờ, khiến người ta không đoán được.
+包庇|包庇 罪犯 也 是 犯罪 。|Bao che tội phạm cũng là phạm tội.
+条理|她 说话 很 有 条理 。|Cô ấy nói chuyện rất mạch lạc.
+心甘情愿|为了 孩子 ， 他 心甘情愿 吃苦 。|Vì con, anh ấy cam tâm tình nguyện chịu khổ.
+吝啬|他 很 有钱 ， 但是 非常 吝啬 。|Ông ta rất giàu nhưng vô cùng keo kiệt.
+茫茫|茫茫 大海 上 只有 一 条 小船 。|Trên biển cả mênh mông chỉ có một con thuyền nhỏ.
+摧残|战争 摧残 了 许多 人 的 生命 。|Chiến tranh đã tàn phá sinh mạng của nhiều người.
+牢骚|与其 发 牢骚 ， 不如 想 办法 解决 问题 。|Thà nghĩ cách giải quyết vấn đề còn hơn là than phiền.
+运算|这 台 计算机 的 运算 速度 非常 快 。|Tốc độ tính toán của chiếc máy tính này rất nhanh.
+攀登|他 的 梦想 是 攀登 世界 最高 峰 。|Ước mơ của anh ấy là leo lên đỉnh núi cao nhất thế giới.
+次序|请 按 次序 排队 上车 。|Xin xếp hàng lên xe theo thứ tự.
+节制|喝 酒 要 有 节制 。|Uống rượu phải có chừng mực.
+愚昧|教育 可以 使 人 摆脱 愚昧 。|Giáo dục có thể giúp con người thoát khỏi ngu muội.
+才干|她 是 一 个 很 有 才干 的 经理 。|Cô ấy là một quản lý rất có tài cán.
+屏障|这 片 森林 是 城市 的 天然 屏障 。|Cánh rừng này là bức bình phong tự nhiên của thành phố.
+乐谱|他 能 看懂 乐谱 ， 也 会 弹 吉他 。|Anh ấy đọc được bản nhạc và cũng biết chơi ghi-ta.
+迁徙|每年 秋天 ， 鸟 都 会 向 南方 迁徙 。|Mỗi mùa thu, chim đều di cư về phương nam.
+惊动|他 悄悄 地 离开 ， 没有 惊动 别人 。|Anh ấy lặng lẽ rời đi, không làm kinh động ai.
+深沉|他 的 声音 低 而 深沉 。|Giọng anh ấy trầm và sâu lắng.
+败坏|这 种 行为 败坏 了 公司 的 名声 。|Hành vi này làm bại hoại danh tiếng công ty.
+停滞|由于 缺 原料 ， 生产 完全 停滞 了 。|Do thiếu nguyên liệu, sản xuất hoàn toàn đình trệ.
+过问|这 件 事 由 厂长 亲自 过问 。|Việc này do đích thân giám đốc nhà máy hỏi tới.
+雌雄|这 种 鸟 很 难 分 出 雌雄 。|Loài chim này rất khó phân biệt trống mái.
+枯萎|忘 了 浇水 ， 花 都 枯萎 了 。|Quên tưới nước, hoa héo hết cả rồi.
+投掷|请 不要 向 动物 投掷 食物 。|Xin đừng ném thức ăn cho động vật.
+固体|冰 是 固体 ， 水 是 液体 。|Băng là chất rắn, nước là chất lỏng.
+舟|湖 面 上 漂 着 一 叶 小 舟 。|Trên mặt hồ trôi một con thuyền nhỏ.
+发呆|别 发呆 了 ， 快 干活 吧 。|Đừng ngẩn người ra nữa, mau làm việc đi.
+嘈杂|车间 里 很 嘈杂 ， 说话 要 大声 一点儿 。|Trong xưởng rất ồn, nói chuyện phải to lên một chút.
+压榨|老板 压榨 工人 ， 大家 都 很 不满 。|Ông chủ bóc lột công nhân, mọi người đều rất bất mãn.
+迸发|人群 中 迸发 出 一 阵 笑声 。|Trong đám đông bật lên một tràng cười.
+开明|他 的 父母 很 开明 ， 让 他 自己 选择 专业 。|Bố mẹ anh ấy rất cởi mở, để anh tự chọn chuyên ngành.
+英明|事实 证明 ， 这 个 决定 很 英明 。|Thực tế chứng minh quyết định này rất sáng suốt.
+抹杀|我们 不能 抹杀 他 的 功劳 。|Chúng ta không thể xóa bỏ công lao của anh ấy.
+总和|两 个 数 的 总和 是 一百 。|Tổng của hai số là một trăm.
+结算|工资 每 个 月 月底 结算 。|Lương được quyết toán vào cuối mỗi tháng.
+柴油|这 辆 卡车 用 的 是 柴油 。|Chiếc xe tải này dùng dầu diesel.
+岔|前面 有 一 个 岔 路口 ， 往 左 走 。|Phía trước có một ngã rẽ, đi về bên trái.
+虚荣|他 买 名牌 只是 因为 虚荣 。|Anh ta mua hàng hiệu chỉ vì hư vinh.
+惹祸|这 孩子 又 在 学校 惹祸 了 。|Đứa trẻ này lại gây họa ở trường rồi.
+唾弃|背叛 朋友 的 人 会 被 大家 唾弃 。|Người phản bội bạn bè sẽ bị mọi người khinh bỉ.
+堆积|仓库 里 堆积 了 很 多 旧 零件 。|Trong kho chất đống rất nhiều linh kiện cũ.
+斯文|他 戴 着 眼镜 ， 看 起来 很 斯文 。|Anh ấy đeo kính, trông rất nho nhã.
+生疏|好久 没 说 汉语 ， 有点儿 生疏 了 。|Lâu rồi không nói tiếng Trung, hơi ngượng rồi.
+眯|他 眯 着 眼睛 看 远处 的 牌子 。|Anh ấy nheo mắt nhìn tấm biển ở đằng xa.
+狠心|他 狠心 把 烟 戒 了 。|Anh ấy quyết tâm bỏ hẳn thuốc lá.
+攻克|工程师 们 终于 攻克 了 这 个 技术 难题 。|Các kỹ sư cuối cùng đã khắc phục được bài toán kỹ thuật này.
+崇敬|人们 十分 崇敬 这 位 英雄 。|Mọi người vô cùng kính trọng vị anh hùng này.
+媒介|报纸 和 电视 都 是 传播 信息 的 媒介 。|Báo và truyền hình đều là phương tiện truyền tin.
+港湾|几 条 渔船 停 在 港湾 里 。|Vài chiếc thuyền đánh cá đậu trong vịnh cảng.
+暂且|这 个 问题 暂且 不 谈 ， 先 看 下 一 个 。|Vấn đề này tạm thời chưa bàn, xem vấn đề tiếp theo trước.
+苦涩|没有 熟 的 柿子 味道 很 苦涩 。|Quả hồng chưa chín có vị rất đắng chát.
+霸道|他 说话 太 霸道 ， 不 让 别人 发表 意见 。|Anh ta nói năng quá ngang ngược, không để người khác nêu ý kiến.
+一丝不苟|他 工作 一丝不苟 ， 从来 没 出 过 错 。|Anh ấy làm việc tỉ mỉ từng li, chưa từng mắc lỗi.
+耸|她 耸 了 耸 肩 ， 表示 不 知道 。|Cô ấy nhún vai, tỏ ý không biết.
+有条不紊|大家 有条不紊 地 准备 着 会议 。|Mọi người chuẩn bị cuộc họp đâu ra đấy.
+迟缓|老人 的 动作 有些 迟缓 。|Động tác của cụ già hơi chậm chạp.
+俯视|站 在 楼顶 可以 俯视 全 城 。|Đứng trên nóc nhà có thể nhìn xuống toàn thành phố.
+周折|经过 许多 周折 ， 他 才 找到 这 份 工作 。|Qua nhiều trắc trở, anh ấy mới tìm được công việc này.
+杠杆|工人 利用 杠杆 把 石头 抬 了 起来 。|Công nhân dùng đòn bẩy nâng tảng đá lên.
+淡水|地球 上 的 淡水 资源 非常 有限 。|Tài nguyên nước ngọt trên Trái Đất rất có hạn.
+丛|院子 里 有 一 丛 竹子 。|Trong sân có một khóm trúc.
+盛情|感谢 你们 的 盛情 款待 。|Cảm ơn sự tiếp đãi thịnh tình của các bạn.
+冰雹|昨天 下 了 一 场{cháng} 冰雹 ， 很 多 车 被 砸 坏 了 。|Hôm qua có trận mưa đá, nhiều xe bị đập hỏng.
+肆无忌惮|他们 肆无忌惮 地 破坏 环境 。|Họ ngang nhiên phá hoại môi trường.
+请示|这么 重要 的 事 ， 得{děi} 先 请示 领导 。|Việc quan trọng thế này phải xin chỉ thị cấp trên trước.
+狼吞虎咽|他 饿 极 了 ， 狼吞虎咽 地 吃 起来 。|Anh ấy đói lắm, ăn ngấu nghiến.
+疙瘩|被 蚊子 咬 了 以后 ， 腿 上 起 了 一 个 疙瘩 。|Sau khi bị muỗi đốt, chân nổi một cục.
+草案|会议 讨论 了 新 合同 的 草案 。|Cuộc họp đã thảo luận bản dự thảo hợp đồng mới.
+以至|他 太 累 了 ， 以至 坐 着 就 睡着 了 。|Anh ấy mệt quá, đến nỗi ngồi mà ngủ thiếp đi.
+母语|我 的 母语 是 越南语 。|Tiếng mẹ đẻ của tôi là tiếng Việt.
+举足轻重|他 在 公司 里 有 举足轻重 的 地位 。|Anh ấy có vị trí rất quan trọng trong công ty.
+装卸|装卸 货物 时 要 注意 安全 。|Khi bốc dỡ hàng hóa phải chú ý an toàn.
+注释|这 本 书 的 注释 写 得 很 清楚 。|Chú thích của cuốn sách này viết rất rõ.
+姑且|你 姑且 试 一 试 ， 不行 再 换 。|Bạn cứ tạm thử xem, không được thì đổi.
+摘要|请 写 一 份 两百 字 的 摘要 。|Hãy viết một bản tóm tắt hai trăm chữ.
+变故|家里 发生 了 变故 ， 他 只好 回国 。|Gia đình xảy ra biến cố, anh ấy đành về nước.
+调和|他 想 调和 两 个 人 的 矛盾 。|Anh ấy muốn hòa giải mâu thuẫn của hai người.
+伶俐|这 个 小 姑娘 聪明 伶俐 。|Cô bé này thông minh lanh lợi.
+追悼|大家 参加 了 老 校长 的 追悼 会 。|Mọi người đã dự lễ truy điệu thầy hiệu trưởng cũ.
+寒暄|他们 寒暄 了 几 句 ， 就 开始 谈 生意 。|Họ hỏi han vài câu rồi bắt đầu bàn chuyện làm ăn.
+锦上添花|这 段 音乐 给 表演 锦上添花 。|Đoạn nhạc này khiến buổi diễn đã hay càng thêm hay.
+上进|他 是 一 个 很 上进 的 年轻 人 。|Cậu ấy là một người trẻ rất cầu tiến.
+播种|农民 在 春天 播种 ， 秋天 收获 。|Nông dân gieo hạt vào mùa xuân, thu hoạch vào mùa thu.
+胸怀|一 个 好 领导 应该 有 宽广 的 胸怀 。|Một lãnh đạo tốt nên có tấm lòng rộng mở.
+不屑一顾|他 对 别人 的 批评 不屑一顾 。|Anh ta chẳng thèm đoái hoài tới lời phê bình của người khác.
+赤道|赤道 附近 的 国家 一年 四季 都 很 热 。|Các nước gần xích đạo nóng quanh năm.
+无穷无尽|人 的 想象 力 是 无穷无尽 的 。|Trí tưởng tượng của con người là vô cùng vô tận.
+巴结|他 总是 巴结 领导 ， 同事 都 不 喜欢 他 。|Anh ta luôn nịnh bợ cấp trên, đồng nghiệp đều không thích.
+椭圆|这 张 桌子 是 椭圆 形 的 。|Chiếc bàn này hình bầu dục.
+盖章|合同 签 好 以后 还 要 盖章 。|Ký xong hợp đồng còn phải đóng dấu.
+颈椎|长 时间 看 手机 对 颈椎 不好 。|Xem điện thoại lâu không tốt cho đốt sống cổ.
+章程|公司 的 章程 里 写 得 很 清楚 。|Điều lệ công ty viết rất rõ.
+迎面|迎面 走 来 一 位 老 同学 。|Một người bạn học cũ đi tới từ phía trước mặt.
+不言而喻|健康 的 重要 性 是 不言而喻 的 。|Tầm quan trọng của sức khỏe là điều không nói cũng hiểu.
+敌视|两 个 邻居 互相 敌视 了 很 多 年 。|Hai người hàng xóm thù địch nhau nhiều năm.
+佳肴|桌子 上 摆 满 了 美酒 佳肴 。|Trên bàn bày đầy rượu ngon và món ngon.
+成心|对不起 ， 我 不是 成心 的 。|Xin lỗi, tôi không cố ý.
+亏待|你 好好 干 ， 公司 不会 亏待 你 的 。|Bạn cứ làm tốt, công ty sẽ không bạc đãi bạn đâu.
+呼啸|北风 呼啸 ， 天气 越来越 冷 。|Gió bắc rít gào, trời ngày càng lạnh.
+周转|公司 最近 资金 周转 有点儿 困难 。|Gần đây công ty hơi khó xoay vòng vốn.
+家常|我 最 喜欢 妈妈 做 的 家常 菜 。|Tôi thích nhất là món ăn thường ngày mẹ nấu.
+蔚蓝|飞机 在 蔚蓝 的 天空 中 飞行 。|Máy bay bay trên bầu trời xanh thẳm.
+纵横|城市 里 道路 纵横 ， 第一 次 来 很 容易 迷路 。|Đường sá trong thành phố dọc ngang, lần đầu đến rất dễ lạc.
+夹杂|他 的 汉语 里 夹杂 着 一些 越南语 。|Tiếng Trung của anh ấy xen lẫn vài từ tiếng Việt.
+壮烈|他 在 战斗 中 壮烈 牺牲 。|Ông ấy đã hy sinh oanh liệt trong chiến đấu.
+威望|老 村长 在 村 里 很 有 威望 。|Cụ trưởng làng rất có uy tín trong làng.
+哺乳|鲸鱼 是 哺乳 动物 ， 不是 鱼 。|Cá voi là động vật có vú, không phải cá.
+恭敬|他 恭敬 地 给 老师 倒 了 一 杯 茶 。|Anh ấy cung kính rót cho thầy một tách trà.
+畔|他们 在 湖 畔 散步 。|Họ đi dạo bên bờ hồ.
+污蔑|你 没有 证据 ， 不要 污蔑 别人 。|Bạn không có bằng chứng, đừng bôi nhọ người khác.
+棍棒|警察 在 车 里 发现 了 几 根 棍棒 。|Cảnh sát phát hiện mấy cây gậy trong xe.
+起哄|他 在 台 上 唱歌 ， 同学 们 在 下面 起哄 。|Cậu ấy hát trên sân khấu, các bạn bên dưới hò reo trêu chọc.
+操练|士兵 们 每天 早上 都 要 操练 。|Các binh sĩ sáng nào cũng phải thao luyện.
+梢|一 只{zhī} 小鸟 停 在 树 梢 上 。|Một chú chim nhỏ đậu trên ngọn cây.
+多元化|现代 社会 的 文化 越来越 多元化 。|Văn hóa của xã hội hiện đại ngày càng đa dạng.
+固有|每 个 民族 都 有 自己 固有 的 传统 。|Mỗi dân tộc đều có truyền thống vốn có của mình.
+严寒|工人 们 冒 着 严寒 修 路 。|Công nhân bất chấp giá rét để sửa đường.
+逆行|骑 车 逆行 很 危险 。|Đi xe ngược chiều rất nguy hiểm.
+贬义|这 个 词 带 有 贬义 ， 不要 随便 用 。|Từ này mang nghĩa xấu, đừng dùng tùy tiện.
+挑拨|他 故意 挑拨 我们 的 关系 。|Anh ta cố tình chia rẽ quan hệ của chúng tôi.
+斟酌|合同 的 每 句 话 都 要 仔细 斟酌 。|Từng câu trong hợp đồng đều phải cân nhắc kỹ.
+次品|这 批 货 里 有 三 件 次品 。|Trong lô hàng này có ba sản phẩm lỗi.
+涂抹|在 零件 表面 涂抹 一 层 油 可以 防 锈 。|Bôi một lớp dầu lên bề mặt linh kiện có thể chống gỉ.
+自满|取得 一点儿 成绩 不能 自满 。|Đạt được chút thành tích không được tự mãn.
+法人|他 是 这 家 公司 的 法人 代表 。|Ông ấy là đại diện pháp nhân của công ty này.
+合算|一次 买 十 个 比较 合算 。|Mua một lần mười cái thì lợi hơn.
+陡峭|这 座 山 很 陡峭 ， 爬 上去 不 容易 。|Ngọn núi này rất dốc, leo lên không dễ.
+谢绝|车间 重地 ， 谢绝 参观 。|Khu vực xưởng quan trọng, miễn tham quan.
+舰艇|港口 停 着 几 艘 舰艇 。|Ở cảng có vài tàu chiến đang đậu.
+遮挡|大树 遮挡 住 了 阳光 。|Cây to che khuất ánh nắng.
+衣裳|天 冷 了 ， 多 穿 点 衣裳 。|Trời lạnh rồi, mặc thêm quần áo vào.
+剪彩|新 工厂 今天 举行 剪彩 仪式 。|Hôm nay nhà máy mới tổ chức lễ cắt băng khánh thành.
+荤|我 今天 吃 素 ， 不 吃 荤 。|Hôm nay tôi ăn chay, không ăn mặn.
+花蕾|春天 到 了 ， 树 上 长{zhǎng} 满 了 花蕾 。|Xuân đến rồi, trên cây mọc đầy nụ hoa.
+空前绝后|这 场{chǎng} 演出 的 规模 可以 说 是 空前绝后 。|Quy mô buổi diễn này có thể nói là xưa nay chưa từng có.
+兴隆|祝 你们 生意 兴隆 ！|Chúc các bạn buôn bán phát đạt!
+再接再厉|这次 做 得 不错 ， 希望 大家 再接再厉 。|Lần này làm tốt lắm, mong mọi người tiếp tục cố gắng.
+吞吞吐吐|有 话 就 直说 ， 别 吞吞吐吐 的 。|Có gì cứ nói thẳng, đừng ấp a ấp úng.
+热泪盈眶|听到 这 个 消息 ， 他 激动 得 热泪盈眶 。|Nghe tin này, anh ấy xúc động rưng rưng nước mắt.
+短促|门外 传来{chuán lái} 几 声 短促 的 敲 门 声 。|Ngoài cửa vang lên mấy tiếng gõ ngắn và gấp.
+屡次|他 屡次 迟到 ， 被 领导 批评 了 。|Anh ấy nhiều lần đi muộn nên bị cấp trên phê bình.
+称心如意|她 终于 找到 了 称心如意 的 工作 。|Cuối cùng cô ấy cũng tìm được công việc vừa ý.
+调剂|工作 太 累 了 ， 听听 音乐 调剂 一下 。|Làm việc mệt quá, nghe chút nhạc cho thư giãn.
+扩充|学校 打算 扩充 图书馆 。|Nhà trường dự định mở rộng thư viện.
+声势|这次 宣传 活动 声势 很 大 。|Chiến dịch tuyên truyền lần này thanh thế rất lớn.
+宁肯|我 宁肯 走路 ， 也 不 坐 他 的 车 。|Tôi thà đi bộ còn hơn ngồi xe của anh ta.
+聋哑|她 在 一 所 聋哑 学校 当 老师 。|Cô ấy làm giáo viên ở một trường dành cho người câm điếc.
+天伦之乐|退休 以后 ， 他 在 家 享受 天伦之乐 。|Sau khi nghỉ hưu, ông ở nhà hưởng niềm vui sum họp gia đình.
+珍稀|大熊猫 是 珍稀 动物 。|Gấu trúc lớn là động vật quý hiếm.
+急功近利|学 语言 不能 急功近利 ， 要 慢慢 积累 。|Học ngôn ngữ không thể nóng vội cầu lợi trước mắt, phải tích lũy dần.
+作息|良好 的 作息 习惯 对 健康 很 重要 。|Thói quen làm việc nghỉ ngơi điều độ rất quan trọng với sức khỏe.
+服气|他 输 了 ， 但是 心里 不 服气 。|Anh ấy thua nhưng trong lòng không phục.
+盆地|四川 盆地 夏天 又 热 又 湿 。|Bồn địa Tứ Xuyên mùa hè vừa nóng vừa ẩm.
+贫乏|这 篇 文章 内容 贫乏 ， 没有 意思 。|Bài viết này nội dung nghèo nàn, không có gì thú vị.
+闭塞|那 个 山村 交通 闭塞 ， 很少 有 人 去 。|Ngôi làng miền núi đó giao thông cách trở, ít người đến.
+矿产|这 个 地区 的 矿产 资源 很 丰富 。|Khu vực này có tài nguyên khoáng sản phong phú.
+亭子|我们 在 公园 的 亭子 里 休息 了 一会儿 。|Chúng tôi nghỉ một lát trong cái đình ở công viên.
+支流|这 条 河 是 长江 的 支流 。|Con sông này là nhánh của sông Trường Giang.
+物美价廉|这 家 店 的 东西 物美价廉 。|Đồ của cửa hàng này vừa tốt vừa rẻ.
+刹那|流星 在 一 刹那 就 消失 了 。|Sao băng biến mất trong chớp mắt.
+见多识广|他 去 过 很 多 国家 ， 见多识广 。|Anh ấy đã đi nhiều nước, hiểu biết rộng.
+稿件|编辑 每天 要 看 很 多 稿件 。|Biên tập viên mỗi ngày phải đọc nhiều bản thảo.
+兴致勃勃|孩子们 兴致勃勃 地 听 爷爷 讲 故事 。|Bọn trẻ hào hứng nghe ông kể chuyện.
+砍伐|政府 禁止 随意 砍伐 树木 。|Chính phủ cấm chặt cây bừa bãi.
+霞|傍晚 ， 天边 出现 了 美丽 的 晚 霞 。|Chiều tối, nơi chân trời hiện ra ráng chiều tuyệt đẹp.
+挺拔|路边 的 松树 高大 挺拔 。|Hàng thông ven đường cao to thẳng tắp.
+贤惠|他 的 妻子 既 聪明 又 贤惠 。|Vợ anh ấy vừa thông minh vừa hiền thục.
+刻不容缓|保护 环境 已经 刻不容缓 。|Bảo vệ môi trường đã là việc không thể chậm trễ.
+布告|墙 上 贴 着 一 张 布告 。|Trên tường dán một tờ bố cáo.
+出神|她 看 着 照片 ， 看 得 出神 了 。|Cô ấy nhìn bức ảnh đến ngẩn người.
+优胜劣汰|市场 竞争 的 规律 就 是 优胜劣汰 。|Quy luật cạnh tranh thị trường chính là mạnh được yếu thua.
+须知|请 先 阅读 参观 须知 。|Xin đọc trước những điều cần biết khi tham quan.
+凹凸|这 条 路 凹凸 不平 ， 开车 要 小心 。|Con đường này lồi lõm, lái xe phải cẩn thận.
+正月|正月 初一 是 中国 的 春节 。|Mồng một tháng Giêng là Tết Nguyên đán của Trung Quốc.
+乡镇|他 在 一 家 乡镇 企业 工作 。|Anh ấy làm ở một doanh nghiệp xã, thị trấn.
+历代|博物馆 里 有 中国 历代 的 瓷器 。|Trong bảo tàng có đồ sứ các triều đại Trung Quốc.
+斩钉截铁|他 斩钉截铁 地 说 ： “ 不行 ！ ”|Anh ấy nói dứt khoát: "Không được!"
+气功|很 多 老人 在 公园 里 练 气功 。|Nhiều người già tập khí công trong công viên.
+正气|他 是 一 个 有 正气 的 人 ， 从不 说谎 。|Ông ấy là người chính trực, không bao giờ nói dối.
+辩证|我们 要 辩证 地 看 问题 。|Chúng ta phải nhìn vấn đề một cách biện chứng.
+锲而不舍|只要 锲而不舍 ， 就 一定 能 学好 汉语 。|Chỉ cần kiên trì không bỏ cuộc thì nhất định học giỏi tiếng Trung.
+难能可贵|他 帮助 别人 从不 要求 回报 ， 真 是 难能可贵 。|Anh ấy giúp người chưa bao giờ đòi báo đáp, thật đáng quý.
+序言|作者 在 序言 里 介绍 了 写 这 本 书 的 原因 。|Trong lời nói đầu, tác giả giới thiệu lý do viết cuốn sách này.
+外向|她 性格 外向 ， 喜欢 交 朋友 。|Cô ấy tính hướng ngoại, thích kết bạn.
+豪迈|他 唱 起 歌 来 声音 豪迈 。|Anh ấy cất tiếng hát đầy hào sảng.
+查获|海关 查获 了 一 批 假 货 。|Hải quan đã thu giữ một lô hàng giả.
+省会|广州 是 广东省 的 省会 。|Quảng Châu là tỉnh lỵ của tỉnh Quảng Đông.
+体裁|诗歌 和 小说 是 不同 的 文学 体裁 。|Thơ và tiểu thuyết là những thể loại văn học khác nhau.
+任重道远|环境 保护 任重道远 。|Bảo vệ môi trường là nhiệm vụ nặng nề mà đường còn dài.
+尚且|大人 尚且 搬 不 动 ， 何况 孩子 呢 ？|Người lớn còn bê không nổi, huống chi trẻ con?
+风土人情|旅行 可以 了解 各地 的 风土人情 。|Du lịch giúp hiểu phong tục tập quán các nơi.
+礼尚往来|礼尚往来 ， 下次 我 请 你 吃饭 。|Có đi có lại, lần sau tôi mời bạn ăn cơm.
+苦尽甘来|他 努力 了 十 年 ， 终于 苦尽甘来 。|Anh ấy nỗ lực mười năm, cuối cùng cũng khổ tận cam lai.
+悬崖峭壁|山路 两边 都 是 悬崖峭壁 。|Hai bên đường núi đều là vách đá cheo leo.
+压岁钱|过年 时 ， 孩子们 最 高兴 的 是 收 压岁钱 。|Ngày Tết, điều trẻ con vui nhất là nhận tiền mừng tuổi.
+籍贯|请 在 表格 上 填写 姓名 和 籍贯 。|Hãy điền họ tên và quê quán vào mẫu đơn.
+稻谷|秋天 ， 农民 忙 着 收 稻谷 。|Mùa thu, nông dân bận gặt lúa.
+连年|这 家 工厂 的 产量 连年 增长 。|Sản lượng của nhà máy này tăng liên tục nhiều năm.
+南辕北辙|你 的 做法 和 目标 南辕北辙 。|Cách làm của bạn trái ngược hoàn toàn với mục tiêu.
+乌黑|她 有 一 头 乌黑 的 长发{cháng fà} 。|Cô ấy có mái tóc dài đen nhánh.
+季军|我们 班 在 比赛 中 得{dé} 了{le} 季军 。|Lớp chúng tôi giành giải ba trong cuộc thi.
+知足常乐|他 相信 知足常乐 ， 从不 跟 别人 比 。|Anh ấy tin rằng biết đủ là vui, không bao giờ so với người khác.
+各抒己见|会 上 大家 各抒己见 ， 气氛 很 热烈 。|Trong cuộc họp mọi người đều nêu ý kiến của mình, không khí rất sôi nổi.
+畜牧|这 里 的 人 主要 靠 畜牧 生活 。|Người dân ở đây chủ yếu sống nhờ chăn nuôi.
+勉励|老师 勉励 我们 继续 努力 。|Thầy giáo động viên chúng tôi tiếp tục cố gắng.
+生肖|中国 有 十二 生肖 ， 我 属{shǔ} 龙 。|Trung Quốc có mười hai con giáp, tôi tuổi Rồng.
+侃侃而谈|说 起 历史 ， 他 总是 侃侃而谈 。|Hễ nói tới lịch sử là anh ấy lại nói chuyện say sưa, lưu loát.
+博大精深|中国 文化 博大精深 。|Văn hóa Trung Quốc rộng lớn và sâu sắc.
+炊烟|傍晚 ， 村子 里 升起 了 炊烟 。|Chiều tối, trong làng bốc lên làn khói bếp.
+递增|公司 的 利润 每年 递增 百分之 五 。|Lợi nhuận của công ty tăng dần năm phần trăm mỗi năm.
+勤俭|父母 教 我们 要 勤俭 生活 。|Cha mẹ dạy chúng tôi sống cần kiệm.
+经纬|地图 上 的 经纬 线 可以 帮助 我们 确定 位置 。|Đường kinh vĩ trên bản đồ giúp chúng ta xác định vị trí.
+恳切|他 恳切 地 请求 我们 帮忙 。|Anh ấy khẩn thiết xin chúng tôi giúp đỡ.
+温带|中国 大部分 地区 在 温带 。|Phần lớn lãnh thổ Trung Quốc nằm ở vùng ôn đới.
+喜闻乐见|这 是 老百姓 喜闻乐见 的 节目 。|Đây là chương trình được người dân ưa thích.
+深情厚谊|我 永远 不会 忘记 你们 的 深情厚谊 。|Tôi sẽ không bao giờ quên tình cảm sâu nặng của các bạn.
+将就|房间 有点儿 小 ， 你 先 将就 一下 吧 。|Phòng hơi nhỏ, bạn chịu khó tạm nhé.
+饱经沧桑|老人 饱经沧桑 的 脸上 露出 了 笑容 。|Trên gương mặt từng trải bể dâu của cụ già nở nụ cười.
+飞禽走兽|森林 里 有 各 种 飞禽走兽 。|Trong rừng có đủ loại chim muông thú vật.
+武侠|他 从小 就 爱 看 武侠 小说 。|Từ nhỏ anh ấy đã mê tiểu thuyết võ hiệp.
+丢三落四|他 总是 丢三落四 ， 今天 又 忘 了 带 钥匙 。|Anh ấy lúc nào cũng quên trước quên sau, hôm nay lại quên mang chìa khóa.
+啰唆|你 别 啰唆 了 ， 快 说 重点 。|Bạn đừng dài dòng nữa, mau nói trọng điểm đi.
+墨水儿|钢笔 没有 墨水儿 了 。|Bút máy hết mực rồi.
+拔苗助长|教 孩子 要 有 耐心 ， 不能 拔苗助长 。|Dạy trẻ phải kiên nhẫn, không thể nóng vội đốt cháy giai đoạn.
+涮火锅|天气 冷 ， 我们 去 涮火锅 吧 。|Trời lạnh, chúng ta đi ăn lẩu đi.
+烟花爆竹|城市 里 禁止 放 烟花爆竹 。|Trong thành phố cấm đốt pháo hoa, pháo nổ.
+纽扣儿|衬衫 上 掉 了 一 个 纽扣儿 。|Áo sơ mi bị rơi mất một chiếc cúc.
+统筹兼顾|安排 生产 时 要 统筹兼顾 质量 和 速度 。|Khi sắp xếp sản xuất phải tính toán cân đối cả chất lượng lẫn tốc độ.
