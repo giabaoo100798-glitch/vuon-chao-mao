@@ -18,3 +18,4 @@ app/ios/DerivedData/
 *.keystore
 *.jks
 app/android/keystore.properties
+app/public/audio/c/*.tmp.mp3
