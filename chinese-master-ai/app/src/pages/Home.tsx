@@ -1,5 +1,5 @@
 import { streak, type StudyEvent } from '@cma/core'
-import { ArrowRight, Factory, Flame, Languages, Mic, PenLine, Search } from 'lucide-react'
+import { ArrowRight, AudioLines, Factory, Flame, Languages, Mic, PenLine, Search } from 'lucide-react'
 import { Link } from 'react-router'
 import { getIndex } from '../lib/content.ts'
 import { useSession } from '../lib/api.ts'
@@ -44,6 +44,8 @@ export function Home() {
       ) : (
         <section className="card stack"><h2>Bạn đã xong các bài {here.name}</h2><p className="muted">Học nốt các gói từ vựng, hoặc chuyển sang cấp tiếp theo.</p><div className="row wrap"><Link className="btn soft sm" to={`/hoc/${here.id}`}>Gói từ vựng</Link>{after && <Link className="btn sm" to={`/hoc/${after}`}>Cấp tiếp theo</Link>}</div></section>
       )}
+
+      <Link to="/phong" className="card row"><AudioLines size={30} color="var(--red)" aria-hidden="true" /><div className="grow"><h2>Phòng nói chuyện</h2><p className="muted small">Bấm micro và nói tiếng Trung, AI đáp lại bằng giọng nói</p></div></Link>
 
       <h2>Luyện kỹ năng</h2>
       <nav className="tiles" aria-label="Luyện kỹ năng">

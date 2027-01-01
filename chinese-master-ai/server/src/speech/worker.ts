@@ -13,13 +13,32 @@ function makeAsr() {
     featConfig: { sampleRate: 16000, featureDim: 80 },
     modelConfig: { zipformer2Ctc: { model: `${dir}/asr/model.int8.onnx` }, tokens: `${dir}/asr/tokens.txt`, numThreads: threads },
   })
-  return ({ samples, rate }: { samples: Float32Array; rate: number }) => {
+  // Luồng đang nói dở, theo khoá; tự bỏ khi quá 30 giây âm thanh, 20 giây không dùng hoặc quá nhiều.
+  const open = new Map<string, { st: any; seconds: number; used: number }>()
+  return ({ samples, rate, live }: { samples: Float32Array; rate: number; live?: string }) => {
+    if (live) {
+      const now = Date.now()
+      for (const [k, v] of open) if (now - v.used > 20_000) open.delete(k)
+      let o = open.get(live)
+      if (!o) {
+        if (open.size >= 40) open.delete(open.keys().next().value!)
+        open.set(live, (o = { st: rec.createStream(), seconds: 0, used: now }))
+      }
+      o.used = now
+      o.seconds += samples.length / rate
+      if (o.seconds <= 32) o.st.acceptWaveform({ sampleRate: rate, samples })
+      while (rec.isReady(o.st)) rec.decode(o.st)
+      return read(o.st)
+    }
     const st = rec.createStream()
     st.acceptWaveform({ sampleRate: rate, samples })
     // Mô hình streaming cần một đoạn im lặng cuối để phát hết chữ.
     st.acceptWaveform({ sampleRate: rate, samples: new Float32Array(Math.floor(rate * 0.8)) })
     st.inputFinished()
     while (rec.isReady(st)) rec.decode(st)
+    return read(st)
+  }
+  function read(st: any) {
     const r = rec.getResult(st) as { tokens: string[]; timestamps: number[] }
     // Chữ hiếm được phát dưới dạng 3 byte UTF-8 rời – ghép lại.
     const chars: string[] = []

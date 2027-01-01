@@ -113,28 +113,33 @@ export const SaySyllable = ({ s }: { s: string }) => (
 export const wordSound = (w: Word): Utterance => ({ text: w.h, pinyin: w.p, a: w.a })
 export const sentenceSound = (s: Sentence): Utterance => ({ text: plain(s), pinyin: s.p.filter(Boolean).join(' ') })
 
-/** Câu tiếng Trung: chạm vào từ để tra nghĩa. */
-export function SentenceView({ s, hit, hidePinyin, hideVi, actions }: { s: Sentence; hit?: string; hidePinyin?: boolean; hideVi?: boolean; actions?: ReactNode }) {
+/** Chữ Hán có pinyin phía trên; chạm vào từ để tra nghĩa. */
+export function SentenceText({ s, hit, hidePinyin }: { s: Pick<Sentence, 'w' | 'p'>; hit?: string | undefined; hidePinyin?: boolean | undefined }) {
   const { pinyin } = useSettings()
   const [word, setWord] = useState<string | null>(null)
-  const py = pinyin && !hidePinyin
+  const py = pinyin && !hidePinyin && s.p.some(Boolean)
+  return <>
+    <div className="sent" lang={s.p.some(Boolean) ? 'zh-CN' : undefined}>
+      {s.w.map((w, i) => {
+        // Dấu câu đi liền với từ trước để không rơi xuống đầu dòng.
+        if (i > 0 && isPunct(w)) return null
+        let tail = ''
+        for (let k = i + 1; k < s.w.length && isPunct(s.w[k]!); k++) tail += s.w[k]!
+        const inner = <>{py && <span className="py">{s.p[i] ? <Pinyin p={s.p[i]!} /> : ' '}</span>}<span className={`zh${w === hit ? ' hit' : ''}`}>{w}</span></>
+        return <span key={i} className="bit">{s.p[i] && !isPunct(w) ? <button type="button" onClick={() => setWord(w)}>{inner}</button> : <span>{inner}</span>}{tail && <span className="zh">{tail}</span>}</span>
+      })}
+    </div>
+    <WordSheet h={word} onClose={() => setWord(null)} />
+  </>
+}
+export function SentenceView({ s, hit, hidePinyin, hideVi, actions }: { s: Sentence; hit?: string; hidePinyin?: boolean; hideVi?: boolean; actions?: ReactNode }) {
   return (
     <div className="row" style={{ alignItems: 'flex-start' }}>
       <div className="grow stack tight">
-        <div className="sent" lang="zh-CN">
-          {s.w.map((w, i) => {
-            // Dấu câu đi liền với từ trước để không rơi xuống đầu dòng.
-            if (i > 0 && isPunct(w)) return null
-            let tail = ''
-            for (let k = i + 1; k < s.w.length && isPunct(s.w[k]!); k++) tail += s.w[k]!
-            const inner = <>{py && <span className="py">{s.p[i] ? <Pinyin p={s.p[i]!} /> : ' '}</span>}<span className={`zh${w === hit ? ' hit' : ''}`}>{w}</span></>
-            return <span key={i} className="bit">{s.p[i] && !isPunct(w) ? <button type="button" onClick={() => setWord(w)}>{inner}</button> : <span>{inner}</span>}{tail && <span className="zh">{tail}</span>}</span>
-          })}
-        </div>
+        <SentenceText s={s} hit={hit} hidePinyin={hidePinyin} />
         {!hideVi && <p className="muted">{s.vi}</p>}
       </div>
       <div className="row" style={{ gap: 6 }}><Say u={sentenceSound(s)} />{actions}</div>
-      <WordSheet h={word} onClose={() => setWord(null)} />
     </div>
   )
 }

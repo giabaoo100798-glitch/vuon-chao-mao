@@ -21,6 +21,8 @@ const Radicals = lazy(() => import('./pages/Write.tsx').then((m) => ({ default: 
 const Speak = lazy(() => import('./pages/Speak.tsx').then((m) => ({ default: m.Speak })))
 const Tutor = lazy(() => import('./pages/Tutor.tsx').then((m) => ({ default: m.Tutor })))
 const Chat = lazy(() => import('./pages/Tutor.tsx').then((m) => ({ default: m.Chat })))
+const Lobby = lazy(() => import('./pages/Room.tsx').then((m) => ({ default: m.Lobby })))
+const Room = lazy(() => import('./pages/Room.tsx').then((m) => ({ default: m.Room })))
 const Translate = lazy(() => import('./pages/Translate.tsx').then((m) => ({ default: m.Translate })))
 const Progress = lazy(() => import('./pages/Progress.tsx').then((m) => ({ default: m.Progress })))
 const Me = lazy(() => import('./pages/Me.tsx').then((m) => ({ default: m.Me })))
@@ -43,7 +45,7 @@ const TABS = [
   ['/', 'Hôm nay', HomeIcon], ['/hoc', 'Lộ trình', BookOpen], ['/on-tap', 'Ôn tập', Layers], ['/gia-su', 'Gia sư AI', Bot], ['/toi', 'Tôi', UserRound],
 ] as const
 /** Màn hình tập trung: ẩn thanh điều hướng. */
-const BARE = /^\/(bai|goi|kiem-tra|on-tap\/the|gia-su\/.+|dang-nhap)/
+const BARE = /^\/(bai|goi|kiem-tra|on-tap\/the|gia-su\/.+|phong\/.+|dang-nhap)/
 
 export function App() {
   const { pathname } = useLocation()
@@ -74,6 +76,8 @@ export function App() {
               <Route path="/noi" element={<Speak />} />
               <Route path="/gia-su" element={<Tutor />} />
               <Route path="/gia-su/:id" element={<Chat />} />
+              <Route path="/phong" element={<Lobby />} />
+              <Route path="/phong/:id" element={<Room />} />
               <Route path="/dich" element={<Translate />} />
               <Route path="/tien-do" element={<Progress />} />
               <Route path="/toi" element={<Me />} />

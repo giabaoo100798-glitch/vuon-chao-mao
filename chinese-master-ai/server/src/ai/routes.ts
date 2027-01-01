@@ -1,9 +1,12 @@
 import type { FastifyInstance, preHandlerAsyncHookHandler } from 'fastify'
 import { z } from 'zod'
+import { PERSONAS, type Persona } from '@cma/core'
 import { explainAiError, type ChatEvent, type Tutor } from './tutor.ts'
 import { MODES, type Mode } from './prompts.ts'
 
 const Level = z.enum(['goc', 'hsk1', 'hsk2', 'hsk3', 'hsk4', 'hsk5', 'hsk6', 'xuong'])
+
+const CHAT_MODES = [...(Object.keys(MODES) as Mode[]), ...(Object.keys(PERSONAS) as Persona[]).map((p) => `phong:${p}` as const)] as const
 
 const Translation = z.object({
   translation: z.string().describe('Bản dịch tự nhiên'),
@@ -36,8 +39,8 @@ export function aiRoutes(app: FastifyInstance, tutor: Tutor, requireUser: preHan
 
   app.post('/api/ai/chat', opts, async (req, reply) => {
     const b = z.object({
-      chatId: z.uuid().optional(), mode: z.enum(Object.keys(MODES) as [Mode, ...Mode[]]), level: Level,
-      scenario: z.string().trim().max(300).default(''), text: z.string().trim().min(1).max(2000),
+      chatId: z.uuid().optional(), mode: z.enum(CHAT_MODES), level: Level,
+      scenario: z.string().trim().max(300).default(''), text: z.string().trim().max(2000),
     }).parse(req.body)
     const ac = new AbortController()
     let open = false

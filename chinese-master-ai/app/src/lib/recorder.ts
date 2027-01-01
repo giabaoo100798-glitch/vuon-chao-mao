@@ -24,6 +24,7 @@ export class Recorder {
   private ended = false
   onLevel: (v: number) => void = () => {}
   onSilence: () => void = () => {}
+  onAudio: (x: Float32Array, rate: number) => void = () => {}
   private max: number
   constructor(maxSeconds = 20) { this.max = maxSeconds }
 
@@ -48,6 +49,7 @@ export class Recorder {
   private push(x: Float32Array): void {
     if (this.ended) return
     this.chunks.push(x)
+    this.onAudio(x, this.ctx!.sampleRate)
     this.n += x.length
     let s = 0
     for (const v of x) s += v * v

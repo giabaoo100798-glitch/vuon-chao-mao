@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 import { fakeClaude, type Fake } from './fake-claude.ts'
+import { decodeWav, encodeWav } from '../server/src/speech/wav.ts'
 import { hasModels, ROOT, testServer } from './helpers.ts'
 
 type S = Awaited<ReturnType<typeof testServer>>
@@ -130,6 +131,41 @@ describe('gia sư AI (Claude giả lập)', () => {
   })
 })
 
+describe('phòng nói chuyện (Claude giả lập)', () => {
+  let s: S
+  let f: Fake
+  let t: string
+  beforeAll(async () => { f = await fakeClaude(); s = await testServer({ claude: f.url }); t = await s.user() })
+  afterAll(async () => { await s.close(); await f.close() })
+  const talk = async (body: object) => ((await s.call('POST', '/api/ai/chat', { mode: 'phong:dong-da', level: 'hsk2', ...body }, t)).body as string).split('\n\n').filter(Boolean).map((l) => JSON.parse(l.slice(6)))
+  it('nhân vật mở lời, đáp kèm pinyin, sửa câu, gợi ý và lưu lỗi', async () => {
+    f.next = [{ text: '你学中文多久了？\nVI: Học tiếng Trung bao lâu rồi?\nGOI: 差不多一年了。 | Gần một năm rồi.\nGOI: 我刚开始学。 | Tôi mới bắt đầu.' }]
+    const a = await talk({ text: '', scenario: 'Vì sao học mãi chưa giỏi' })
+    expect(a.map((e) => e.type)).toEqual(['chat', 'say', 'turn', 'done'])
+    expect(a[2].s).toEqual({ w: ['你', '学', '中文', '多', '久', '了', '？'], p: ['nǐ', 'xué', 'zhōng wén', 'duō', 'jiǔ', 'le', ''], vi: 'Học tiếng Trung bao lâu rồi?' })
+    expect(a[2].hints.map((h: { vi: string }) => h.vi)).toEqual(['Gần một năm rồi.', 'Tôi mới bắt đầu.'])
+    f.next = [{ text: '一年？我还以为你昨天才开始学。\nVI: Một năm? Cô tưởng em mới học từ hôm qua.\nSUA: 我学了一年中文。 | Thời lượng đứng sau 了, trước tân ngữ | vị trí thời lượng\nGOI: 怎么，我的中文很差吗？ | Sao, tiếng Trung của em tệ lắm à?' }]
+    const b = await talk({ chatId: a[0].id, text: '我一年学了中文' })
+    expect(b.map((e) => e.type)).toEqual(['chat', 'heard', 'say', 'turn', 'done'])
+    expect(b[3].fix.s.w.join('')).toBe('我学了一年中文。')
+    const rec = (await s.call('POST', '/api/sync', { since: 0, records: [] }, t)).body.records
+    expect(rec.map((x: { id: string }) => x.id)).toEqual(['nguphap:vị trí thời lượng'])
+    const back = (await s.call('GET', `/api/ai/chats/${a[0].id}`, undefined, t)).body
+    expect(back.turns.map((x: { role: string }) => x.role)).toEqual(['assistant', 'user', 'assistant'])
+    expect(back.turns[1].fix.why).toMatch(/Thời lượng/); expect(back.title).toBe('Cô Chu đanh đá: Vì sao học mãi chưa giỏi')
+    // Giữ nguyên vai và lịch sử, không dùng công cụ để phản hồi nhanh.
+    const q = f.requests.at(-1)!
+    expect(JSON.stringify(q.messages)).toContain('周老师'); expect(q.tools).toBeUndefined(); expect(q.messages.slice(0, 2)).toEqual(f.requests[0]!.messages)
+  })
+  it('sai định dạng thì báo lỗi và không lưu; chế độ lạ và tin trống bị từ chối', async () => {
+    f.next = [{ text: 'Xin chào!' }]
+    expect((await talk({ text: '你好' })).at(-1)).toMatchObject({ type: 'error' })
+    expect((await s.call('GET', '/api/ai/chats', undefined, t)).body.chats).toHaveLength(1)
+    expect((await s.call('POST', '/api/ai/chat', { mode: 'phong:la', level: 'hsk1', text: 'a' }, t)).status).toBe(400)
+    expect((await s.call('POST', '/api/ai/chat', { mode: 'hoi-dap', level: 'hsk1', text: '' }, t)).status).toBe(400)
+  })
+})
+
 describe.skipIf(!hasModels)('giọng nói (mô hình thật)', () => {
   let s: S
   let t: string
@@ -148,6 +184,16 @@ describe.skipIf(!hasModels)('giọng nói (mô hình thật)', () => {
     const r = await s.app.inject({ url: `/api/speech/tts?${q}`, headers: { authorization: `Bearer ${t}` } })
     expect(r.statusCode).toBe(200); expect(r.rawPayload.length).toBeGreaterThan(5000)
   }, 60000)
+  it('chữ hiện dần khi gửi từng đoạn âm thanh, riêng cho từng người', async () => {
+    const all = decodeWav(wav('chabuduo.wav'))
+    const send = async (id: string, x: Float32Array) => (await s.app.inject({ method: 'POST', url: `/api/speech/live/${id}`, headers: { authorization: `Bearer ${t}`, 'content-type': 'audio/wav' }, payload: encodeWav(x, all.rate) })).json().text as string
+    const id = crypto.randomUUID()
+    const seen: string[] = []
+    for (let i = 0; i < all.samples.length; i += all.rate * 0.4) seen.push(await send(id, all.samples.slice(i, i + all.rate * 0.4)))
+    seen.push(await send(id, new Float32Array(all.rate)))
+    expect(seen.at(-1)).toBe('差不多一年了'); expect(seen.some((x) => x.length > 0 && x.length < 6)).toBe(true)
+    expect(await send(crypto.randomUUID(), new Float32Array(all.rate))).toBe('')
+  }, 30000)
   it('từ chối dữ liệu hỏng, quá ngắn, chưa đăng nhập', async () => {
     expect((await assess(Buffer.from('khong phai wav'), '好', 'hǎo')).statusCode).toBeLessThan(500)
     expect((await assess(wav('ma1.wav').subarray(0, 600), '妈', 'mā')).statusCode).toBe(422)

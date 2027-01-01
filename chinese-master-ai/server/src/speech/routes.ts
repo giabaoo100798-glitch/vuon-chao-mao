@@ -1,13 +1,13 @@
 import type { FastifyInstance, preHandlerAsyncHookHandler } from 'fastify'
 import { pinyin } from 'pinyin-pro'
 import { z } from 'zod'
-import { assess, parsePinyin, trackPitch } from '@cma/core'
+import { assess, parsePinyin, trackPitch, type Voice } from '@cma/core'
 import { HttpError } from '../errors.ts'
 import type { Speech, Transcript } from './service.ts'
 import { decodeWav } from './wav.ts'
 
 /** Giọng đọc: chỉ số người nói trong mô hình Kokoro v1.1-zh. */
-export const VOICES = { nu: 3, nam: 58 } as const
+export const VOICES: Record<Voice, number> = { nu: 3, nam: 58, nu2: 48, nam2: 68 }
 
 const MAX_SECONDS = 30
 const isHan = (c: string) => /\p{Script=Han}/u.test(c)
@@ -44,6 +44,16 @@ export function speechRoutes(app: FastifyInstance, speech: Speech, requireUser: 
     return { text: t.chars.join('') }
   })
 
+  /** Chữ hiện dần trong lúc nói: mỗi lần gửi đoạn âm thanh mới, nhận về toàn bộ chữ nghe được tới lúc đó. */
+  app.post('/api/speech/live/:id', { preHandler: requireUser, config: { rateLimit: { max: 400, timeWindow: '1 minute' } } }, async (req) => {
+    const { id } = z.object({ id: z.uuid() }).parse(req.params)
+    if (!Buffer.isBuffer(req.body)) throw new HttpError(415, 'Cần gửi âm thanh dạng audio/wav.')
+    const w = decodeWav(req.body)
+    if (w.samples.length > w.rate * 5) throw new HttpError(413, 'Đoạn âm thanh quá dài.')
+    const t = await speech.live(`${req.user.id}:${id}`, w.samples, w.rate)
+    return { text: t.chars.join('') }
+  })
+
   app.post('/api/speech/assess', opts, async (req) => {
     const q = z.object({ text: z.string().min(1).max(80), pinyin: z.string().min(1).max(600), register: z.coerce.number().min(-24).max(48).optional() }).parse(req.query)
     const w = audio(req.body)
@@ -54,7 +64,7 @@ export function speechRoutes(app: FastifyInstance, speech: Speech, requireUser: 
   })
 
   app.get('/api/speech/tts', opts, async (req, reply) => {
-    const q = z.object({ text: z.string().trim().min(1).max(300), voice: z.enum(['nu', 'nam']).default('nu'), slow: z.enum(['0', '1']).default('0') }).parse(req.query)
+    const q = z.object({ text: z.string().trim().min(1).max(300), voice: z.enum(['nu', 'nam', 'nu2', 'nam2']).default('nu'), slow: z.enum(['0', '1']).default('0') }).parse(req.query)
     const { data, mime } = await speech.speak(q.text, VOICES[q.voice], q.slow === '1' ? 0.72 : 0.95)
     return reply.type(mime).header('cache-control', 'private, max-age=31536000, immutable').send(data)
   })

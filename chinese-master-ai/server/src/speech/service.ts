@@ -65,6 +65,8 @@ export interface Speech {
   asr: boolean
   tts: boolean
   transcribe(samples: Float32Array, rate: number): Promise<Transcript>
+  /** Nhận dạng dần: nối thêm âm thanh vào luồng mang khoá này và trả về chữ nghe được tới giờ. */
+  live(key: string, samples: Float32Array, rate: number): Promise<Transcript>
   /** Trả về đường dẫn tệp âm thanh đã lưu đệm và kiểu MIME. */
   speak(text: string, voice: number, speed: number): Promise<{ data: Buffer; mime: string }>
   stop(): Promise<void>
@@ -86,7 +88,7 @@ function toAac(wav: Buffer): Promise<Buffer | null> {
 export function makeSpeech(c: Config): Speech {
   const asr = existsSync(join(c.modelDir, 'asr/model.int8.onnx'))
   const tts = existsSync(join(c.modelDir, 'tts/model.onnx'))
-  const asrLane = new Lane<{ samples: Float32Array; rate: number }, Transcript>('asr', c.modelDir, c.speechThreads)
+  const asrLane = new Lane<{ samples: Float32Array; rate: number; live?: string }, Transcript>('asr', c.modelDir, c.speechThreads)
   const ttsLane = new Lane<{ text: string; voice: number; speed: number }, { samples: Float32Array; rate: number }>('tts', c.modelDir, c.speechThreads)
   const cache = join(c.dataDir, 'tts-cache')
   const pending = new Map<string, Promise<{ data: Buffer; mime: string }>>()
@@ -108,6 +110,10 @@ export function makeSpeech(c: Config): Speech {
     async transcribe(samples, rate) {
       if (!asr) throw new HttpError(503, 'Máy chủ chưa cài mô hình nhận dạng giọng nói (npm run models).')
       return asrLane.run({ samples, rate })
+    },
+    async live(key, samples, rate) {
+      if (!asr) throw new HttpError(503, 'Máy chủ chưa cài mô hình nhận dạng giọng nói (npm run models).')
+      return asrLane.run({ samples, rate, live: key })
     },
     async speak(text, voice, speed) {
       if (!tts) throw new HttpError(503, 'Máy chủ chưa cài mô hình giọng đọc (npm run models).')

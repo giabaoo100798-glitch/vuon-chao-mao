@@ -1,4 +1,4 @@
-import { ArrowUp, Factory, GraduationCap, MessageCircle, MessagesSquare, PencilLine, Square, Trash2, Volume2, Wrench } from 'lucide-react'
+import { AudioLines, ArrowUp, Factory, GraduationCap, MessageCircle, MessagesSquare, PencilLine, Square, Trash2, Volume2, Wrench } from 'lucide-react'
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
 import { api, errorText, stream, useSession } from '../lib/api.ts'
@@ -26,7 +26,7 @@ const SCENES: Partial<Record<Mode, string[]>> = {
 }
 
 /** Lý do chưa dùng được gia sư, hoặc null nếu sẵn sàng. */
-function useBlocked() {
+export function useBlocked() {
   const { token, features, base } = useSession()
   if (!token) return { text: 'Gia sư AI cần tài khoản để nhớ trình độ và lỗi sai của bạn.', to: '/dang-nhap', label: 'Đăng nhập hoặc tạo tài khoản' }
   if (base === null || !features) return { text: 'Chưa kết nối được máy chủ. Các phần học khác vẫn dùng được khi không có mạng.', to: '/toi', label: 'Kiểm tra máy chủ' }
@@ -39,14 +39,15 @@ export function Tutor() {
   const nav = useNavigate()
   const [mode, setMode] = useState<Mode | null>(null)
   const [scene, setScene] = useState('')
-  const { data, error, retry } = useLoad(async () => (blocked ? [] : (await api<{ chats: Array<{ id: string; title: string; mode: Mode; updated: number }> }>('/api/ai/chats')).chats), [!!blocked])
+  const { data, error, retry } = useLoad(async () => (blocked ? [] : (await api<{ chats: Array<{ id: string; title: string; mode: string; updated: number }> }>('/api/ai/chats')).chats), [!!blocked])
   const open = (m: Mode, s: string) => nav(`/gia-su/moi?${new URLSearchParams({ che_do: m, ...(s ? { tinh_huong: s } : {}) })}`)
   return (
     <Page title="Gia sư AI">
       {blocked && <section className="card stack"><p>{blocked.text}</p><Link className="btn" to={blocked.to}>{blocked.label}</Link></section>}
+      <Link to="/phong" className="card row"><AudioLines size={30} color="var(--red)" aria-hidden="true" /><span className="grow"><b style={{ fontSize: '1.125rem' }}>Phòng nói chuyện</b><br /><span className="small muted">Nói tiếng Trung trực tiếp với 4 nhân vật, có cả cô giáo đanh đá</span></span></Link>
       <ul className="list">{(Object.keys(MODES) as Mode[]).map((m) => { const [t, d, Icon] = MODES[m]; return <li key={m} className="item" style={{ padding: 0 }}><button className="item" disabled={!!blocked} onClick={() => (SCENES[m] ? (setScene(''), setMode(m)) : open(m, ''))}><Icon size={23} /><span className="grow"><b>{t}</b><br /><span className="small muted">{d}</span></span></button></li> })}</ul>
       <div className="row wrap"><Link className="btn soft sm" to="/dich">Dịch hai chiều</Link><Link className="btn soft sm" to="/dich?muc=hoi-thoai">Tạo hội thoại mẫu</Link></div>
-      {!blocked && <><h2>Cuộc trò chuyện trước</h2>{!data ? <Loading error={error} retry={retry} /> : data.length ? <ul className="list">{data.map((c) => <li key={c.id} className="item"><Link className="grow" to={`/gia-su/${c.id}`}><b>{c.title}</b><br /><span className="small muted">{MODES[c.mode]?.[0]} · {new Date(c.updated).toLocaleDateString('vi')}</span></Link><button className="icon" aria-label={`Xoá ${c.title}`} onClick={() => { if (confirm('Xoá cuộc trò chuyện này?')) void api(`/api/ai/chats/${c.id}`, { method: 'DELETE' }).then(retry, (e) => toast(errorText(e))) }}><Trash2 size={18} /></button></li>)}</ul> : <p className="muted">Chưa có. Chọn một chế độ ở trên để bắt đầu.</p>}</>}
+      {!blocked && <><h2>Cuộc trò chuyện trước</h2>{!data ? <Loading error={error} retry={retry} /> : data.length ? <ul className="list">{data.map((c) => <li key={c.id} className="item"><Link className="grow" to={c.mode.startsWith('phong:') ? `/phong/${c.id}` : `/gia-su/${c.id}`}><b>{c.title}</b><br /><span className="small muted">{MODES[c.mode as Mode]?.[0] ?? 'Phòng nói chuyện'} · {new Date(c.updated).toLocaleDateString('vi')}</span></Link><button className="icon" aria-label={`Xoá ${c.title}`} onClick={() => { if (confirm('Xoá cuộc trò chuyện này?')) void api(`/api/ai/chats/${c.id}`, { method: 'DELETE' }).then(retry, (e) => toast(errorText(e))) }}><Trash2 size={18} /></button></li>)}</ul> : <p className="muted">Chưa có. Chọn một chế độ ở trên để bắt đầu.</p>}</>}
       <Sheet open={!!mode} onClose={() => setMode(null)} label={mode ? MODES[mode][0] : ''}>
         {mode && <div className="stack"><div className="chips">{SCENES[mode]!.map((s) => <button key={s} className="chip" style={{ whiteSpace: 'normal', textAlign: 'left' }} aria-pressed={scene === s} onClick={() => setScene(s)}>{s}</button>)}</div><label className="field"><span>Hoặc tự nhập</span><input value={scene} maxLength={200} onChange={(e) => setScene(e.target.value)} /></label><button className="btn full" disabled={!scene.trim()} onClick={() => open(mode, scene.trim())}>Bắt đầu</button></div>}
       </Sheet>
