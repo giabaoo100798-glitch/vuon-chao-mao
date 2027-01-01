@@ -2,9 +2,10 @@
  * Thu sẵn giọng đọc tự nhiên cho mọi câu trong nội dung, và cho từ chưa có bản ghi người thật,
  * để ứng dụng đọc được cả câu khi không có mạng. Mỗi câu được nhận dạng lại để chắc chắn không mất chữ.
  *
- *   npm run models && node scripts/make-clips.ts [--only goc,hsk1] [--jobs 4]
+ *   npm run models && node scripts/make-clips.ts [--only goc,hsk1] [--jobs 4] [--out thư-mục-tạm]
  *
  * Câu đã có tệp thì bỏ qua, nên chỉ cần chạy lại sau khi thêm bài.
+ * Có --out thì tệp mới nằm ở thư mục đó, thu xong mới chép vào app/public/audio/c.
  */
 import { fork, spawn } from 'node:child_process'
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync } from 'node:fs'
@@ -15,8 +16,9 @@ import { clipId, levenshtein, parsePinyin, resample } from '@cma/core'
 import { pinyin } from 'pinyin-pro'
 import { ROOT } from './lib/content.ts'
 
-const { values: arg } = parseArgs({ options: { only: { type: 'string' }, jobs: { type: 'string', default: '4' } } })
+const { values: arg } = parseArgs({ options: { only: { type: 'string' }, jobs: { type: 'string', default: '4' }, out: { type: 'string' } } })
 const OUT = `${ROOT}/app/public/audio/c`
+const NEW = arg.out ?? OUT
 const M = process.env.MODEL_DIR ?? `${ROOT}/models`
 interface Item { id: string; text: string; p: string }
 
@@ -50,15 +52,16 @@ function main(): void {
     for (const it of all.values()) if (!keep.has(it.id)) { keep.add(it.id); if (!only || only.includes(l)) sets.push(it) }
   }
   mkdirSync(OUT, { recursive: true })
+  mkdirSync(NEW, { recursive: true })
   for (const f of readdirSync(OUT)) if (f.endsWith('.tmp.mp3') || !keep.has(f.replace('.mp3', ''))) rmSync(join(OUT, f))
-  const todo = sets.filter((x) => !existsSync(join(OUT, `${x.id}.mp3`)))
+  const todo = sets.filter((x) => ![OUT, NEW].some((d) => existsSync(join(d, `${x.id}.mp3`))))
   console.log(`${sets.length} câu, còn ${todo.length} câu cần thu`)
   let i = 0
   let done = 0
   const bad: string[] = []
   const t0 = Date.now()
   for (let j = 0; j < Number(arg.jobs); j++) {
-    const c = fork(import.meta.filename, { stdio: ['ignore', 'inherit', 'inherit', 'ipc'] })
+    const c = fork(import.meta.filename, process.argv.slice(2), { stdio: ['ignore', 'inherit', 'inherit', 'ipc'] })
     c.on('message', (m: { ready?: boolean; text?: string; heard?: string; ok?: boolean }) => {
       if (!m.ready) {
         done++
@@ -103,7 +106,7 @@ function worker(): void {
         if (!best || miss < best.miss) best = { miss, samples: a.samples, rate: a.sampleRate, heard }
         if (miss === 0) break
       }
-      await save(join(OUT, `${it.id}.mp3`), best!.samples, best!.rate)
+      await save(join(NEW, `${it.id}.mp3`), best!.samples, best!.rate)
       process.send!({ text: it.text, heard: best!.heard, ok: best!.miss === 0 })
     })()
   })
