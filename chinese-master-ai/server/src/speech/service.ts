@@ -13,7 +13,8 @@ const MAX_QUEUE = 24
 class Lane<I, O> {
   private w: Worker | null = null
   private seq = 0
-  private waiting = new Map<number, { ok: (o: O) => void; no: (e: Error) => void }>()
+  private stopped = false
+  private waiting = new Map<number, { ok: (o: O) => void; no: (e: Error) => void; idle: Promise<unknown> }>()
   private readonly role: 'asr' | 'tts'
   private readonly dir: string
   private readonly threads: number
@@ -39,15 +40,24 @@ class Lane<I, O> {
     return w
   }
   run(input: I): Promise<O> {
+    if (this.stopped) throw new HttpError(503, 'Máy chủ đang khởi động lại. Vui lòng thử lại sau ít giây.')
     if (this.waiting.size >= MAX_QUEUE) throw new HttpError(503, 'Máy chủ giọng nói đang bận, thử lại sau vài giây.')
     this.w ??= this.start()
     const id = ++this.seq
-    return new Promise((ok, no) => {
-      this.waiting.set(id, { ok, no })
-      this.w!.postMessage({ id, input })
-    })
+    const { promise, resolve, reject } = Promise.withResolvers<O>()
+    this.waiting.set(id, { ok: resolve, no: reject, idle: promise.catch(() => {}) })
+    this.w.postMessage({ id, input })
+    return promise
   }
-  async stop() { const w = this.w; this.w = null; await w?.terminate() }
+  /** Đợi việc đang chạy xong rồi để luồng tự thoát: ngắt giữa chừng khi mô hình đang tính sẽ làm sập tiến trình. */
+  async stop() {
+    const w = this.w
+    if (!w) return
+    this.stopped = true
+    while (this.waiting.size) await Promise.allSettled([...this.waiting.values()].map((p) => p.idle))
+    await new Promise<void>((r) => { w.once('exit', () => r()); w.postMessage({ stop: true }) })
+    this.w = null
+  }
 }
 
 export interface Transcript { chars: string[]; times: number[] }

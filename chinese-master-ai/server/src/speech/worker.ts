@@ -61,7 +61,8 @@ function makeTts() {
 }
 
 const handle = role === 'asr' ? makeAsr() : makeTts()
-parentPort!.on('message', (m: { id: number; input: any }) => {
+parentPort!.on('message', (m: { id: number; input: any; stop?: boolean }) => {
+  if (m.stop) { parentPort!.close(); return }
   try {
     parentPort!.postMessage({ id: m.id, output: handle(m.input) })
   } catch (e) {

@@ -204,6 +204,7 @@ export function describeError(code: string): string {
     case 'thieu': return `Đọc thiếu hoặc không rõ âm “${a}”`
     case 'tu': return `Hay quên từ “${a}”`
     case 'viet': return `Viết sai nét chữ “${a}”`
+    case 'nghe': return `Nghe nhầm thanh ${a} thành thanh ${b}`
     case 'nguphap': return `Ngữ pháp: ${rest}`
     default: return code
   }
