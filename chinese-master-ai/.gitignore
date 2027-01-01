@@ -17,3 +17,4 @@ app/ios/App/App/public/
 app/ios/DerivedData/
 *.keystore
 *.jks
+app/android/keystore.properties
