@@ -82,7 +82,7 @@ export function Pinyin({ p }: { p: string }) {
   return <span className="py" lang="zh-Latn">{p.split(/\s+/).map((s, i) => <span key={i}>{i > 0 && ' '}<i className={`t${parsePinyin(s)[0]?.tone ?? 5}`}>{s}</i></span>)}</span>
 }
 export const Tian = ({ text, size = 88 }: { text: string; size?: number }) => (
-  <span className="tians zh" lang="zh-CN" aria-label={text}>{[...text].map((c, i) => <span key={i} className="tian" style={{ ['--s' as string]: `${size}px` }}><span aria-hidden="true">{c}</span></span>)}</span>
+  <span className="tians zh" lang="zh-CN" aria-label={text}>{[...text].map((c, i, a) => <span key={i} className="tian" style={{ ['--s' as string]: `min(${size}px, (100vw - 136px) / ${a.length})` }}><span aria-hidden="true">{c}</span></span>)}</span>
 )
 
 const told = new Set<string>()
@@ -158,15 +158,16 @@ export function WordBody({ w, link = true }: { w: Word; link?: boolean }) {
   const chars = [...new Set([...w.h].filter((c) => /\p{Script=Han}/u.test(c)))]
   return (
     <div className="stack">
-      <div className="row wrap">
-        <Tian text={w.h} size={w.h.length > 3 ? 56 : 76} />
-        <div className="grow stack tight">
-          <span style={{ fontSize: '1.25rem' }}><Pinyin p={w.p} /></span>
-          {w.hv && <span className="muted small">Hán Việt: {w.hv}</span>}
+      {/* Chữ một hàng, pinyin một hàng riêng bên dưới: từ dài mấy cũng không bị ép cột. */}
+      <div className="row between"><Tian text={w.h} size={w.h.length > 3 ? 54 : w.h.length > 2 ? 68 : 76} /><Say u={wordSound(w)} big /></div>
+      <div className="row between">
+        <div className="grow">
+          <p style={{ fontSize: '1.375rem', lineHeight: 1.4 }}><Pinyin p={w.p} /></p>
+          <p style={{ fontSize: '1.125rem', fontWeight: 600 }}>{w.vi}</p>
+          {w.hv && <p className="muted small">Hán Việt: {w.hv}</p>}
         </div>
-        <Say u={wordSound(w)} big /><Say u={wordSound(w)} slow />
+        <span style={{ width: 56, flex: 'none', display: 'grid', placeItems: 'center' }}><Say u={wordSound(w)} slow /></span>
       </div>
-      <p style={{ fontSize: '1.125rem', fontWeight: 600 }}>{w.vi}</p>
       <div className="card flat"><h3>Cách nhớ</h3><p>{w.mem}</p></div>
       {w.ex.length > 0 && <div className="stack"><h3>Ví dụ</h3>{w.ex.map((s, i) => <SentenceView key={i} s={s} hit={w.h} />)}</div>}
       <div className="row wrap">

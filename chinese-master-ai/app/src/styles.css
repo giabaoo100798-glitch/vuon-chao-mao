@@ -116,7 +116,7 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: .85; }
 
 /* Pinyin theo màu thanh điệu */
 .py { font-weight: 600; }
-.py i { font-style: normal; }
+.py i { font-style: normal; white-space: nowrap; }
 .py .t1 { color: var(--t1); } .py .t2 { color: var(--t2); } .py .t3 { color: var(--t3); } .py .t4 { color: var(--t4); } .py .t5 { color: var(--t5); }
 
 /* Câu có chú âm */

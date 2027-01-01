@@ -47,6 +47,23 @@ describe.skipIf(!ready)('ứng dụng trên trình duyệt', () => {
     await c.close()
   }, 60000)
 
+  it('thẻ từ dài: pinyin không gãy giữa âm tiết, không tràn khỏi thẻ', async () => {
+    const [c, p] = await open()
+    await start(p)
+    for (const width of [320, 384]) {
+      await p.setViewportSize({ width, height: 800 })
+      await p.goto(`${base}/bai/xuong-03?phan=tu`)
+      await p.getByLabel('数控机床').first().waitFor()
+      const bad = await p.evaluate(() => {
+        const card = document.querySelector('.tians')!.closest('.card')!
+        const edge = card.getBoundingClientRect().right
+        return [...card.querySelectorAll('.py i')].filter((x) => x.getClientRects().length > 1).length + [...card.querySelectorAll('.say, .tians, .py i')].filter((x) => x.getBoundingClientRect().right > edge).length
+      })
+      expect(bad, `rộng ${width}`).toBe(0)
+    }
+    await c.close()
+  }, 30000)
+
   it('viết chữ: tự viết đúng nét được điểm cao, viết bừa điểm thấp', async () => {
     const [c, p] = await open()
     await start(p)
