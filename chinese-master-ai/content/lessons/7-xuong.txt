@@ -1,0 +1,220 @@
+# xuong-01 | Chào hỏi và làm quen sếp Trung Quốc | 认识中国经理
+> Xưng hô đúng chức danh; Tự giới thiệu bộ phận và công việc; Nhận và nhắc lại chỉ thị
+= 经理 厂长 主管 组长 工程师 技术员 同事 部门 车间 办公室 上班 下班 加班 请假 安排 负责
+* Xưng hô: họ + chức danh :: Người Trung gọi cấp trên bằng HỌ + CHỨC DANH: 王 经理, 李 工 (viết tắt của 李工程师), 张 总 (giám đốc/tổng giám đốc Trương). Không gọi trống tên.
++ 王 经理 ， 早上 好 ！ | Chào quản lý Vương buổi sáng!
++ 李 工 ， 这 张 图纸 我 看 不 懂 。 | Kỹ sư Lý ơi, bản vẽ này tôi không hiểu.
+* Nhắc lại chỉ thị để chắc chắn :: Nghe chỉ thị xong nên nhắc lại: 您 的 意思 是 … ， 对 吗 ？ (Ý anh là…, đúng không?). Đừng chỉ nói 好 的 khi chưa hiểu.
++ 您 的 意思 是 今天 先 做 这 个 ， 对 吗 ？ | Ý anh là hôm nay làm cái này trước, đúng không?
++ 不好意思 ， 我 没 听懂 ， 请 再 说 一 遍 。 | Xin lỗi, tôi chưa nghe hiểu, xin nói lại một lần nữa.
+~ Ngày đầu đi làm
+Quản lý Vương: 你 好 ， 你 是 新 来 的 技术员 吗 ？ | Chào em, em là kỹ thuật viên mới đến à?
+Nam: 是 的 ， 王 经理 。 我 叫 阿南 ， 在 CNC 车间 上班 。 | Vâng, thưa quản lý Vương. Em tên Nam, làm ở xưởng CNC.
+Quản lý Vương: 欢迎 你 ！ 你 的 组长 是 李 工 ， 有 问题 先 找 他 。 | Chào mừng em! Tổ trưởng của em là kỹ sư Lý, có vấn đề thì tìm anh ấy trước.
+Nam: 好 的 。 我 负责 哪 台 机器 ？ | Vâng. Em phụ trách máy nào ạ?
+Quản lý Vương: 你 先 负责 三 号 机 ， 明天 开始 上 白班 。 | Em phụ trách máy số 3 trước, từ mai làm ca ngày.
+Nam: 您 的 意思 是 明天 八 点 上班 ， 对 吗 ？ | Ý anh là mai 8 giờ vào làm, đúng không ạ?
+Quản lý Vương: 对 ， 别 迟到 。 | Đúng, đừng đến muộn.
+
+# xuong-02 | Trong nhà máy: dây chuyền và ca làm | 在工厂里
+> Gọi tên khu vực, máy móc cơ bản; Nói về ca, sản lượng
+= 工厂 生产线 仓库 设备 原料 白班 夜班 交接班 产量 开机 关机 停机 操作 流程 计件 考勤
+* 把 trong chỉ thị sản xuất :: Chỉ thị ở xưởng hầu như luôn dùng 把: 把 + vật + động từ + kết quả/hướng: 把 料 搬 过来, 把 机器 关掉.
++ 把 原料 搬 到 三 号 机 旁边 。 | Chuyển nguyên liệu đến cạnh máy số 3.
++ 下班 前 把 机器 关掉 。 | Trước khi tan ca hãy tắt máy.
+* Nói sản lượng, tốc độ :: Số lượng + 每 + thời gian: 每 小时 五十 件 (50 cái mỗi giờ); 一 班 做 四百 件 (một ca làm 400 cái).
++ 这 条 生产线 每 小时 生产 五十 件 。 | Dây chuyền này mỗi giờ sản xuất 50 cái.
+~ Bàn giao ca
+Ca ngày: 你 来 了 ， 我们 交接班 吧 。 | Anh đến rồi, ta bàn giao ca nhé.
+Ca đêm: 好 ， 今天 的 产量 怎么样 ？ | Được, sản lượng hôm nay thế nào?
+Ca ngày: 做 了 三百八十 件 ， 还 差 二十 件 。 | Làm được 380 cái, còn thiếu 20 cái.
+Ca đêm: 设备 正常 吗 ？ | Thiết bị bình thường không?
+Ca ngày: 二 号 机 下午 停机 一 个 小时 ， 现在 已经 修好 了 。 | Máy số 2 chiều nay dừng một tiếng, giờ đã sửa xong.
+Ca đêm: 知道 了 ， 剩下 的 我 来 做 。 | Biết rồi, phần còn lại để tôi làm.
+
+# xuong-03 | Máy CNC: vận hành cơ bản | CNC机床操作
+> Gọi tên bộ phận máy; Hiểu các lệnh gá, về gốc, chạy thử
+= 数控机床 加工中心 主轴 刀具 刀库 夹具 虎钳 工作台 程序 对刀 原点 坐标 切削液 转速 进给 急停按钮 控制面板 试切
+* Trình tự thao tác: 先…再…然后…最后… :: Trước tiên… rồi… sau đó… cuối cùng…: dùng để nói quy trình.
++ 先 装夹 工件 ， 再 对刀 ， 然后 调{diào} 程序 ， 最后 试切 。 | Trước tiên gá phôi, rồi so dao, sau đó gọi chương trình, cuối cùng cắt thử.
+* Nói tăng / giảm thông số :: 调高 / 调低 (chỉnh cao/thấp), 加快 / 放慢 (nhanh/chậm lại): 把 转速 调低 一点.
++ 把 主轴 转速 调到 八千 转{zhuàn} 。 | Chỉnh tốc độ trục chính lên 8000 vòng/phút.
++ 进给 太 快 了 ， 放慢 一点 。 | Bước tiến nhanh quá, chậm lại một chút.
+~ Hướng dẫn chạy máy
+Kỹ sư Lý: 开机 以后 ， 先 让 机床 回 原点 。 | Sau khi bật máy, cho máy về gốc trước.
+Nam: 好 ， 已经 回 原点 了 。 | Vâng, đã về gốc rồi.
+Kỹ sư Lý: 现在 用 虎钳 夹紧 工件 ， 然后 对刀 。 | Giờ dùng ê-tô kẹp chặt phôi, rồi so dao.
+Nam: 转速 和 进给 是 多少 ？ | Tốc độ và bước tiến là bao nhiêu ạ?
+Kỹ sư Lý: 转速 六千 ， 进给 一千二 。 先 试切 一 刀 。 | Tốc độ 6000, bước tiến 1200. Cắt thử một nhát trước.
+Nam: 切削液 要 打开 吗 ？ | Có cần bật dung dịch tưới nguội không?
+Kỹ sư Lý: 要 。 有 问题 马上 按 急停按钮 。 | Có. Có vấn đề thì bấm ngay nút dừng khẩn.
+
+# xuong-04 | Dao cụ và phương pháp gia công | 刀具与加工方法
+> Gọi tên dao, phương pháp gia công; Báo mòn dao, gãy dao
+= 铣刀 球刀 钻头 丝锥 铰刀 刀柄 刀片 粗加工 精加工 铣 车 磨 钻孔 攻丝 倒角 磨损 断刀 光洁度
+* Hai bước thô – tinh :: 开粗 / 粗加工 = phá thô; 精加工 / 光刀 = gia công tinh. 留 余量 = chừa lượng dư: 单边 留 零点二 = chừa 0,2 mỗi bên.
++ 粗加工 以后 ， 单边 留 零点二 毫米 。 | Sau khi phá thô, chừa 0,2 mm mỗi bên.
+* Bổ ngữ kết quả xấu: 断了 / 坏了 / 歪了 :: Báo sự cố: vật + 了: 刀 断 了 (gãy dao), 孔 钻 歪 了 (khoan lệch lỗ).
++ 钻头 断 在 孔 里 了 。 | Mũi khoan gãy trong lỗ rồi.
++ 刀片 磨损 了 ， 需要 换 新 的 。 | Mảnh dao mòn rồi, cần thay cái mới.
+~ Gãy dao
+Nam: 李 工 ， 铣刀 断 了 ！ | Kỹ sư Lý ơi, gãy dao phay rồi!
+Kỹ sư Lý: 先 停机 。 工件 有 没有 问题 ？ | Dừng máy trước. Phôi có vấn đề gì không?
+Nam: 表面 有 一 条 刀痕 ， 大概 零点一 毫米 深 。 | Bề mặt có một vết dao, sâu khoảng 0,1 mm.
+Kỹ sư Lý: 还好 ， 有 余量 。 换 一 把 新 刀 ， 重新 对刀 。 | Cũng may, còn lượng dư. Thay dao mới, so dao lại.
+Nam: 进给 要 不 要 放慢 ？ | Có cần giảm bước tiến không ạ?
+Kỹ sư Lý: 要 ， 这 种 钢 很 硬 ， 进给 降到 八百 。 | Có, loại thép này cứng, giảm bước tiến xuống 800.
+
+# xuong-05 | Bản vẽ, kích thước và dung sai | 图纸与公差
+> Đọc số đo, dung sai bằng tiếng Trung; Hỏi lại kích thước
+= 图纸 尺寸 公差 长度 宽度 高度 厚度 直径 半径 角度 毫米 基准面 卡尺 千分尺 三坐标 平面度 垂直度 粗糙度
+* Đọc số thập phân và ± :: 0.05 đọc là 零点零五; ±0.02 đọc là 正负零点零二; Ø10 đọc là 直径 十. Trong xưởng, 0.01 mm gọi là 一 丝 (hoặc 一 条 ở Quảng Đông).
++ 这 个 孔 的 公差 是 正负 零点零二 。 | Dung sai của lỗ này là ±0,02.
++ 尺寸 大 了 两 丝 。 | Kích thước lớn hơn 0,02 mm.
+* Hỏi kích thước: 多 + tính từ :: 多 长? 多 宽? 多 高? 多 厚? 直径 多少?
++ 这 块 板 多 厚 ？ | Tấm này dày bao nhiêu?
+~ Kiểm tra bản vẽ
+Nam: 李 工 ， 图纸 上 这 个 尺寸 看 不 清楚 。 | Kỹ sư Lý, kích thước này trên bản vẽ nhìn không rõ.
+Kỹ sư Lý: 这里 是 直径 十二 ， 公差 正负 零点零一 。 | Chỗ này là đường kính 12, dung sai ±0,01.
+Nam: 深度 是 多少 ？ | Độ sâu bao nhiêu ạ?
+Kỹ sư Lý: 深 二十五 毫米 ， 从 基准面 开始 量 。 | Sâu 25 mm, đo từ mặt chuẩn.
+Nam: 用 卡尺 还是 千分尺 ？ | Dùng thước cặp hay panme?
+Kỹ sư Lý: 公差 这么 小 ， 要 用 三坐标 测量 。 | Dung sai nhỏ thế này phải đo bằng máy CMM.
+
+# xuong-06 | Khuôn: cấu tạo và lắp ráp | 模具结构
+> Gọi tên các phần của khuôn ép nhựa; Nói về lắp khuôn, thử khuôn
+= 模具 模架 型腔 型芯 前模 后模 滑块 斜顶 顶针 浇口 流道 水路 导柱 导套 分型面 镶件 合模 试模 飞边
+* 由…组成 :: Gồm có…, cấu thành từ…: nói kết cấu sản phẩm.
++ 这 套 模具 由 前模 和 后模 组成 。 | Bộ khuôn này gồm khuôn trước (cavity) và khuôn sau (core).
+* Lượng từ trong xưởng :: 一 套 模具 (bộ khuôn), 一 台 机器 (máy), 一 把 刀 (dao), 一 根 顶针 (ty đẩy), 一 块 板 (tấm), 一 件 产品 (sản phẩm), 一 张 图纸 (bản vẽ).
++ 换 两 根 顶针 就 可以 了 。 | Thay hai cây ty đẩy là được.
+~ Thử khuôn lần đầu
+Kỹ sư Trần: 昨天 试模 的 结果 怎么样 ？ | Kết quả thử khuôn hôm qua thế nào?
+Nam: 产品 有 飞边 ， 分型面 没有 合好 。 | Sản phẩm bị bavia, mặt phân khuôn chưa khít.
+Kỹ sư Trần: 顶针 顺 不 顺 ？ | Ty đẩy có chạy trơn không?
+Nam: 有 一 根 顶针 卡住 了 ， 产品 顶 不 出来 。 | Có một cây ty bị kẹt, không đẩy được sản phẩm ra.
+Kỹ sư Trần: 先 把 模具 拆 下来 ， 重新 配模 。 | Tháo khuôn xuống trước, rà khuôn lại.
+Nam: 好 ， 下午 修好 ， 晚上 再 试 一 次 。 | Vâng, chiều sửa xong, tối thử lại lần nữa.
+
+# xuong-07 | Đồ gá và điện cực (EDM) | 治具与电极
+> Nói về jig, đồ gá; Trao đổi về điện cực, phóng điện
+= 治具 夹具 定位 定位销 夹紧 松动 电极 放电 火花机 线切割 铜公 石墨 火花位 粗公 精公 工件 校表 偏移
+* Từ nghề: 电极 và 铜公 :: 电极 là từ chuẩn; 铜公 (tónggōng) là cách gọi quen của thợ ở Quảng Đông. 粗公 = điện cực thô, 精公 = điện cực tinh. 火花位 = khe hở phóng điện.
++ 这 个 铜公 的 火花位 是 单边 零点一 。 | Khe hở phóng điện của điện cực này là 0,1 mỗi bên.
+* 怎么…都/也 + 不 :: Làm thế nào cũng không…: 怎么 夹 都 夹 不 紧.
++ 这 个 治具 怎么 夹 都 夹 不 紧 。 | Đồ gá này kẹp thế nào cũng không chặt.
+~ Bàn về điện cực
+Kỹ sư Lý: 这 个 角 铣刀 下 不 去 ， 要 做 电极 放电 。 | Góc này dao phay không xuống được, phải làm điện cực để phóng điện.
+Nam: 做 几 个 电极 ？ | Làm mấy điện cực ạ?
+Kỹ sư Lý: 一 个 粗公 ， 一 个 精公 。 用 石墨 做 。 | Một thô, một tinh. Làm bằng graphite.
+Nam: 火花位 留 多少 ？ | Khe hở phóng điện để bao nhiêu?
+Kỹ sư Lý: 粗公 零点三 ， 精公 零点一 。 | Thô 0,3, tinh 0,1.
+Nam: 做好 以后 我 先 检查 尺寸 ， 再 上 火花机 。 | Làm xong em kiểm kích thước trước rồi mới lên máy xung.
+
+# xuong-08 | Vật liệu và xử lý nhiệt | 材料与热处理
+> Nói về loại thép, độ cứng; Đặt và nhận vật tư
+= 钢材 铝合金 不锈钢 铜 塑料 硬度 热处理 淬火 表面处理 电镀 氧化 毛坯 订料 库存 重量 材质证明
+* 比 để so sánh vật liệu :: A 比 B + tính từ + mức: 这 种 钢 比 那 种 硬 得 多 / 硬 一点.
++ 不锈钢 比 铝合金 硬 得 多 。 | Inox cứng hơn hợp kim nhôm nhiều.
+* 缺 / 够 / 不够 :: Báo tình hình vật tư: 缺 料 = thiếu liệu; 料 不 够 = không đủ liệu; 够 用 = đủ dùng.
++ 仓库 的 钢材 不 够 ， 需要 订料 。 | Thép trong kho không đủ, cần đặt vật tư.
+~ Gọi cho nhà cung cấp
+Nam: 你 好 ， 我 想 订 二十 块 钢材 。 | Chào anh, tôi muốn đặt 20 tấm thép.
+Nhà cung cấp: 要 什么 材质 ？ 尺寸 是 多少 ？ | Cần mác gì? Kích thước bao nhiêu?
+Nam: 要 热处理 以后 硬度 五十二 度 的 ， 长 三百 ， 宽 两百 ， 厚 五十 。 | Loại sau nhiệt luyện đạt độ cứng 52 HRC, dài 300, rộng 200, dày 50.
+Nhà cung cấp: 有 库存 ， 后天 可以 送货 。 | Có sẵn hàng, ngày kia giao được.
+Nam: 请 带 材质证明 。 | Nhớ mang chứng chỉ vật liệu.
+Nhà cung cấp: 没 问题 ， 我 把 报价 发 给 你 。 | Không vấn đề gì, tôi gửi báo giá cho anh.
+
+# xuong-09 | Báo cáo tiến độ | 汇报进度
+> Báo phần trăm, hạn giao; Giải thích chậm trễ và đề xuất
+= 进度 交期 完成 延误 赶货 原因 解决 方案 报告 会议 计划 订单 客户 催 提前 出货
+* Nói phần trăm :: 80% đọc là 百分之八十 (bǎi fēn zhī bāshí) – đọc mẫu số trước, ngược với tiếng Việt.
++ 目前 完成 了 百分之八十 。 | Hiện tại đã hoàn thành 80%.
+* Công thức báo cáo: 目前… 因为… 预计… :: Hiện tại (tình trạng) – vì (nguyên nhân) – dự kiến (thời điểm xong). Nói đủ ba phần thì sếp không phải hỏi lại.
++ 因为 缺 料 ， 进度 延误 了 一 天 。 | Vì thiếu liệu nên tiến độ trễ một ngày.
++ 预计 后天 下午 可以 出货 。 | Dự kiến chiều ngày kia có thể xuất hàng.
+~ Họp tiến độ buổi sáng
+Quản lý Vương: 客户 在 催 货 ， 这 套 模具 进度 怎么样 ？ | Khách đang giục hàng, bộ khuôn này tiến độ thế nào?
+Nam: 目前 完成 了 百分之七十 ， 还 差 电极 放电 和 抛光 。 | Hiện xong 70%, còn phóng điện và đánh bóng.
+Quản lý Vương: 为什么 比 计划 慢 ？ | Sao chậm hơn kế hoạch?
+Nam: 因为 昨天 火花机 坏 了 ， 停 了 半 天 。 | Vì hôm qua máy xung hỏng, dừng nửa ngày.
+Quản lý Vương: 交期 是 星期五 ， 来得及 吗 ？ | Hạn giao là thứ Sáu, có kịp không?
+Nam: 今晚 安排 加班 ， 预计 星期四 晚上 完成 。 | Tối nay bố trí tăng ca, dự kiến tối thứ Năm xong.
+Quản lý Vương: 好 ， 有 问题 及时 告诉 我 。 | Được, có vấn đề thì báo tôi kịp thời.
+
+# xuong-10 | Lỗi sản phẩm và kiểm tra chất lượng | 产品不良与品质
+> Gọi tên lỗi thường gặp; Báo NG, phân loại, xử lý hàng lỗi
+= 品质 检验 合格 不良品 不良率 报废 返工 划伤 毛刺 变形 缩水 气泡 裂纹 色差 尺寸超差 首件 抽检 改善
+* 合格 / 不合格 và OK / NG :: 合格 = đạt; 不合格 = không đạt. Trong xưởng hay nói thẳng OK / NG: 这 批 货 NG 了.
++ 这 批 产品 有 五 件 不合格 。 | Lô này có 5 sản phẩm không đạt.
+* 是…造成的 :: Là do… gây ra: nêu nguyên nhân lỗi.
++ 变形 是 温度 太 高 造成 的 。 | Biến dạng là do nhiệt độ quá cao gây ra.
+~ Khách phàn nàn hàng lỗi
+QC Tiểu Lưu: 阿南 ， 这 批 产品 表面 有 划伤 。 | Nam ơi, lô này bề mặt bị xước.
+Nam: 有 多少 件 ？ 不良率 是 多少 ？ | Bao nhiêu cái? Tỷ lệ lỗi bao nhiêu?
+QC Tiểu Lưu: 抽检 一百 件 ， 有 六 件 不良 ， 百分之六 。 | Kiểm xác suất 100 cái, lỗi 6 cái, 6%.
+Nam: 我 觉得 是 搬运 的 时候 造成 的 。 | Tôi nghĩ là do lúc vận chuyển gây ra.
+QC Tiểu Lưu: 先 全部 检查 一 遍 ， 能 返工 的 返工 ， 不行 的 报废 。 | Kiểm tra lại toàn bộ, cái nào sửa được thì sửa, không được thì huỷ.
+Nam: 好 ， 我 写 一 份 改善 报告 。 | Vâng, tôi viết một báo cáo cải tiến.
+
+# xuong-11 | An toàn lao động | 安全生产
+> Đọc biển báo; Cảnh báo nguy hiểm, báo tai nạn
+= 安全 危险 安全帽 手套 护目镜 劳保鞋 耳塞 灭火器 触电 受伤 急救箱 紧急出口 禁止 小心 防护 事故 断电 着火
+* Mệnh lệnh cấm: 禁止 / 严禁 / 不准 / 别 :: 禁止 và 严禁 dùng trên biển báo; 不准 dùng khi ra lệnh; 别 dùng khi nhắc nhau: 别 碰!
++ 操作 机床 时 禁止 戴 手套 。 | Cấm đeo găng tay khi vận hành máy công cụ.
++ 小心 ！ 别 碰 ， 有 电 ！ | Cẩn thận! Đừng chạm, có điện!
+* 以前 / 以后 / 时 :: …以前 = trước khi; …以后 = sau khi; …时 = khi. Đặt SAU cụm động từ: 开机 以前 = trước khi mở máy.
++ 修 机器 以前 一定 要 断电 。 | Trước khi sửa máy nhất định phải ngắt điện.
+~ Có người bị thương
+Nam: 快 来 人 ！ 有 人 受伤 了 ！ | Có ai không, nhanh lên! Có người bị thương!
+Tổ trưởng: 怎么 回事 ？ 先 按 急停按钮 ！ | Chuyện gì vậy? Bấm nút dừng khẩn trước!
+Nam: 他 的 手 被 铁屑 划伤 了 ， 在 流血 。 | Tay anh ấy bị phoi sắt cứa, đang chảy máu.
+Tổ trưởng: 急救箱 在 门口 ， 快 拿 过来 。 | Hộp cứu thương ở cửa, mang lại đây nhanh.
+Nam: 要 不 要 送 医院 ？ | Có cần đưa đi bệnh viện không?
+Tổ trưởng: 要 ， 你 打 电话 叫 车 ， 我 报告 经理 。 | Có, cậu gọi xe, tôi báo quản lý.
+
+# xuong-12 | Sự cố máy và bảo trì | 设备故障与维修
+> Mô tả hiện tượng hỏng; Trao đổi với thợ sửa
+= 故障 报警 维修 保养 漏油 漏水 异响 震动 发热 电机 轴承 传感器 螺丝 润滑油 皮带 配件 更换 重启
+* Mô tả hiện tượng: 一…就… :: Hễ… là…: 一 开机 就 报警 = hễ bật máy là báo lỗi.
++ 这 台 机器 一 开机 就 报警 。 | Máy này hễ bật lên là báo lỗi.
+* Bổ ngữ khả năng 动 不 了 / 修 得 好 :: Động từ + 得/不 + kết quả: 修 得 好 = sửa được; 修 不 好 = không sửa được; 动 不 了 = không nhúc nhích được.
++ 主轴 动 不 了 了 。 | Trục chính không chạy được nữa.
+~ Gọi thợ bảo trì
+Nam: 维修部 吗 ？ 五 号 机 出 故障 了 。 | Bộ phận bảo trì phải không? Máy số 5 bị sự cố.
+Thợ bảo trì: 什么 情况 ？ 有 没有 报警 ？ | Tình trạng thế nào? Có báo lỗi không?
+Nam: 有 ， 主轴 有 异响 ， 还 有点儿 震动 。 | Có, trục chính có tiếng kêu lạ, còn hơi rung.
+Thợ bảo trì: 可能 是 轴承 坏 了 。 先 别 重启 。 | Có thể vòng bi hỏng. Khoan khởi động lại.
+Nam: 要 多 长 时间 才 能 修好 ？ | Bao lâu mới sửa xong?
+Thợ bảo trì: 有 配件 的话 ， 两 个 小时 。 | Nếu có linh kiện thì hai tiếng.
+
+# xuong-13 | Công tác Trung Quốc (1): đi lại và ở | 去中国出差
+> Làm thủ tục, khách sạn; Đi tàu cao tốc, gọi xe
+= 出差 护照 签证 机票 海关 高铁 酒店 入住 退房 押金 发票 换钱 打车 地址 接机 行程
+* 从…到… và 坐…去… :: 从 A 到 B 要 多 长 时间? = từ A đến B mất bao lâu? 坐 高铁 去 深圳 = đi tàu cao tốc đến Thâm Quyến.
++ 从 深圳 到 东莞 坐 高铁 要 二十 分钟 。 | Từ Thâm Quyến đến Đông Quản đi tàu cao tốc mất 20 phút.
+* Xin hoá đơn :: Đi công tác cần 发票 để thanh toán: 请 给 我 开 一 张 发票 (Xin xuất cho tôi một hoá đơn).
++ 请 给 我 开 一 张 发票 。 | Xin xuất cho tôi một hoá đơn.
+~ Nhận phòng khách sạn
+Lễ tân: 您 好 ， 请问 有 预订 吗 ？ | Xin chào, anh có đặt trước không ạ?
+Nam: 有 ， 我 姓 阮 ， 公司 帮 我 订 的 。 | Có, tôi họ Nguyễn, công ty đặt giúp.
+Lễ tân: 请 出示 您 的 护照 。 押金 三百 块 。 | Xin cho xem hộ chiếu. Tiền cọc 300 tệ.
+Nam: 可以 刷卡 吗 ？ | Quẹt thẻ được không?
+Lễ tân: 可以 。 您 的 房间 在 八 楼 ， 早餐 七 点 开始 。 | Được ạ. Phòng của anh ở tầng 8, bữa sáng bắt đầu lúc 7 giờ.
+Nam: 谢谢 。 退房 的 时候 请 给 我 开 发票 。 | Cảm ơn. Lúc trả phòng xin xuất hoá đơn cho tôi.
+
+# xuong-14 | Công tác Trung Quốc (2): thăm nhà máy, tiệc khách | 参观工厂与应酬
+> Chào hỏi đối tác, trao danh thiếp; Ứng xử bàn tiệc; Nghiệm thu khuôn
+= 名片 参观 合作 验收 样品 报价 合同 付款 定金 干杯 敬酒 做客 招待 样板 贸易 签字
+* Lời khách sáo cần biết :: 久仰 (nghe danh đã lâu), 多多 关照 (mong giúp đỡ), 辛苦 了 (vất vả rồi), 您 太 客气 了 (anh khách sáo quá). Nhận danh thiếp bằng hai tay.
++ 这 是 我 的 名片 ， 请 多多 关照 。 | Đây là danh thiếp của tôi, mong anh giúp đỡ.
+* Uống rượu xã giao :: 我 敬 您 一 杯 = tôi mời anh một ly. Từ chối khéo: 我 酒量 不 好，以 茶 代 酒 = tửu lượng tôi kém, xin lấy trà thay rượu.
++ 我 开车 ， 以 茶 代 酒 ， 敬 您 一 杯 。 | Tôi lái xe, xin lấy trà thay rượu, mời anh một ly.
+~ Nghiệm thu khuôn tại Đông Quản
+Giám đốc Trương: 欢迎 来 我们 工厂 参观 ！ 路上 辛苦 了 。 | Chào mừng đến thăm nhà máy! Đi đường vất vả rồi.
+Nam: 张 总 好 ， 您 太 客气 了 。 我们 先 看 模具 吧 。 | Chào giám đốc Trương, anh khách sáo quá. Ta xem khuôn trước nhé.
+Giám đốc Trương: 这 是 昨天 试模 的 样品 ， 请 检查 。 | Đây là mẫu thử khuôn hôm qua, mời anh kiểm tra.
+Nam: 尺寸 合格 ， 但是 这里 有点儿 缩水 ， 需要 改善 。 | Kích thước đạt, nhưng chỗ này hơi co rút, cần cải thiện.
+Giám đốc Trương: 没 问题 ， 我们 今天 就 修改 。 晚上 一起 吃 个 饭 ？ | Không vấn đề gì, hôm nay chúng tôi sửa ngay. Tối cùng ăn cơm nhé?
+Nam: 好 ， 谢谢 您 的 招待 。 改好 以后 我们 再 签字 验收 。 | Vâng, cảm ơn anh tiếp đãi. Sửa xong chúng ta ký nghiệm thu.

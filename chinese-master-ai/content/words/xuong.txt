@@ -1,0 +1,219 @@
+# Từ vựng công xưởng. Cột: chữ | nghĩa | ví dụ (tách từ) | dịch [| pinyin nếu cần ép]
+厂长|giám đốc nhà máy|厂长 明天 来 车间 检查 。|Giám đốc nhà máy mai đến xưởng kiểm tra.
+组长|tổ trưởng|有 问题 先 找 组长 。|Có vấn đề thì tìm tổ trưởng trước.
+班长|trưởng ca; lớp trưởng|夜班 的 班长 是 谁 ？|Trưởng ca đêm là ai?
+课长|trưởng phòng (xưởng Đài Loan, Nhật)|课长 让 我 写 报告 。|Trưởng phòng bảo tôi viết báo cáo.
+技术员|kỹ thuật viên|我 是 新 来 的 技术员 。|Tôi là kỹ thuật viên mới.
+操作员|người vận hành máy|操作员 要 先 检查 机器 。|Người vận hành phải kiểm tra máy trước.
+车间|phân xưởng|车间 里 很 热 。|Trong xưởng rất nóng.
+下班|tan ca, tan làm|你 几 点 下班 ？|Mấy giờ bạn tan ca?
+生产线|dây chuyền sản xuất|这 条 生产线 停 了 。|Dây chuyền này dừng rồi.
+白班|ca ngày|这 周 我 上 白班 。|Tuần này tôi làm ca ngày.
+夜班|ca đêm|上 夜班 很 累 。|Làm ca đêm rất mệt.
+交接班|bàn giao ca|交接班 的 时候 要 写 记录 。|Khi bàn giao ca phải ghi sổ.
+产量|sản lượng|今天 的 产量 是 五百 件 。|Sản lượng hôm nay là 500 cái.
+开机|bật máy, khởi động máy|开机 以前 要 检查 。|Trước khi bật máy phải kiểm tra.
+关机|tắt máy|下班 前 记得 关机 。|Trước khi tan ca nhớ tắt máy.
+停机|dừng máy|机器 有 异响 ， 马上 停机 ！|Máy có tiếng lạ, dừng máy ngay!
+流程|quy trình|请 按照 流程 操作 。|Hãy thao tác theo quy trình.
+计件|tính theo sản phẩm|我们 的 工资 是 计件 的 。|Lương của chúng tôi tính theo sản phẩm.
+考勤|chấm công|迟到 会 影响 考勤 。|Đi muộn sẽ ảnh hưởng chấm công.
+打卡|quẹt thẻ, chấm công|上班 别 忘记 打卡 。|Đi làm đừng quên chấm công.
+排班|xếp ca|下 周 的 排班 出来 了 吗 ？|Lịch xếp ca tuần sau có chưa?
+调休|nghỉ bù|周末 加班 可以 调休 。|Tăng ca cuối tuần có thể nghỉ bù.|tiáo xiū
+数控机床|máy công cụ CNC|这 台 数控机床 是 新 买 的 。|Máy CNC này mới mua.
+加工中心|trung tâm gia công|我们 有 三 台 加工中心 。|Chúng tôi có ba trung tâm gia công.
+车床|máy tiện|他 会 开 车床 。|Anh ấy biết chạy máy tiện.
+铣床|máy phay|铣床 在 车间 左边 。|Máy phay ở bên trái xưởng.
+磨床|máy mài|这 个 平面 要 上 磨床 。|Mặt phẳng này phải đưa lên máy mài.
+钻床|máy khoan|用 钻床 钻 四 个 孔 。|Dùng máy khoan khoan bốn lỗ.
+主轴|trục chính|主轴 的 声音 不 对 。|Tiếng trục chính không bình thường.
+刀具|dao cụ|这 种 刀具 很 贵 。|Loại dao cụ này rất đắt.
+刀库|ổ chứa dao|刀库 里 有 二十 把 刀 。|Trong ổ dao có 20 con dao.
+夹具|đồ kẹp, đồ gá|夹具 松 了 ， 要 重新 夹紧 。|Đồ gá lỏng rồi, phải kẹp lại.
+虎钳|ê-tô|把 工件 夹 在 虎钳 上 。|Kẹp phôi lên ê-tô.
+工作台|bàn máy|工作台 要 擦 干净 。|Bàn máy phải lau sạch.
+对刀|so dao, set dao|换 刀 以后 要 重新 对刀 。|Sau khi thay dao phải so dao lại.
+原点|điểm gốc|先 让 机器 回 原点 。|Cho máy về gốc trước.
+坐标|toạ độ|请 检查 工件 坐标 。|Hãy kiểm tra toạ độ phôi.
+切削液|dung dịch tưới nguội|切削液 不 够 了 。|Dung dịch tưới nguội không đủ.
+铁屑|phoi sắt|不要 用 手 拿 铁屑 。|Không dùng tay cầm phoi sắt.
+转速|tốc độ quay|转速 太 高 ， 刀 会 断 。|Tốc độ quá cao, dao sẽ gãy.|zhuàn sù
+进给|bước tiến dao|把 进给 调低 一点 。|Giảm bước tiến xuống một chút.|jìn jǐ
+切深|chiều sâu cắt|每 刀 切深 零点三 毫米 。|Mỗi nhát cắt sâu 0,3 mm.
+急停按钮|nút dừng khẩn cấp|急停按钮 在 右边 。|Nút dừng khẩn ở bên phải.
+控制面板|bảng điều khiển|控制面板 上 有 报警 。|Trên bảng điều khiển có báo lỗi.
+试切|cắt thử|先 试切 ， 再 测量 。|Cắt thử trước rồi đo.
+编程|lập trình|他 负责 编程 。|Anh ấy phụ trách lập trình.
+铣刀|dao phay|换 一 把 十 毫米 的 铣刀 。|Thay con dao phay 10 mm.
+球刀|dao phay cầu|曲面 要 用 球刀 加工 。|Mặt cong phải gia công bằng dao cầu.
+钻头|mũi khoan|钻头 磨损 了 。|Mũi khoan bị mòn.
+丝锥|mũi taro|丝锥 断 在 孔 里 了 。|Mũi taro gãy trong lỗ.
+铰刀|dao doa|这 个 孔 要 用 铰刀 。|Lỗ này phải dùng dao doa.
+刀柄|cán dao, bầu kẹp dao|刀柄 要 擦 干净 再 装 。|Lau sạch cán dao rồi mới lắp.
+刀片|mảnh dao (insert)|这 盒 刀片 用完 了 。|Hộp mảnh dao này dùng hết rồi.
+粗加工|gia công thô|粗加工 要 留 余量 。|Gia công thô phải chừa lượng dư.
+精加工|gia công tinh|精加工 以后 表面 很 光 。|Sau gia công tinh bề mặt rất bóng.
+余量|lượng dư|余量 留 得 太 少 了 。|Chừa lượng dư ít quá.
+铣|phay|这 个 面 还 没 铣 。|Mặt này chưa phay.
+车|tiện (gia công); xe|这 根 轴 要 先 车 后 磨 。|Trục này phải tiện trước rồi mài.
+磨|mài|把 这 个 面 磨 平 。|Mài phẳng mặt này.
+钻孔|khoan lỗ|钻孔 的 位置 不 对 。|Vị trí khoan lỗ không đúng.
+攻丝|taro ren|钻孔 以后 再 攻丝 。|Khoan lỗ xong rồi taro ren.
+倒角|vát mép|所有 的 边 都 要 倒角 。|Tất cả các cạnh đều phải vát mép.|dào jiǎo
+去毛刺|gọt bavia|出货 前 要 去毛刺 。|Trước khi xuất hàng phải gọt bavia.
+抛光|đánh bóng|型腔 需要 抛光 。|Lòng khuôn cần đánh bóng.
+磨损|mài mòn|刀具 磨损 很 快 。|Dao mòn rất nhanh.
+断刀|gãy dao|昨天 晚上 断刀 两 次 。|Tối qua gãy dao hai lần.
+撞刀|đâm dao, va dao|小心 ， 别 撞刀 。|Cẩn thận, đừng để đâm dao.
+光洁度|độ bóng bề mặt|这 个 面 的 光洁度 不 够 。|Độ bóng mặt này chưa đủ.
+图纸|bản vẽ|请 把 图纸 给 我 看看 。|Cho tôi xem bản vẽ.
+尺寸|kích thước|这 个 尺寸 不 对 。|Kích thước này không đúng.
+公差|dung sai|图纸 上 的 公差 很 严 。|Dung sai trên bản vẽ rất chặt.
+超差|vượt dung sai|这 个 孔 超差 了 。|Lỗ này vượt dung sai.|chāo chā
+长度|chiều dài|长度 是 一百 毫米 。|Chiều dài là 100 mm.
+宽度|chiều rộng|宽度 大 了 一点 。|Chiều rộng hơi lớn.
+高度|chiều cao|请 量 一下 高度 。|Hãy đo chiều cao.
+厚度|độ dày|钢板 的 厚度 是 多少 ？|Độ dày tấm thép là bao nhiêu?
+深度|độ sâu|孔 的 深度 不 够 。|Độ sâu lỗ không đủ.
+半径|bán kính|这 个 圆角 半径 是 三 毫米 。|Bán kính góc bo này là 3 mm.
+圆角|góc bo|这里 要 做 圆角 。|Chỗ này phải làm góc bo.
+基准面|mặt chuẩn|从 基准面 开始 测量 。|Đo từ mặt chuẩn.
+卡尺|thước cặp|用 卡尺 量 一下 。|Dùng thước cặp đo thử.|kǎ chǐ
+千分尺|panme|千分尺 比 卡尺 准 。|Panme chính xác hơn thước cặp.
+百分表|đồng hồ so|用 百分表 校 一下 。|Dùng đồng hồ so rà lại.
+三坐标|máy đo toạ độ CMM|这 个 零件 要 上 三坐标 。|Chi tiết này phải đo CMM.
+平面度|độ phẳng|平面度 不 能 超过 零点零二 。|Độ phẳng không được vượt 0,02.
+垂直度|độ vuông góc|垂直度 有 问题 。|Độ vuông góc có vấn đề.
+粗糙度|độ nhám|粗糙度 要求 是 零点八 。|Yêu cầu độ nhám là 0,8.
+模具|khuôn|这 套 模具 下 周 交货 。|Bộ khuôn này tuần sau giao hàng.
+注塑机|máy ép nhựa|模具 装 在 注塑机 上 。|Khuôn lắp trên máy ép nhựa.
+模架|vỏ khuôn (mold base)|模架 已经 到 了 。|Vỏ khuôn đã về.
+型腔|lòng khuôn (cavity)|型腔 有 一 条 划痕 。|Lòng khuôn có một vết xước.
+型芯|lõi khuôn (core)|型芯 断 了 ， 要 重新 做 。|Lõi khuôn gãy, phải làm lại.
+前模|khuôn trước, khuôn cái|前模 需要 抛光 。|Khuôn trước cần đánh bóng.
+后模|khuôn sau, khuôn đực|顶针 在 后模 。|Ty đẩy nằm ở khuôn sau.
+滑块|con trượt (slide)|滑块 动 不 了 。|Con trượt không chạy được.
+斜顶|lifter, ty xiên|斜顶 需要 加 油 。|Ty xiên cần tra dầu.
+顶针|ty đẩy|顶针 断 了 两 根 。|Gãy hai cây ty đẩy.
+浇口|cổng phun (gate)|浇口 太 小 ， 料 进 不 去 。|Cổng phun quá nhỏ, nhựa không vào được.
+流道|kênh dẫn nhựa (runner)|流道 要 再 加 宽 。|Kênh dẫn phải mở rộng thêm.
+水路|đường nước làm mát|水路 堵 了 。|Đường nước bị tắc.
+导柱|chốt dẫn hướng|导柱 上 要 加 润滑油 。|Phải tra dầu lên chốt dẫn hướng.
+导套|bạc dẫn hướng|导套 磨损 了 ， 要 换 。|Bạc dẫn hướng mòn, phải thay.
+分型面|mặt phân khuôn|分型面 没 合 好 。|Mặt phân khuôn chưa khít.
+镶件|chi tiết ghép (insert)|这 个 镶件 装 反 了 。|Insert này lắp ngược rồi.
+配模|rà khuôn|配模 需要 一 天 。|Rà khuôn cần một ngày.
+合模|đóng khuôn|合模 的 时候 要 小心 。|Khi đóng khuôn phải cẩn thận.
+开模|mở khuôn; làm khuôn mới|这 个 产品 要 开模 。|Sản phẩm này phải làm khuôn mới.
+试模|thử khuôn|明天 上午 试模 。|Sáng mai thử khuôn.
+改模|sửa khuôn theo thiết kế|客户 要求 改模 。|Khách yêu cầu sửa khuôn.
+修模|sửa khuôn|模具 坏 了 ， 送去 修模 。|Khuôn hỏng, đưa đi sửa.
+飞边|bavia (flash)|产品 的 飞边 太 多 。|Sản phẩm nhiều bavia quá.
+治具|đồ gá (jig)|这 个 治具 是 新 设计 的 。|Đồ gá này mới thiết kế.
+定位|định vị|定位 不 准 ， 孔 就 偏 了 。|Định vị không chuẩn thì lỗ bị lệch.
+定位销|chốt định vị|少 了 一 个 定位销 。|Thiếu một chốt định vị.
+夹紧|kẹp chặt|工件 一定 要 夹紧 。|Phôi nhất định phải kẹp chặt.
+松动|lỏng, bị nới|螺丝 有点儿 松动 。|Ốc hơi lỏng.
+电极|điện cực|这 个 电极 是 石墨 的 。|Điện cực này bằng graphite.
+放电|phóng điện (EDM)|放电 需要 五 个 小时 。|Phóng điện cần năm tiếng.
+火花机|máy xung điện (EDM)|火花机 现在 有 空 吗 ？|Máy xung giờ có trống không?
+线切割|cắt dây (wire cut)|这 个 零件 用 线切割 做 。|Chi tiết này làm bằng cắt dây.
+铜公|điện cực đồng|铜公 已经 做好 了 。|Điện cực đồng làm xong rồi.
+石墨|graphite, than chì|石墨 比 铜 轻 。|Graphite nhẹ hơn đồng.
+火花位|khe hở phóng điện|火花位 是 多少 ？|Khe hở phóng điện là bao nhiêu?
+粗公|điện cực thô|先 用 粗公 放电 。|Dùng điện cực thô phóng trước.
+精公|điện cực tinh|精公 要 做 两 个 。|Điện cực tinh phải làm hai cái.
+工件|phôi, chi tiết gia công|工件 装 好 了 吗 ？|Gá phôi xong chưa?
+校表|rà đồng hồ so|装夹 以后 要 校表 。|Gá xong phải rà đồng hồ.|jiào biǎo
+偏移|lệch, bù (offset)|位置 偏移 了 零点一 。|Vị trí lệch 0,1.
+钢材|thép|这 批 钢材 质量 很 好 。|Lô thép này chất lượng rất tốt.
+铝合金|hợp kim nhôm|铝合金 比较 轻 。|Hợp kim nhôm khá nhẹ.
+不锈钢|thép không gỉ, inox|不锈钢 不 容易 生锈 。|Inox không dễ gỉ.
+塑料|nhựa|这 个 盒子 是 塑料 的 。|Cái hộp này bằng nhựa.
+硬度|độ cứng|热处理 以后 硬度 提高 了 。|Sau nhiệt luyện độ cứng tăng lên.
+热处理|xử lý nhiệt, nhiệt luyện|钢材 送去 热处理 了 。|Thép đã đưa đi nhiệt luyện.
+淬火|tôi (thép)|淬火 以后 会 变形 。|Sau khi tôi sẽ bị biến dạng.|cuì huǒ
+表面处理|xử lý bề mặt|零件 还 要 做 表面处理 。|Chi tiết còn phải xử lý bề mặt.
+电镀|mạ điện|这 个 零件 需要 电镀 。|Chi tiết này cần mạ điện.
+氧化|ô-xy hoá, anod|铝 件 要 做 氧化 。|Chi tiết nhôm phải anod.
+毛坯|phôi thô|毛坯 的 尺寸 太 小 。|Kích thước phôi thô quá nhỏ.
+订料|đặt vật tư|订料 要 提前 一 周 。|Đặt vật tư phải trước một tuần.
+库存|tồn kho|仓库 还 有 库存 吗 ？|Kho còn tồn hàng không?
+材质证明|chứng chỉ vật liệu|供应商 没有 给 材质证明 。|Nhà cung cấp chưa đưa chứng chỉ vật liệu.
+供应商|nhà cung cấp|我们 要 换 供应商 。|Chúng ta phải đổi nhà cung cấp.
+进度|tiến độ|请 汇报 一下 进度 。|Hãy báo cáo tiến độ.
+交期|hạn giao hàng|交期 不 能 再 推迟 了 。|Hạn giao không thể lùi nữa.
+交货|giao hàng|星期五 一定 要 交货 。|Thứ Sáu nhất định phải giao hàng.
+延误|chậm trễ|这 次 延误 是 因为 缺 料 。|Lần chậm này là do thiếu liệu.
+赶货|chạy hàng gấp|这 几 天 都 在 赶货 。|Mấy hôm nay đều chạy hàng gấp.
+订单|đơn hàng|这 个 月 订单 很 多 。|Tháng này nhiều đơn hàng.
+出货|xuất hàng|明天 下午 出货 。|Chiều mai xuất hàng.
+收货|nhận hàng|仓库 正在 收货 。|Kho đang nhận hàng.
+不良品|hàng lỗi|把 不良品 放 在 红 箱子 里 。|Để hàng lỗi vào thùng đỏ.
+良品|hàng đạt|良品 和 不良品 要 分开 。|Hàng đạt và hàng lỗi phải tách riêng.
+不良率|tỷ lệ lỗi|不良率 太 高 了 。|Tỷ lệ lỗi cao quá.
+报废|huỷ, phế phẩm|这 件 只 能 报废 。|Cái này chỉ có thể huỷ.
+返工|làm lại, sửa hàng|这 批 货 要 返工 。|Lô hàng này phải làm lại.
+划伤|vết xước, bị xước|表面 有 划伤 。|Bề mặt có vết xước.|huá shāng
+毛刺|bavia kim loại, ba via|毛刺 会 划伤 手 。|Bavia sẽ cứa vào tay.
+变形|biến dạng|产品 变形 了 。|Sản phẩm bị biến dạng.
+缩水|co rút, lõm (nhựa)|这里 有点儿 缩水 。|Chỗ này hơi co rút.
+气泡|bọt khí|产品 里面 有 气泡 。|Trong sản phẩm có bọt khí.
+裂纹|vết nứt|检查 一下 有 没有 裂纹 。|Kiểm tra xem có vết nứt không.
+色差|lệch màu|两 批 产品 有 色差 。|Hai lô sản phẩm bị lệch màu.
+尺寸超差|kích thước vượt dung sai|这 件 尺寸超差 ， 不 能 用 。|Cái này vượt dung sai, không dùng được.|chǐ cùn chāo chā
+首件|sản phẩm đầu tiên (kiểm đầu ca)|首件 要 送 品质 部门 检查 。|Sản phẩm đầu phải đưa bộ phận chất lượng kiểm.
+抽检|kiểm tra xác suất|每 小时 抽检 五 件 。|Mỗi giờ kiểm xác suất 5 cái.
+全检|kiểm tra toàn bộ|客户 要求 全检 。|Khách yêu cầu kiểm toàn bộ.
+标签|nhãn, tem|箱子 上 要 贴 标签 。|Trên thùng phải dán nhãn.
+安全帽|mũ bảo hộ|进 车间 要 戴 安全帽 。|Vào xưởng phải đội mũ bảo hộ.
+护目镜|kính bảo hộ|磨 刀 的 时候 要 戴 护目镜 。|Khi mài dao phải đeo kính bảo hộ.
+口罩|khẩu trang|喷漆 的 时候 要 戴 口罩 。|Khi phun sơn phải đeo khẩu trang.
+劳保鞋|giày bảo hộ|你 的 劳保鞋 呢 ？|Giày bảo hộ của bạn đâu?
+耳塞|nút bịt tai|这里 噪音 大 ， 请 戴 耳塞 。|Chỗ này ồn, hãy đeo nút tai.|ěr sāi
+工作服|quần áo bảo hộ|请 穿 好 工作服 。|Hãy mặc quần áo bảo hộ đầy đủ.
+灭火器|bình chữa cháy|灭火器 在 门 旁边 。|Bình chữa cháy ở cạnh cửa.
+触电|bị điện giật|小心 触电 ！|Cẩn thận điện giật!
+急救箱|hộp cứu thương|急救箱 在 办公室 里 。|Hộp cứu thương ở trong văn phòng.
+紧急出口|lối thoát hiểm|紧急出口 不 能 放 东西 。|Lối thoát hiểm không được để đồ.
+防护|bảo hộ, che chắn|没有 防护 不 能 开机 。|Không có che chắn thì không được mở máy.
+断电|ngắt điện; mất điện|修理 以前 先 断电 。|Trước khi sửa phải ngắt điện.
+叉车|xe nâng|叉车 来 了 ， 让 一下 。|Xe nâng đến, tránh ra chút.|chā chē
+漏油|rò dầu|机器 下面 漏油 了 。|Dưới máy bị rò dầu.
+漏水|rò nước|水管 漏水 了 。|Ống nước bị rò.
+异响|tiếng kêu lạ|电机 有 异响 。|Động cơ có tiếng lạ.
+震动|rung, rung động|机器 震动 很 大 。|Máy rung mạnh.
+发热|nóng lên; sốt|轴承 发热 了 。|Vòng bi bị nóng.
+电机|động cơ điện|电机 不 转 了 。|Động cơ không quay nữa.
+轴承|vòng bi, bạc đạn|这 个 轴承 要 换 。|Vòng bi này phải thay.
+传感器|cảm biến|传感器 脏 了 ， 擦 一下 。|Cảm biến bẩn rồi, lau đi.
+螺丝|ốc vít|螺丝 要 拧 紧 。|Ốc phải vặn chặt.
+扳手|cờ lê|给 我 一 把 扳手 。|Đưa tôi cái cờ lê.
+螺丝刀|tua vít|螺丝刀 在 工具箱 里 。|Tua vít ở trong hộp dụng cụ.
+内六角|lục giác (chìa lục giác)|用 内六角 拧 开 。|Dùng lục giác vặn ra.
+润滑油|dầu bôi trơn|每天 要 加 润滑油 。|Ngày nào cũng phải tra dầu bôi trơn.
+皮带|dây đai, dây cu-roa; thắt lưng|皮带 断 了 。|Dây đai đứt rồi.
+气枪|súng xịt khí|用 气枪 吹 干净 。|Dùng súng khí thổi sạch.
+配件|linh kiện, phụ tùng|这 个 配件 没有 货 。|Linh kiện này hết hàng.
+更换|thay thế|滤网 需要 更换 。|Lưới lọc cần thay.|gēng huàn
+重启|khởi động lại|重启 以后 就 正常 了 。|Khởi động lại là bình thường.|chóng qǐ
+自动化|tự động hoá|工厂 正在 做 自动化 。|Nhà máy đang làm tự động hoá.
+机械手|tay máy, robot gắp|机械手 卡住 了 。|Tay máy bị kẹt.
+机票|vé máy bay|公司 已经 订 了 机票 。|Công ty đã đặt vé máy bay.
+高铁|tàu cao tốc|坐 高铁 去 深圳 很 快 。|Đi tàu cao tốc đến Thâm Quyến rất nhanh.
+酒店|khách sạn|酒店 离 工厂 远 吗 ？|Khách sạn có xa nhà máy không?
+入住|nhận phòng|下午 两 点 可以 入住 。|Hai giờ chiều có thể nhận phòng.
+退房|trả phòng|明天 早上 退房 。|Sáng mai trả phòng.
+换钱|đổi tiền|哪里 可以 换钱 ？|Đổi tiền ở đâu?
+打车|bắt taxi, gọi xe|我们 打车 去 工厂 吧 。|Mình gọi xe đến nhà máy nhé.
+接机|đón ở sân bay|张 总 会 来 接机 。|Giám đốc Trương sẽ đến đón sân bay.
+行程|lịch trình|这 是 明天 的 行程 。|Đây là lịch trình ngày mai.
+报价|báo giá|请 给 我 一 份 报价 。|Xin cho tôi một bản báo giá.
+定金|tiền đặt cọc|定金 是 百分之三十 。|Tiền đặt cọc là 30%.
+尾款|khoản thanh toán cuối|验收 以后 付 尾款 。|Nghiệm thu xong thanh toán nốt.
+敬酒|mời rượu|他 给 客户 敬酒 。|Anh ấy mời rượu khách hàng.
+做客|làm khách|欢迎 来 我 家 做客 。|Chào mừng đến nhà tôi chơi.
+样板|hàng mẫu, mẫu chuẩn|请 按 样板 生产 。|Hãy sản xuất theo mẫu.
+签字|ký tên|请 在 这里 签字 。|Xin ký tên vào đây.
+翻译员|phiên dịch viên|我们 需要 一 位 翻译员 。|Chúng tôi cần một phiên dịch.

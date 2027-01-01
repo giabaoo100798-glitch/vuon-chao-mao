@@ -1,0 +1,24 @@
+# Từ trong bài học nhưng không nằm trong danh sách HSK 1–6 (bản 2012)
+妈|mẹ|我 妈 在 家 。|Mẹ tôi ở nhà.
+怕|sợ|他 怕 ， 我 不 怕 。|Nó sợ, tôi không sợ.
+你好|xin chào|你好 ！ 我 是 小明 。|Xin chào! Tôi là Tiểu Minh.
+不是|không phải|我 不是 老师 。|Tôi không phải giáo viên.
+中|giữa, trung; trong|他 在 三 个 人 中 最 高 。|Trong ba người anh ấy cao nhất.
+河|sông|这 条 河 很 长 。|Con sông này rất dài.
+打|đánh; gọi (điện); chơi (bóng)|别 打 人 。|Đừng đánh người.
+饭|cơm, bữa ăn|你 吃 饭 了 吗 ？|Bạn ăn cơm chưa?
+天|trời; ngày|今天 天 很 蓝 。|Hôm nay trời rất xanh.
+雨|mưa|外面 下 大 雨 了 。|Bên ngoài mưa to rồi.
+严谨|chặt chẽ, nghiêm cẩn|他 的 工作 态度 很 严谨 。|Thái độ làm việc của anh ấy rất nghiêm cẩn.
+措辞|cách dùng từ|这 封 信 的 措辞 很 礼貌 。|Cách dùng từ trong lá thư này rất lịch sự.
+雷同|giống hệt, trùng lặp|这 两 篇 文章 内容 雷同 。|Nội dung hai bài viết này giống hệt nhau.
+得体|đúng mực, phù hợp|她 的 回答 很 得体 。|Câu trả lời của cô ấy rất đúng mực.
+萎缩|co lại, teo lại|市场 正在 萎缩 。|Thị trường đang co hẹp.
+科技|khoa học kỹ thuật|科技 改变 生活 。|Khoa học kỹ thuật thay đổi cuộc sống.
+克隆|nhân bản|科学家 克隆 了 一 只 羊 。|Các nhà khoa học đã nhân bản một con cừu.
+栖息|cư trú, đậu (chim)|很 多 鸟 栖息 在 这里 。|Nhiều loài chim cư trú ở đây.
+委婉|uyển chuyển, khéo léo|他 委婉 地 拒绝 了 。|Anh ấy từ chối khéo.
+含蓄|kín đáo, hàm súc|她 的 表达 很 含蓄 。|Cách diễn đạt của cô ấy rất kín đáo.
+人情|tình người, ân tình|他 很 懂 人情 。|Anh ấy rất hiểu tình người.
+连贯|mạch lạc, liền mạch|你 的 文章 不 太 连贯 。|Bài viết của bạn chưa được mạch lạc.
+开端|sự mở đầu|这 是 一 个 好 的 开端 。|Đây là một khởi đầu tốt.

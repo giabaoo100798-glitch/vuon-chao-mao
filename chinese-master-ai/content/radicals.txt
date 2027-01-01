@@ -1,0 +1,215 @@
+# số|bộ|dạng khác|tên|nghĩa|số nét
+1|一||Nhất|số một|1
+2|丨||Cổn|nét sổ|1
+3|丶||Chủ|nét chấm|1
+4|丿|乀 乁|Phiệt|nét phẩy|1
+5|乙|乚 乛 ⺄|Ất|can thứ hai, nét cong|1
+6|亅||Quyết|nét sổ có móc|1
+7|二||Nhị|số hai|2
+8|亠||Đầu|nắp đỉnh|2
+9|人|亻 𠆢|Nhân|người|2
+10|儿||Nhân đi|chân người, trẻ con|2
+11|入||Nhập|vào|2
+12|八|丷|Bát|số tám, chia ra|2
+13|冂||Quynh|vùng biên xa|2
+14|冖||Mịch|trùm khăn|2
+15|冫||Băng|nước đá, lạnh|2
+16|几||Kỷ|ghế dựa, bàn nhỏ|2
+17|凵||Khảm|há miệng, hố|2
+18|刀|刂 ⺈|Đao|con dao|2
+19|力||Lực|sức lực|2
+20|勹||Bao|bao bọc|2
+21|匕||Chuỷ|cái thìa, dao găm|2
+22|匚||Phương|tủ đựng|2
+23|匸||Hệ|che đậy|2
+24|十||Thập|số mười|2
+25|卜|⺊|Bốc|xem bói|2
+26|卩|㔾|Tiết|đốt tre, dấu ấn|2
+27|厂||Hán|sườn núi|2
+28|厶||Tư|riêng tư|2
+29|又||Hựu|bàn tay, lại nữa|2
+30|口||Khẩu|miệng|3
+31|囗||Vi|vây quanh|3
+32|土||Thổ|đất|3
+33|士||Sĩ|kẻ sĩ|3
+34|夂||Truy|đến sau|3
+35|夊||Tuy|đi chậm|3
+36|夕||Tịch|buổi tối|3
+37|大||Đại|to lớn|3
+38|女||Nữ|phụ nữ|3
+39|子||Tử|con|3
+40|宀||Miên|mái nhà|3
+41|寸||Thốn|tấc (đo), bàn tay|3
+42|小|⺌ ⺍|Tiểu|nhỏ bé|3
+43|尢|尣|Uông|yếu đuối, què|3
+44|尸||Thi|thân người, xác|3
+45|屮||Triệt|mầm cỏ|3
+46|山||Sơn|núi|3
+47|巛|川 巜|Xuyên|sông ngòi|3
+48|工||Công|việc, thợ|3
+49|己|已 巳|Kỷ|bản thân|3
+50|巾||Cân|cái khăn|3
+51|干||Can|can dự, khô|3
+52|幺||Yêu|nhỏ nhắn, sợi tơ|3
+53|广||Nghiễm|mái nhà lớn|3
+54|廴||Dẫn|bước dài|3
+55|廾||Củng|chắp hai tay|3
+56|弋||Dặc|bắn, cái cọc|3
+57|弓||Cung|cái cung|3
+58|彐|彑 ⺕|Kệ|đầu con nhím|3
+59|彡||Sam|lông, tóc dài|3
+60|彳||Xích|bước chân trái|3
+61|心|忄 ⺗|Tâm|trái tim, tấm lòng|4
+62|戈||Qua|cây giáo|4
+63|戶|户|Hộ|cửa một cánh|4
+64|手|扌 龵|Thủ|bàn tay|4
+65|支||Chi|cành, chống|4
+66|攴|攵|Phộc|đánh khẽ|4
+67|文||Văn|chữ viết|4
+68|斗||Đẩu|cái đấu đong|4
+69|斤||Cân|cái rìu|4
+70|方||Phương|vuông|4
+71|无|旡|Vô|không|4
+72|日||Nhật|mặt trời, ngày|4
+73|曰||Viết|nói rằng|4
+74|月||Nguyệt|mặt trăng, tháng|4
+75|木||Mộc|cây, gỗ|4
+76|欠||Khiếm|ngáp, thiếu|4
+77|止||Chỉ|dừng lại|4
+78|歹|歺|Đãi|xấu, chết|4
+79|殳||Thù|binh khí dài|4
+80|毋|母|Vô|chớ, đừng|4
+81|比||Tỷ|so sánh|4
+82|毛||Mao|lông|4
+83|氏||Thị|họ|4
+84|气||Khí|hơi nước|4
+85|水|氵 氺|Thuỷ|nước|4
+86|火|灬|Hoả|lửa|4
+87|爪|爫|Trảo|móng vuốt|4
+88|父||Phụ|cha|4
+89|爻||Hào|hào quẻ dịch|4
+90|爿|丬|Tường|mảnh gỗ, giường|4
+91|片||Phiến|mảnh, tấm|4
+92|牙||Nha|răng|4
+93|牛|牜 ⺧|Ngưu|con trâu, bò|4
+94|犬|犭|Khuyển|con chó|4
+95|玄||Huyền|đen huyền, huyền bí|5
+96|玉|王 ⺩|Ngọc|đá quý|5
+97|瓜||Qua|quả dưa|5
+98|瓦||Ngoã|ngói|5
+99|甘||Cam|ngọt|5
+100|生||Sinh|sinh sống, mọc|5
+101|用||Dụng|dùng|5
+102|田||Điền|ruộng|5
+103|疋|⺪|Sơ|chân; tấm (vải)|5
+104|疒||Nạch|bệnh tật|5
+105|癶||Bát|gạt ngược lại, chân dạng|5
+106|白||Bạch|trắng|5
+107|皮||Bì|da|5
+108|皿||Mãnh|bát đĩa|5
+109|目|罒|Mục|mắt|5
+110|矛||Mâu|cây giáo dài|5
+111|矢||Thỉ|mũi tên|5
+112|石||Thạch|đá|5
+113|示|礻|Thị|thần linh, cúng tế|5
+114|禸||Nhựu|vết chân thú|5
+115|禾||Hoà|cây lúa|5
+116|穴||Huyệt|hang lỗ|5
+117|立||Lập|đứng|5
+118|竹|⺮|Trúc|tre|6
+119|米||Mễ|gạo|6
+120|糸|纟 糹|Mịch|sợi tơ|6
+121|缶||Phẫu|đồ sành|6
+122|网|罒 ⺳ 罓|Võng|cái lưới|6
+123|羊|⺶ ⺷|Dương|con dê, cừu|6
+124|羽||Vũ|lông vũ|6
+125|老|耂|Lão|già|6
+126|而||Nhi|mà, và|6
+127|耒||Lỗi|cái cày|6
+128|耳||Nhĩ|tai|6
+129|聿|肀|Duật|cây bút|6
+130|肉|⺼|Nhục|thịt|6
+131|臣||Thần|bề tôi|6
+132|自||Tự|tự mình, mũi|6
+133|至||Chí|đến|6
+134|臼||Cữu|cối giã|6
+135|舌||Thiệt|lưỡi|6
+136|舛||Suyễn|sai lầm|6
+137|舟||Chu|thuyền|6
+138|艮||Cấn|quẻ Cấn, bền cứng|6
+139|色||Sắc|màu sắc|6
+140|艸|艹 ⺿|Thảo|cỏ|6
+141|虍||Hô|vằn hổ|6
+142|虫||Trùng|sâu bọ|6
+143|血||Huyết|máu|6
+144|行||Hành|đi|6
+145|衣|衤|Y|áo|6
+146|襾|西 覀|Á|che đậy|6
+147|見|见|Kiến|nhìn thấy|4
+148|角||Giác|sừng, góc|7
+149|言|讠|Ngôn|lời nói|7
+150|谷||Cốc|khe núi, thung lũng|7
+151|豆||Đậu|hạt đậu|7
+152|豕||Thỉ|con lợn|7
+153|豸||Trãi|loài thú không chân|7
+154|貝|贝|Bối|vỏ sò, tiền của|4
+155|赤||Xích|màu đỏ|7
+156|走||Tẩu|chạy, đi|7
+157|足|⻊|Túc|chân|7
+158|身||Thân|thân thể|7
+159|車|车|Xa|xe|4
+160|辛||Tân|cay, vất vả|7
+161|辰||Thần|chi Thìn, buổi sớm|7
+162|辵|辶 ⻌|Sước|bước đi|7
+163|邑|阝|Ấp|vùng đất (阝 bên phải)|7
+164|酉||Dậu|vò rượu|7
+165|釆||Biện|phân biệt|7
+166|里||Lý|dặm, làng|7
+167|金|钅 釒|Kim|kim loại, vàng|8
+168|長|长 镸|Trường|dài|4
+169|門|门|Môn|cửa hai cánh|3
+170|阜|阝|Phụ|gò đất (阝 bên trái)|8
+171|隶||Đãi|kịp đến|8
+172|隹||Chuy|chim đuôi ngắn|8
+173|雨|⻗|Vũ|mưa|8
+174|青|靑|Thanh|màu xanh|8
+175|非||Phi|không phải|8
+176|面||Diện|mặt|9
+177|革||Cách|da thú thuộc|9
+178|韋|韦|Vi|da đã thuộc|4
+179|韭||Cửu|rau hẹ|9
+180|音||Âm|âm thanh|9
+181|頁|页|Hiệt|đầu, trang giấy|6
+182|風|风|Phong|gió|4
+183|飛|飞|Phi|bay|3
+184|食|饣 飠|Thực|ăn|9
+185|首||Thủ|đầu|9
+186|香||Hương|mùi thơm|9
+187|馬|马|Mã|con ngựa|3
+188|骨||Cốt|xương|9
+189|高||Cao|cao|10
+190|髟||Tiêu|tóc dài|10
+191|鬥|斗|Đấu|đánh nhau|10
+192|鬯||Sưởng|rượu nếp|10
+193|鬲||Cách|nồi, chõ|10
+194|鬼||Quỷ|ma quỷ|9
+195|魚|鱼|Ngư|con cá|8
+196|鳥|鸟|Điểu|con chim|5
+197|鹵|卤|Lỗ|đất mặn|7
+198|鹿||Lộc|con hươu|11
+199|麥|麦|Mạch|lúa mạch|7
+200|麻||Ma|cây gai|11
+201|黃|黄|Hoàng|màu vàng|11
+202|黍||Thử|lúa nếp|12
+203|黑||Hắc|màu đen|12
+204|黹||Chỉ|may vá|12
+205|黽|黾|Mãnh|con ếch|8
+206|鼎||Đỉnh|cái vạc|12
+207|鼓||Cổ|cái trống|13
+208|鼠||Thử|con chuột|13
+209|鼻||Tỵ|cái mũi|14
+210|齊|齐|Tề|ngang bằng|6
+211|齒|齿|Xỉ|răng|8
+212|龍|龙|Long|con rồng|5
+213|龜|龟|Quy|con rùa|7
+214|龠||Dược|sáo ba lỗ|17

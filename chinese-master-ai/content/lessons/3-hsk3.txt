@@ -63,7 +63,7 @@ Nam: 好 ， 我 一定 努力 ！ | Vâng, em nhất định sẽ cố gắng!
 * 先…然后…最后… :: Trước tiên… sau đó… cuối cùng…: dùng để nói trình tự công việc.
 + 我们 先 开会 ， 然后 一起 吃饭 。 | Chúng ta họp trước rồi cùng đi ăn.
 * Xin phép với 可以…吗? :: 我 可以 请 一 天 假 吗? = Tôi xin nghỉ một ngày được không? 请假 là động từ ly hợp: 请 两 天 假, không nói 请假两天.
-+ 我 想 请 两 天 假 。 | Tôi muốn xin nghỉ hai ngày.
++ 我 想 请 两 天 假{jià} 。 | Tôi muốn xin nghỉ hai ngày.
 ~ Nhận việc buổi sáng
 Quản lý Trương: 今天 的 会议 很 重要 ， 别 迟到 。 | Cuộc họp hôm nay rất quan trọng, đừng đến muộn.
 Lan: 好 的 。 我 先 做 什么 ？ | Vâng. Tôi làm gì trước ạ?

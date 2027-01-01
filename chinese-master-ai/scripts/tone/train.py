@@ -68,11 +68,13 @@ is_sent = lambda r: r['s'].startswith('câu:')
 texts = sorted({r['t'] for r in rows if is_sent(r)}); held_texts = set(texts[::4])
 held = [r for r in rows if r['s'] in HELD]
 held_s = [r for r in rows if is_sent(r) and r['t'] in held_texts]
-tr = [r for r in rows if r['s'] not in HELD and not (is_sent(r) and r['t'] in held_texts)]
-M = train(tr)
-report(M, [r for r in tr if not is_sent(r)], 'huấn luyện (từ)')
-report(M, held, 'người nói chưa gặp')
-if held_s: report(M, held_s, 'câu dài chưa gặp')
+tr_w = [r for r in rows if r['s'] not in HELD and not is_sent(r)]
+tr_s = [r for r in rows if r['s'] not in HELD and not (is_sent(r) and r['t'] in held_texts)]
+Mw = train(tr_w)
+report(Mw, tr_w, 'từ: huấn luyện')
+report(Mw, held, 'từ: người nói mới')
+Ms = train(tr_s) if held_s else Mw
+if held_s: report(Ms, held_s, 'câu dài: câu mới')
 
 def gate(M, rs, name, lo, hi):
     """Tỉ lệ báo lỗi oan trên giọng chuẩn, và tỉ lệ bắt được lỗi khi thanh mong đợi bị tráo."""
@@ -81,13 +83,15 @@ def gate(M, rs, name, lo, hi):
     flag = lambda want: (p[np.arange(len(want)), want] < lo) & (p.max(1) > hi) & (want < 4)
     k = Y < 4; wrong = (Y + rng.integers(1, 4, len(Y))) % 4
     print(f'{name}: ngưỡng p<{lo} & top>{hi}: báo oan={flag(Y)[k].mean():.3f}  bắt lỗi={flag(wrong)[k].mean():.3f}')
-for lo, hi in ((.5, 0), (.3, .5), (.2, .5), (.12, .6), (.08, .7)):
-    gate(M, held, 'từ ', lo, hi)
-    if held_s: gate(M, held_s, 'câu', lo, hi)
+for lo, hi in ((.3, .5), (.2, .5), (.12, .6), (.08, .7)):
+    gate(Mw, held, 'từ ', lo, hi)
+    if held_s: gate(Ms, held_s, 'câu', lo, hi)
 # Mô hình xuất bản: dùng toàn bộ dữ liệu.
-mu, sd, P = train(rows)
 f = lambda a: json.dumps(np.round(a, 4).tolist(), separators=(',', ':'))
+def emit(name, M):
+    mu, sd, P = M
+    return (f'export const {name}: ToneModel = {{\n  mean: {f(mu)},\n  std: {f(sd)},\n  w1: {f(P[0])},\n  b1: {f(P[1])},\n  w2: {f(P[2])},\n  b2: {f(P[3])},\n}}\n')
 open(sys.argv[2], 'w').write(
     '// TỆP SINH TỰ ĐỘNG bởi scripts/tone/train.py – không sửa tay.\n'
-    'export const TONE_MODEL: { mean: number[]; std: number[]; w1: number[][]; b1: number[]; w2: number[][]; b2: number[] } = {\n'
-    f'  mean: {f(mu)},\n  std: {f(sd)},\n  w1: {f(P[0])},\n  b1: {f(P[1])},\n  w2: {f(P[2])},\n  b2: {f(P[3])},\n}}\n')
+    'export interface ToneModel { mean: number[]; std: number[]; w1: number[][]; b1: number[]; w2: number[][]; b2: number[] }\n'
+    + emit('WORD_MODEL', train([r for r in rows if not is_sent(r)])) + emit('SENTENCE_MODEL', train(rows)))

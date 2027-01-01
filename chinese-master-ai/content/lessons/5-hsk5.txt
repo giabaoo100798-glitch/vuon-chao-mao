@@ -46,8 +46,8 @@ Nam: 你 说 得 对 ， 周末 我 回去 陪陪 他 。 | Bạn nói đúng, c
 # hsk5-04 | Lễ tết truyền thống | 传统节日
 > Kể về Tết và phong tục; So sánh Tết Việt – Trung
 = 除夕 元旦 风俗 庆祝 鞭炮 祝福 传统 团 恭喜 象征 长辈 馒头 宴会 热烈 流传
-* 以…为… :: Lấy… làm…: 以 家庭 为 中心 = lấy gia đình làm trung tâm.
-+ 北方 人 以 面食 为 主 。 | Người miền Bắc ăn đồ làm từ bột mì là chính.
+* 以…为… :: Lấy… làm…: 以 家庭 为{wéi} 中心 = lấy gia đình làm trung tâm.
++ 北方 人 以 面食 为{wéi} 主 。 | Người miền Bắc ăn đồ làm từ bột mì là chính.
 * 凡是…都… / 不管…都… :: 凡是 = phàm là, tất cả những gì: 凡是 客人 都 要 热情 招待.
 + 凡是 来 的 客人 ， 奶奶 都 热情 招待 。 | Hễ khách nào đến bà cũng tiếp đãi nhiệt tình.
 ~ So sánh Tết

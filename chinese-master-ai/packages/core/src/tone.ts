@@ -1,4 +1,4 @@
-import { TONE_MODEL } from './tone-model.ts'
+import { SENTENCE_MODEL, WORD_MODEL, type ToneModel } from './tone-model.ts'
 import { type PitchTrack, medianSemitone, semitone } from './pitch.ts'
 
 export type Tone = 1 | 2 | 3 | 4 | 5
@@ -179,9 +179,9 @@ export function toneFeatures(
   ]
 }
 
-/** Mạng nơ-ron nhỏ một lớp ẩn, trọng số huấn luyện bằng scripts/train-tone.py. */
-export function classifyTone(features: number[]): [number, number, number, number, number] {
-  const { mean, std, w1, b1, w2, b2 } = TONE_MODEL
+/** Mạng nơ-ron nhỏ một lớp ẩn, trọng số huấn luyện bằng scripts/tone/train.py. */
+export function classifyTone(features: number[], model: ToneModel = WORD_MODEL): [number, number, number, number, number] {
+  const { mean, std, w1, b1, w2, b2 } = model
   const x = features.map((v, i) => (v - mean[i]!) / std[i]!)
   const h = b1.map((b, j) => Math.tanh(x.reduce((s, v, i) => s + v * w1[i]![j]!, b)))
   const z = b2.map((b, k) => h.reduce((s, v, j) => s + v * w2[j]![k]!, b))
@@ -211,16 +211,19 @@ export function scoreTones(t: PitchTrack, expected: Tone[], register?: number | 
   const own = medianSemitone(t)
   const reg = register != null && own != null ? (expected.length >= 4 ? (register + 2 * own) / 3 : (2 * register + own) / 3) : (own ?? 0)
   const contours = segs.map((s) => contour(t, s))
+  const long = expected.length > 4
   return segs.map((segment, i) => {
     const want = expected[i]!
     const f = toneFeatures(t, segs, contours, i, reg)
     if (!f) return { expected: want, heard: null, score: want === 5 ? 70 : 0, contour: null, segment }
-    const p = classifyTone(f)
+    const p = classifyTone(f, long ? SENTENCE_MODEL : WORD_MODEL)
     const top = Math.max(...p)
-    const heard = (p.indexOf(top) + 1) as Tone
-    const rel = p[want - 1]! / top
-    // Đúng thanh: 75–100 theo độ chắc chắn. Sai thanh: dưới 65 theo mức độ gần đúng.
-    const score = heard === want ? 75 + 25 * Math.min(1, top / 0.9) : 65 * Math.sqrt(rel)
+    const pw = p[want - 1]!
+    // Chỉ kết luận sai khi đủ chắc chắn: báo lỗi oan làm người học mất niềm tin hơn là bỏ sót.
+    // Ngưỡng chọn theo bảng đo của train.py; câu dài nối âm nhiều nên thận trọng hơn hẳn.
+    const wrong = long ? pw < 0.12 && top > 0.6 : pw < 0.3 && top > 0.5
+    const heard = wrong ? (p.indexOf(top) + 1) as Tone : want
+    const score = wrong ? 65 * Math.sqrt(pw / top) : 75 + 25 * Math.min(1, pw / top)
     return { expected: want, heard, score: Math.round(score), contour: contours[i]!, segment }
   })
 }
