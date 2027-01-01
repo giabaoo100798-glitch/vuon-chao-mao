@@ -1,0 +1,6 @@
+{$DOMAIN} {
+	# Không nén luồng trả lời của gia sư để chữ hiện ra ngay.
+	@nen not path /api/ai/chat
+	encode @nen zstd gzip
+	reverse_proxy app:8787
+}
