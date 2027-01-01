@@ -1,0 +1,114 @@
+# hsk6-01 | Văn nói và văn viết | 口语与书面语
+> Nhận biết từ văn viết; Chuyển câu nói sang văn phong trang trọng
+= 书面 简要 阐述 表态 致辞 严谨 恰当 措辞 雷同 得体 郑重
+* Các cặp từ nói – viết :: 因为 → 由于/鉴于; 所以 → 因此/故; 如果 → 若/倘若; 和 → 与/及; 给 → 予以; 用 → 以; 在 → 于; 到 → 至; 不 → 未/勿/无.
++ 会议 将 于 明日 九 时 举行 。 | Cuộc họp sẽ được tổ chức lúc 9 giờ ngày mai.
++ 鉴于 目前 的 情况 ， 计划 予以 调整 。 | Xét tình hình hiện tại, kế hoạch được điều chỉnh.
+* 倘若 / 若…则… :: Nếu… thì… (văn viết): 若 有 疑问，则 请 联系 我们.
++ 倘若 双方 意见 不 一致 ， 则 需 重新 讨论 。 | Nếu hai bên không thống nhất thì cần thảo luận lại.
+~ Sửa bài phát biểu
+Lan: 我 的 致辞 写 得 怎么样 ？ | Bài phát biểu của tôi viết thế nào?
+Thầy Vương: 内容 不错 ， 但是 措辞 还 不 够 得体 。 | Nội dung khá, nhưng dùng từ chưa đủ trang trọng.
+Lan: 比如 哪里 ？ | Ví dụ chỗ nào ạ?
+Thầy Vương: “ 我们 想 谢谢 大家 ” 可以 改成 “ 谨 向 各位 致以 衷心 的 感谢 ” 。 | “Chúng tôi muốn cảm ơn mọi người” có thể đổi thành “Xin gửi tới quý vị lời cảm ơn chân thành”.
+Lan: 明白 了 ， 书面语 果然 更 郑重 。 | Em hiểu rồi, văn viết quả nhiên trang trọng hơn.
+
+# hsk6-02 | Kinh tế và thị trường | 经济形势
+> Đọc hiểu tin kinh tế; Dùng 鉴于, 以致
+= 通货膨胀 供给 需求 资本 投机 垄断 亏待 盈利 财务 收益 萎缩 复兴
+* 以致 và 以便 :: 以致 = đến nỗi (kết quả xấu). 以便 = để tiện (mục đích). Đều đứng đầu vế hai.
++ 他 太 疲劳 ， 以致 在 会议 上 睡着 了 。 | Anh ấy quá mệt đến nỗi ngủ gật trong cuộc họp.
++ 请 留下 电话 ， 以便 我们 联系 您 。 | Xin để lại số điện thoại để tiện chúng tôi liên hệ.
+* 与日俱增 và cách nói tăng giảm :: 增长 了 两 倍 = tăng THÊM hai lần (gấp ba); 增长 到 两 倍 = tăng lên gấp đôi. Rất hay bị hiểu nhầm trong báo cáo.
++ 今年 的 订单 增长 到 去年 的 两 倍 。 | Đơn hàng năm nay tăng lên gấp đôi năm ngoái.
+~ Trao đổi báo cáo quý
+Giám đốc: 这 个 季度 的 盈利 情况 如何 ？ | Tình hình lợi nhuận quý này ra sao?
+Lan: 受 通货膨胀 影响 ， 收益 比 上 季度 下降 了 百分之五 。 | Do lạm phát, doanh lợi giảm 5% so với quý trước.
+Giám đốc: 市场 需求 呢 ？ | Còn nhu cầu thị trường?
+Lan: 需求 稳定 ， 但是 原料 的 供给 不足 。 | Nhu cầu ổn định, nhưng nguồn cung nguyên liệu thiếu.
+Giám đốc: 尽快 拿出 方案 ， 以便 下周 讨论 。 | Sớm đưa ra phương án để tuần sau bàn.
+
+# hsk6-03 | Đạo đức nghề nghiệp | 职业道德
+> Thảo luận tình huống khó xử; Dùng 固然, 反之
+= 廉洁 贿赂 职务 责怪 隐瞒 坦白 正义 诚挚 公正 泄露 机密 惩罚
+* 固然…但(是)… :: Cố nhiên… nhưng…: thừa nhận A rồi nhấn B quan trọng hơn.
++ 速度 固然 重要 ， 但 安全 更 重要 。 | Tốc độ cố nhiên quan trọng, nhưng an toàn quan trọng hơn.
+* 反之 :: Ngược lại thì: 努力 就 会 进步，反之 则 会 落后.
++ 诚实 会 赢得 信任 ， 反之 则 会 失去 一切 。 | Trung thực sẽ được tin tưởng, ngược lại sẽ mất tất cả.
+~ Tình huống khó xử
+Tiểu Vương: 我 发现 同事 隐瞒 了 一 个 严重 的 错误 。 | Tôi phát hiện đồng nghiệp giấu một lỗi nghiêm trọng.
+Lan: 你 打算 怎么 处理 ？ | Anh định xử lý thế nào?
+Tiểu Vương: 友谊 固然 重要 ， 但 责任 更 重 。 | Tình bạn cố nhiên quan trọng, nhưng trách nhiệm nặng hơn.
+Lan: 你 可以 先 劝 他 坦白 。 | Anh có thể khuyên anh ấy tự thú nhận trước.
+Tiểu Vương: 好 ， 如果 他 不 肯 ， 我 再 向 领导 报告 。 | Được, nếu anh ấy không chịu, tôi sẽ báo cáo lãnh đạo.
+
+# hsk6-04 | Khoa học và tương lai | 科技前沿
+> Trình bày vấn đề khoa học; Dùng 之所以…是因为…
+= 科技 探索 克隆 基因 能源 人工 智能 实施 弊端 卫星 前景 革命 尖端
+* 之所以…是因为… :: Sở dĩ… là vì…: nêu kết quả trước, nguyên nhân sau.
++ 他 之所以 成功 ， 是 因为 从不 放弃 。 | Sở dĩ anh ấy thành công là vì không bao giờ bỏ cuộc.
+* 无非 / 不外乎 :: Chẳng qua chỉ là: 他 来 无非 是 想 借钱.
++ 争论 的 焦点 无非 是 安全 问题 。 | Tâm điểm tranh luận chẳng qua là vấn đề an toàn.
+~ Phỏng vấn nhà khoa học
+Phóng viên: 人工智能 会 代替 人类 吗 ？ | Trí tuệ nhân tạo sẽ thay thế con người chứ?
+Giáo sư: 它 只是 工具 ， 关键 在于 人 怎么 使用 。 | Nó chỉ là công cụ, mấu chốt là con người dùng thế nào.
+Phóng viên: 您 认为 它 有 哪些 弊端 ？ | Theo giáo sư nó có những mặt hại nào?
+Giáo sư: 可能 泄露 个人 信息 ， 所以 必须 有 法律 限制 。 | Có thể làm lộ thông tin cá nhân, nên phải có luật hạn chế.
+Phóng viên: 谢谢 ， 我们 期待 它 美好 的 前景 。 | Cảm ơn giáo sư, chúng tôi mong chờ triển vọng tốt đẹp của nó.
+
+# hsk6-05 | Thành ngữ bốn chữ trong giao tiếp | 四字成语
+> Dùng đúng 8 thành ngữ thông dụng; Tránh dùng sai sắc thái
+= 一举两得 半途而废 精益求精 实事求是 画蛇添足 供不应求 力所能及 总而言之 小心翼翼 理所当然
+* Vị trí của thành ngữ :: Thành ngữ có thể làm vị ngữ (他 做事 半途而废), định ngữ + 的 (力所能及 的 事), trạng ngữ + 地 (小心翼翼 地 打开).
++ 学习 最 怕 半途而废 。 | Học tập sợ nhất là bỏ dở giữa chừng.
++ 请 做 一些 力所能及 的 事 。 | Hãy làm những việc trong khả năng.
+* Sắc thái khen – chê :: 精益求精 (đã tốt còn muốn tốt hơn) là khen; 画蛇添足 (vẽ rắn thêm chân) là chê việc thừa. Dùng nhầm sẽ gây hiểu lầm.
++ 产品 很 受 欢迎 ， 已经 供不应求 了 。 | Sản phẩm rất được ưa chuộng, đã cung không đủ cầu.
+~ Họp cải tiến sản phẩm
+Kỹ sư: 我 建议 再 加 一 个 功能 。 | Tôi đề nghị thêm một chức năng nữa.
+Giám đốc: 这样 会 不 会 画蛇添足 ？ | Như vậy có thành vẽ rắn thêm chân không?
+Kỹ sư: 不会 ， 既 省 时间 又 省 材料 ， 一举两得 。 | Không đâu, vừa tiết kiệm thời gian vừa tiết kiệm vật liệu, một công đôi việc.
+Giám đốc: 好 ， 我们 要 精益求精 。 | Được, chúng ta phải không ngừng hoàn thiện.
+Kỹ sư: 总而言之 ， 一切 要 实事求是 。 | Tóm lại, mọi thứ phải dựa trên thực tế.
+
+# hsk6-06 | Thiên nhiên và sinh thái | 生态平衡
+> Mô tả hiện tượng thiên nhiên; Dùng câu dài có định ngữ
+= 生态 平原 濒临 灭亡 栖息 资源 沼泽 水利 灾难 繁殖 干旱 侵略
+* Định ngữ dài :: Tiếng Trung đặt TOÀN BỘ phần bổ nghĩa trước danh từ: 昨天 在 会议 上 发言 的 那 位 专家 = vị chuyên gia đã phát biểu tại cuộc họp hôm qua. Khi dịch sang Việt, dịch danh từ trước.
++ 栖息 在 这 片 沼泽 的 鸟类 越来越 少 。 | Các loài chim sống ở vùng đầm lầy này ngày càng ít.
+* 濒临 + danh từ xấu :: Bên bờ…: 濒临 灭亡, 濒临 破产.
++ 这 种 动物 已经 濒临 灭亡 。 | Loài động vật này đã bên bờ tuyệt chủng.
+~ Chương trình khoa học
+Người dẫn: 为什么 这 片 平原 会 出现 干旱 ？ | Vì sao vùng đồng bằng này lại bị hạn hán?
+Chuyên gia: 由于 过度 开发 ， 生态 失去 了 平衡 。 | Do khai thác quá mức, hệ sinh thái mất cân bằng.
+Người dẫn: 对 动物 有 什么 影响 ？ | Ảnh hưởng gì đến động vật?
+Chuyên gia: 很 多 动物 无法 繁殖 ， 甚至 濒临 灭亡 。 | Nhiều loài không thể sinh sản, thậm chí bên bờ tuyệt chủng.
+Người dẫn: 保护 资源 ， 人人 有 责 。 | Bảo vệ tài nguyên là trách nhiệm của mỗi người.
+
+# hsk6-07 | Văn hoá ứng xử | 人情世故
+> Hiểu cách nói vòng, nói giảm; Từ chối khéo
+= 面子 客户 委婉 含蓄 谦逊 见闻 人情 和蔼 周折 冒犯 款待 慷慨
+* Nghe ẩn ý :: 我 考虑 考虑 thường là từ chối khéo; 改天 请 你 吃饭 có thể chỉ là lời xã giao; 还 可以 thường nghĩa là “không tốt lắm”. Hãy xem ngữ cảnh.
++ 他 说 “ 再 考虑 考虑 ” ， 其实 是 委婉 地 拒绝 。 | Anh ấy nói “để nghĩ thêm”, thực ra là từ chối khéo.
+* 不免 / 未免 :: 不免 = khó tránh khỏi; 未免 = có phần quá (chê nhẹ): 这样 做 未免 太 冒犯 人 了.
++ 第一 次 见 客户 ， 不免 有些 紧张 。 | Lần đầu gặp khách hàng, khó tránh khỏi hơi căng thẳng.
+~ Từ chối khéo lời mời
+Khách hàng: 今晚 我 做东 ， 请 各位 务必 赏光 。 | Tối nay tôi mời, mong các vị nhất định nể mặt.
+Lan: 您 太 客气 了 ， 承蒙 款待 ， 实在 不 好意思 。 | Anh khách sáo quá, được anh tiếp đãi chúng tôi thật ngại.
+Khách hàng: 哪里 哪里 ， 大家 都 是 朋友 。 | Đâu có đâu có, đều là bạn bè cả.
+Lan: 只是 今晚 要 赶 报告 ， 改天 我们 回请 您 。 | Chỉ là tối nay phải kịp làm báo cáo, hôm khác chúng tôi mời lại anh.
+Khách hàng: 好 ， 工作 要紧 ， 改天 再 聚 。 | Được, công việc quan trọng, hôm khác gặp nhau.
+
+# hsk6-08 | Viết tóm tắt (缩写) HSK 6 | 缩写技巧
+> Nắm kỹ thuật viết tóm tắt 400 chữ; Thực hành với đoạn mẫu
+= 概括 简要 情节 主题 要点 省略 连贯 开端 结局 线索 层次
+* Quy tắc bài 缩写 :: Đọc đoạn ~1000 chữ trong 10 phút, viết lại khoảng 400 chữ trong 35 phút. Giữ: thời gian, địa điểm, nhân vật, mở đầu, diễn biến, kết cục. Bỏ: lời thoại, ví dụ, miêu tả. Không thêm ý kiến cá nhân.
++ 缩写 时 应该 省略 细节 ， 保留 主要 情节 。 | Khi tóm tắt nên lược chi tiết, giữ tình tiết chính.
+* Đổi lời thoại thành lời kể :: “我 不 去!” 他 说 → 他 表示 不 去. Dùng 表示, 认为, 建议, 拒绝, 答应 thay cho trích dẫn.
++ 经理 建议 他 先 休息 几 天 。 | Quản lý đề nghị anh ấy nghỉ vài ngày trước đã.
+~ Thầy hướng dẫn viết
+Nam: 老师 ， 我 总是 写 得 太 长 。 | Thưa thầy, em luôn viết quá dài.
+Thầy Vương: 先 找出 故事 的 开端 、 发展 和 结局 。 | Trước hết tìm ra mở đầu, diễn biến và kết cục.
+Nam: 人物 的 对话 要 写 吗 ？ | Lời thoại nhân vật có cần viết không?
+Thầy Vương: 不用 ， 用 一 句 话 概括 就 行 。 | Không cần, khái quát bằng một câu là được.
+Nam: 明白 了 ， 我 再 写 一 遍 。 | Em hiểu rồi, em viết lại lần nữa.

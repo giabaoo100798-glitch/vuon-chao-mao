@@ -1,0 +1,162 @@
+# hsk1-01 | Bạn tên là gì? | 你叫什么名字？
+> Giới thiệu tên; Hỏi tên người khác; Nói mình là người nước nào
+= 你 我 叫 什么 名字 是 人 中国 老师 学生 他 她 认识 高兴
+* Câu với 是 :: “A 是 B” = A là B. Phủ định: 不是. Chỉ dùng 是 giữa hai danh từ; KHÔNG nói 我是忙 (tôi là bận).
++ 我 是 越南 人 。 | Tôi là người Việt Nam.
++ 他 不 是 老师 ， 他 是 学生 。 | Anh ấy không phải giáo viên, anh ấy là học sinh.
+* Hỏi với 什么 :: 什么 (cái gì) đứng đúng chỗ của câu trả lời, không đảo lên đầu câu – giống tiếng Việt: “Bạn tên là gì?”
++ 你 叫 什么 名字 ？ | Bạn tên là gì?
++ 这 是 什么 ？ | Đây là cái gì?
+~ Ngày đầu đi học
+Vương Phương: 你 好 ！ 你 叫 什么 名字 ？ | Xin chào! Bạn tên là gì?
+Nam: 我 叫 阿南 。 你 呢 ？ | Mình tên Nam. Còn bạn?
+Vương Phương: 我 叫 王芳 。 你 是 哪 国 人 ？ | Mình tên Vương Phương. Bạn là người nước nào?
+Nam: 我 是 越南 人 。 | Mình là người Việt Nam.
+Vương Phương: 认识 你 很 高兴 ！ | Rất vui được quen bạn!
+Nam: 我 也 很 高兴 ！ | Mình cũng rất vui!
+
+# hsk1-02 | Gia đình tôi | 我的家
+> Giới thiệu các thành viên gia đình; Hỏi số người, tuổi tác
+= 家 爸爸 妈妈 儿子 女儿 有 没有 几 个 岁 的 爱 医生 和
+* Sở hữu với 的 :: “A 的 B” = B của A. Trật tự NGƯỢC tiếng Việt: 我 的 书 = sách của tôi. Với người thân có thể bỏ 的: 我 妈妈.
++ 这 是 我 的 书 。 | Đây là sách của tôi.
++ 我 爸爸 是 医生 。 | Bố tôi là bác sĩ.
+* Có và không có :: “có” là 有, phủ định là 没有, KHÔNG nói 不有.
++ 我 有 一 个 儿子 。 | Tôi có một con trai.
++ 他 没有 女儿 。 | Anh ấy không có con gái.
+~ Xem ảnh gia đình
+Lan: 你 家 有 几 个 人 ？ | Nhà bạn có mấy người?
+Tiểu Vương: 我 家 有 四 个 人 ： 爸爸 、 妈妈 、 妹妹 和 我 。 | Nhà mình có bốn người: bố, mẹ, em gái và mình.
+Lan: 你 妹妹 几 岁 ？ | Em gái bạn mấy tuổi?
+Tiểu Vương: 她 九 岁 。 | Em ấy 9 tuổi.
+Lan: 你 爸爸 做 什么 工作 ？ | Bố bạn làm nghề gì?
+Tiểu Vương: 他 是 医生 。 | Bố mình là bác sĩ.
+
+# hsk1-03 | Bây giờ mấy giờ? | 现在几点？
+> Nói giờ, ngày, thứ; Sắp xếp trạng từ thời gian đúng chỗ
+= 现在 点 分钟 今天 明天 昨天 星期 月 号 年 上午 中午 下午 时候 睡觉
+* Nói giờ :: “số + 点” = mấy giờ; thêm “số + 分” cho phút; 半 là rưỡi. 8:30 = 八点半.
++ 现在 八 点 半 。 | Bây giờ 8 giờ rưỡi.
++ 现在 几 点 ？ | Bây giờ mấy giờ?
+* Thời gian đứng trước động từ :: Tiếng Việt nói “Tôi đi làm lúc 7 giờ”, tiếng Trung phải nói “Tôi 7 giờ đi làm”. Thời gian đặt sau chủ ngữ hoặc đầu câu, không đặt cuối câu.
++ 我 七 点 去 工作 。 | Tôi đi làm lúc 7 giờ.
++ 明天 下午 我 没有 时间 。 | Chiều mai tôi không có thời gian.
+~ Hẹn giờ xem phim
+Lan: 今天 星期 几 ？ | Hôm nay thứ mấy?
+Tiểu Vương: 今天 星期五 。 | Hôm nay thứ Sáu.
+Lan: 明天 你 几 点 去 看 电影 ？ | Ngày mai mấy giờ bạn đi xem phim?
+Tiểu Vương: 下午 三 点 。 你 去 吗 ？ | 3 giờ chiều. Bạn đi không?
+Lan: 去 ！ 我们 在 哪儿 见 ？ | Đi! Mình gặp nhau ở đâu?
+Tiểu Vương: 在 学校 前面 。 | Ở trước cổng trường.
+
+# hsk1-04 | Ăn gì, uống gì? | 吃什么？喝什么？
+> Gọi món ăn, đồ uống; Dùng 想, 喜欢, 要
+= 吃 喝 菜 米饭 水 茶 苹果 水果 杯子 想 喜欢 很 饭店 太 热
+* 想 và 喜欢 :: 想 + động từ = muốn làm gì; 喜欢 + danh từ/động từ = thích. Phủ định thêm 不 phía trước.
++ 我 想 喝 茶 。 | Tôi muốn uống trà.
++ 她 不 喜欢 吃 苹果 。 | Cô ấy không thích ăn táo.
+* Câu hỏi với 吗 :: Thêm 吗 vào cuối câu trần thuật để hỏi có/không, không đổi trật tự từ.
++ 你 喝 水 吗 ？ | Bạn uống nước không?
++ 中国 菜 好吃 吗 ？ | Món Trung Quốc ngon không?
+~ Trong quán ăn
+Phục vụ: 您 好 ！ 您 想 吃 什么 ？ | Chào anh! Anh muốn ăn gì?
+Nam: 我 想 吃 米饭 和 中国 菜 。 | Tôi muốn ăn cơm với món Trung Quốc.
+Phục vụ: 您 喝 茶 吗 ？ | Anh uống trà không?
+Nam: 不 喝 茶 ， 请 给 我 一 杯 水 。 | Không uống trà, cho tôi một cốc nước.
+Phục vụ: 好 。 水果 呢 ？ | Vâng. Còn hoa quả thì sao?
+Nam: 我 想 吃 两 个 苹果 。 | Tôi muốn ăn hai quả táo.
+
+# hsk1-05 | Mua sắm | 买东西
+> Hỏi giá, trả giá đơn giản; Dùng lượng từ 个, 块, 本, 件
+= 买 东西 多少 钱 块 商店 衣服 书 本 些 大 小 漂亮 这 那
+* Lượng từ :: Giữa số và danh từ PHẢI có lượng từ: 一 个 人, 两 本 书, 三 件 衣服. Không biết dùng từ nào thì tạm dùng 个.
++ 我 买 三 本 书 。 | Tôi mua ba quyển sách.
++ 这 件 衣服 很 漂亮 。 | Cái áo này rất đẹp.
+* 这 và 那 :: 这 = này, 那 = kia. Đứng TRƯỚC danh từ và cần lượng từ: 这 个 杯子 = cái cốc này.
++ 那 个 杯子 多少 钱 ？ | Cái cốc kia bao nhiêu tiền?
+~ Ở cửa hàng quần áo
+Lan: 请问 ， 这 件 衣服 多少 钱 ？ | Cho hỏi, cái áo này bao nhiêu tiền?
+Người bán: 八十 块 。 | 80 tệ.
+Lan: 太 大 了 ， 有 小 的 吗 ？ | To quá, có cái nhỏ hơn không?
+Người bán: 有 ， 这 件 小 。 | Có, cái này nhỏ.
+Lan: 很 漂亮 ！ 我 买 这 件 。 | Đẹp quá! Tôi mua cái này.
+
+# hsk1-06 | Ở đâu? | 在哪儿？
+> Hỏi vị trí; Dùng 在 và các từ chỉ phương hướng
+= 在 哪儿 里 上 下 前面 后面 桌子 椅子 学校 医院 猫 狗 坐 住
+* 在 chỉ vị trí :: “A 在 + nơi chốn” = A ở đâu. Từ chỉ phương hướng đứng SAU danh từ: 桌子 上 = trên bàn (ngược tiếng Việt).
++ 猫 在 椅子 下面 。 | Con mèo ở dưới ghế.
++ 书 在 桌子 上 。 | Quyển sách ở trên bàn.
+* 在 + nơi chốn + động từ :: Nơi chốn đứng TRƯỚC động từ: 我 在 学校 学习 = Tôi học ở trường.
++ 他 在 医院 工作 。 | Anh ấy làm việc ở bệnh viện.
++ 我 住 在 北京 。 | Tôi sống ở Bắc Kinh.
+~ Tìm con mèo
+Mẹ: 小猫 在 哪儿 ？ | Con mèo con ở đâu?
+Con: 在 桌子 下面 吗 ？ | Ở dưới bàn à?
+Mẹ: 没有 ， 桌子 下面 是 小狗 。 | Không có, dưới bàn là con chó con.
+Con: 看见 了 ！ 它 在 椅子 上 睡觉 。 | Thấy rồi! Nó đang ngủ trên ghế.
+
+# hsk1-07 | Đi lại | 怎么去？
+> Hỏi cách đi; Dùng 怎么 và 坐
+= 去 来 怎么 坐 飞机 出租车 开 回 北京 火车站 会 能 看见 前面
+* Hỏi cách thức với 怎么 :: “怎么 + động từ” = làm thế nào: 怎么 去? = đi bằng cách nào?
++ 你 怎么 去 学校 ？ | Bạn đến trường bằng cách nào?
++ 这 个 字 怎么 写 ？ | Chữ này viết thế nào?
+* 会 và 能 :: 会 = biết làm nhờ học; 能 = có thể (điều kiện, khả năng). 我 会 开车 = tôi biết lái xe; 今天 不 能 开车 = hôm nay không thể lái.
++ 我 会 说 汉语 。 | Tôi biết nói tiếng Trung.
++ 明天 你 能 来 吗 ？ | Ngày mai bạn đến được không?
+~ Ra sân bay
+Nam: 你 明天 怎么 去 北京 ？ | Mai bạn đi Bắc Kinh bằng gì?
+Tiểu Lý: 坐 飞机 去 。 | Đi máy bay.
+Nam: 怎么 去 机场 ？ | Ra sân bay thế nào?
+Tiểu Lý: 坐 出租车 。 | Đi taxi.
+Nam: 什么 时候 回来 ？ | Khi nào về?
+Tiểu Lý: 星期六 回来 。 | Thứ Bảy về.
+
+# hsk1-08 | Thời tiết hôm nay | 天气怎么样？
+> Nói về thời tiết; Dùng 怎么样 và 太…了
+= 天气 怎么样 冷 热 下雨 太 多 少 雪 下 水
+* Câu có tính từ :: Chủ ngữ + 很 + tính từ. KHÔNG dùng 是. 很 ở đây gần như chỉ để nối: 天气 很 好 = thời tiết tốt.
++ 今天 很 冷 。 | Hôm nay lạnh.
++ 昨天 不 热 。 | Hôm qua không nóng.
+* 太…了 :: 太 + tính từ + 了 = quá…: 太 热 了! = Nóng quá! Phủ định 不 太 = không… lắm.
++ 这 个 菜 太 多 了 ！ | Món này nhiều quá!
++ 我 不 太 高兴 。 | Tôi không vui lắm.
+~ Gọi điện hỏi thăm
+Mẹ: 喂 ， 北京 天气 怎么样 ？ | Alo, thời tiết Bắc Kinh thế nào?
+Con: 太 冷 了 ！ 昨天 下雪 了 。 | Lạnh lắm ạ! Hôm qua có tuyết rơi.
+Mẹ: 今天 呢 ？ 下雨 吗 ？ | Còn hôm nay? Có mưa không?
+Con: 不 下雨 ， 天气 很 好 。 | Không mưa, trời đẹp ạ.
+Mẹ: 多 喝 热水 ！ | Nhớ uống nhiều nước ấm!
+
+# hsk1-09 | Học tiếng Trung | 学习汉语
+> Nói về việc học; Dùng 了 chỉ việc đã xảy ra
+= 学习 汉语 字 写 读 说 听 看 书 同学 一点儿 会 做 了 电脑
+* 了 chỉ hoàn thành :: Động từ + 了 + (số lượng) + danh từ: việc đã xong. Phủ định dùng 没 và BỎ 了: 我 没 买 = tôi chưa mua.
++ 我 买 了 一 本 书 。 | Tôi đã mua một quyển sách.
++ 他 没 来 学校 。 | Anh ấy không đến trường.
+* 一点儿 :: “Một chút”. Đứng sau động từ hoặc tính từ: 我 会 说 一点儿 汉语 = Tôi biết nói một chút tiếng Trung.
++ 请 喝 一点儿 茶 。 | Mời uống chút trà.
+~ Hỏi chuyện học hành
+Cô Lý: 你 会 说 汉语 吗 ？ | Em biết nói tiếng Trung không?
+Nam: 会 说 一点儿 。 | Em biết nói một chút ạ.
+Cô Lý: 你 会 写 汉字 吗 ？ | Em biết viết chữ Hán không?
+Nam: 会 写 一些 ， 不 多 。 | Em biết viết vài chữ, không nhiều ạ.
+Cô Lý: 昨天 你 学习 了 几 个 字 ？ | Hôm qua em học được mấy chữ?
+Nam: 我 学习 了 十 个 字 。 | Em học được mười chữ ạ.
+
+# hsk1-10 | Gọi điện và mời bạn | 打电话
+> Nghe và gọi điện; Mời, rủ, đáp lại
+= 打电话 喂 朋友 电影 电视 看 请 谁 都 再见 先生 小姐 说
+* 在 + động từ: đang làm :: “(正)在 + động từ” = đang. 你 在 做 什么? = Bạn đang làm gì? Cuối câu có thể thêm 呢.
++ 我 在 看 电视 呢 。 | Tôi đang xem tivi.
++ 她 在 打电话 。 | Cô ấy đang gọi điện thoại.
+* 都 – đều :: 都 đứng SAU chủ ngữ và TRƯỚC động từ: 我们 都 是 学生 = Chúng tôi đều là học sinh.
++ 他们 都 喜欢 看 电影 。 | Họ đều thích xem phim.
+~ Rủ đi xem phim
+Lan: 喂 ， 你 好 ！ 你 在 做 什么 呢 ？ | Alo, chào bạn! Bạn đang làm gì đấy?
+Tiểu Vương: 我 在 家 看 书 呢 。 | Mình đang đọc sách ở nhà.
+Lan: 我 想 请 你 看 电影 。 | Mình muốn mời bạn đi xem phim.
+Tiểu Vương: 太 好 了 ！ 谁 和 我们 去 ？ | Hay quá! Ai đi cùng mình?
+Lan: 小李 和 小明 都 去 。 | Tiểu Lý và Tiểu Minh đều đi.
+Tiểu Vương: 好 ， 下午 见 ！ | Được, chiều gặp nhé!

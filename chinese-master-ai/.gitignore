@@ -1,0 +1,19 @@
+node_modules/
+models/
+data/
+dist/
+.env
+*.log
+.DS_Store
+# native build output
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/app/src/main/assets/public/
+app/android/local.properties
+app/android/capacitor-cordova-android-plugins/
+app/ios/App/build/
+app/ios/App/App/public/
+app/ios/DerivedData/
+*.keystore
+*.jks

@@ -1,0 +1,177 @@
+# hsk3-01 | Câu chữ 把 | 把门关上
+> Dùng 把 để nói tác động lên đồ vật; Ra chỉ dẫn trong nhà
+= 把 关 灯 空调 放 拿 带 打扫 干净 冰箱 洗手间 帮忙 碗 筷子
+* Câu chữ 把 :: Chủ ngữ + 把 + đồ vật (đã xác định) + động từ + KẾT QUẢ. Động từ không được đứng trơ: phải có 了, 好, 上, 在…, 给… phía sau.
++ 请 把 门 关上 。 | Làm ơn đóng cửa lại.
++ 我 把 作业 做 完 了 。 | Tôi đã làm xong bài tập rồi.
+* Khi nào bắt buộc dùng 把? :: Khi nói đồ vật bị chuyển tới chỗ nào hoặc thành cái gì: 把 书 放 在 桌子 上 (để sách lên bàn). Phủ định 没/不 đứng trước 把.
++ 别 把 手机 放 在 冰箱 上 。 | Đừng để điện thoại trên tủ lạnh.
+~ Dọn nhà đón khách
+Mẹ: 客人 快 到 了 ， 把 房间 打扫 一下 。 | Khách sắp đến rồi, dọn phòng đi con.
+Con: 好 ， 我 先 把 碗 洗 干净 。 | Vâng, con rửa sạch bát trước.
+Mẹ: 再 把 水果 放 在 桌子 上 。 | Rồi để hoa quả lên bàn.
+Con: 空调 要 打开 吗 ？ | Có cần bật điều hoà không ạ?
+Mẹ: 打开 吧 ， 把 灯 也 打开 。 | Bật đi, bật cả đèn nữa.
+
+# hsk3-02 | Câu bị động 被 | 自行车被借走了
+> Dùng 被 nói việc không may; Kể sự cố
+= 被 自行车 借 坏 发现 雨 伞 忘记 突然 着急 楼 其他 刚才 邻居
+* Câu chữ 被 :: Vật + 被 + (người làm) + động từ + kết quả = bị/được. Thường là việc không mong muốn. Người làm có thể bỏ: 手机 被 拿 走 了.
++ 我 的 自行车 被 弟弟 借 走 了 。 | Xe đạp của tôi bị em trai mượn mất rồi.
++ 蛋糕 被 他 吃 完 了 。 | Bánh kem bị nó ăn hết rồi.
+* So với 把 :: Cùng một việc: 弟弟 把 蛋糕 吃 完 了 (nhấn người làm) ↔ 蛋糕 被 弟弟 吃 完 了 (nhấn vật bị tác động).
++ 伞 没 被 拿 走 ， 在 门 后面 。 | Ô không bị lấy mất, ở sau cửa.
+~ Mất xe đạp
+Nam: 我 的 自行车 怎么 不 见 了 ？ | Xe đạp của mình sao không thấy đâu?
+Hàng xóm: 别 着急 ， 刚才 还 在 楼 下 。 | Đừng lo, lúc nãy vẫn ở dưới lầu mà.
+Nam: 是不是 被 人 骑 走 了 ？ | Hay bị ai đi mất rồi?
+Hàng xóm: 啊 ， 是 被 你 同事 借 走 了 。 | À, đồng nghiệp bạn mượn đi rồi.
+Nam: 对 ！ 我 忘记 了 。 | Đúng rồi! Mình quên mất.
+
+# hsk3-03 | Càng ngày càng… | 越来越好
+> Nói sự thay đổi; Dùng 越来越 và 越…越…
+= 越 变化 环境 城市 街道 干净 以前 方便 地铁 附近 新鲜 提高 水平 胖
+* 越来越 + tính từ :: Càng ngày càng…: 天气 越来越 热. Không thêm 很: không nói 越来越很热.
++ 他 的 汉语 越来越 好 。 | Tiếng Trung của anh ấy ngày càng tốt.
+* 越 A 越 B :: Càng A càng B: 越 学 越 有意思 = càng học càng thú vị.
++ 雨 越 下 越 大 。 | Mưa càng lúc càng to.
+~ Về thăm quê
+Lan: 几 年 没 来 ， 这里 变化 真 大 。 | Mấy năm không đến, ở đây thay đổi nhiều thật.
+Chú Trương: 是 啊 ， 街道 越来越 干净 了 。 | Ừ, đường phố ngày càng sạch.
+Lan: 以前 没有 地铁 吧 ？ | Trước đây chưa có tàu điện ngầm nhỉ?
+Chú Trương: 没有 ， 现在 去 哪儿 都 方便 。 | Chưa có, giờ đi đâu cũng tiện.
+Lan: 环境 也 比 以前 好 多 了 。 | Môi trường cũng tốt hơn trước nhiều.
+
+# hsk3-04 | Chỉ cần… là… | 只要努力，就能成功
+> Nối điều kiện; Nói về mục tiêu học tập
+= 如果 只有 才 努力 练习 复习 成绩 决定 机会 参加 比赛 相信 一定 简单
+* 如果…就… :: Nếu… thì…: 如果 明天 下雨 ， 我 就 不 去. 就 đứng SAU chủ ngữ vế hai.
++ 如果 你 有 时间 ， 就 来 我 家 玩 吧 。 | Nếu bạn có thời gian thì đến nhà mình chơi.
+* 只有…才… và 就/才 :: 只有…才… = chỉ có… mới… (điều kiện duy nhất). 就 nhấn sớm/dễ, 才 nhấn muộn/khó: 他 六 点 就 来 了 (mới 6 giờ đã đến) ↔ 他 九 点 才 来 (tận 9 giờ mới đến).
++ 只有 多 练习 ， 才 能 提高 水平 。 | Chỉ có luyện nhiều mới nâng cao được trình độ.
++ 昨天 我 十二 点 才 睡觉 。 | Hôm qua tận 12 giờ tôi mới ngủ.
+~ Trước cuộc thi
+Nam: 老师 ， 我 想 参加 汉语 比赛 。 | Thưa cô, em muốn tham gia cuộc thi tiếng Trung.
+Cô Lý: 太 好 了 ！ 这 是 很 好 的 机会 。 | Tốt quá! Đây là cơ hội rất hay.
+Nam: 可是 我 担心 说 得 不 好 。 | Nhưng em lo mình nói không tốt.
+Cô Lý: 如果 你 每天 练习 ， 就 一定 没 问题 。 | Nếu ngày nào em cũng luyện thì chắc chắn không sao.
+Nam: 好 ， 我 一定 努力 ！ | Vâng, em nhất định sẽ cố gắng!
+
+# hsk3-05 | Ở công ty | 在公司
+> Giao tiếp công sở cơ bản; Dùng 先…然后…
+= 办公室 同事 经理 会议 电子邮件 先 然后 最后 检查 完成 重要 迟到 请假 司机
+* 先…然后…最后… :: Trước tiên… sau đó… cuối cùng…: dùng để nói trình tự công việc.
++ 我们 先 开会 ， 然后 一起 吃饭 。 | Chúng ta họp trước rồi cùng đi ăn.
+* Xin phép với 可以…吗? :: 我 可以 请 一 天 假 吗? = Tôi xin nghỉ một ngày được không? 请假 là động từ ly hợp: 请 两 天 假, không nói 请假两天.
++ 我 想 请 两 天 假 。 | Tôi muốn xin nghỉ hai ngày.
+~ Nhận việc buổi sáng
+Quản lý Trương: 今天 的 会议 很 重要 ， 别 迟到 。 | Cuộc họp hôm nay rất quan trọng, đừng đến muộn.
+Lan: 好 的 。 我 先 做 什么 ？ | Vâng. Tôi làm gì trước ạ?
+Quản lý Trương: 先 给 客人 发 电子邮件 。 | Gửi email cho khách trước.
+Lan: 然后 呢 ？ | Sau đó thì sao ạ?
+Quản lý Trương: 然后 检查 一下 会议室 。 | Sau đó kiểm tra phòng họp.
+Lan: 没 问题 ， 十 点 以前 完成 。 | Không vấn đề gì, trước 10 giờ sẽ xong.
+
+# hsk3-06 | Đi khám bệnh | 哪儿不舒服？
+> Mô tả triệu chứng chi tiết; Dùng bổ ngữ thời lượng
+= 舒服 疼 感冒 发烧 头发 鼻子 耳朵 腿 脚 脸 渴 饿 一般 健康
+* Chủ ngữ + bộ phận + tính từ :: 我 头 疼 = tôi đau đầu (nguyên văn “tôi đầu đau”). KHÔNG dùng 是 hay 有.
++ 他 腿 疼 ， 不 能 走路 。 | Anh ấy đau chân, không đi được.
+* Thời lượng + 了: kéo dài tới giờ :: 我 发烧 两 天 了 = Tôi sốt hai ngày rồi (vẫn còn sốt).
++ 他 病 了 三 天 了 。 | Anh ấy ốm ba ngày rồi.
+~ Ở phòng khám
+Bác sĩ: 你 哪儿 不 舒服 ？ | Anh khó chịu ở đâu?
+Nam: 我 头 疼 ， 还 有点儿 发烧 。 | Tôi đau đầu, lại hơi sốt.
+Bác sĩ: 多 长 时间 了 ？ | Bao lâu rồi?
+Nam: 从 昨天 晚上 开始 的 。 | Từ tối hôm qua.
+Bác sĩ: 没关系 ， 就是 感冒 了 。 多 喝水 ， 这 个 药 一 天 吃 三 次 。 | Không sao, chỉ là cảm thôi. Uống nhiều nước, thuốc này ngày uống ba lần.
+
+# hsk3-07 | Vừa… vừa… | 一边走一边说
+> Nói hai việc cùng lúc; Kể sở thích cuối tuần
+= 一边 周末 公园 爬山 音乐 聊天 爱好 节目 安静 照片 特别 感兴趣 总是 太阳
+* 一边…一边… và 又…又… :: 一边…一边… nối hai HÀNH ĐỘNG cùng lúc. 又…又… nối hai TÍNH CHẤT: 又 便宜 又 好吃 = vừa rẻ vừa ngon.
++ 她 一边 听 音乐 一边 做饭 。 | Cô ấy vừa nghe nhạc vừa nấu ăn.
++ 这 个 公园 又 大 又 安静 。 | Công viên này vừa rộng vừa yên tĩnh.
+* 对…感兴趣 :: Hứng thú với…: 我 对 历史 感兴趣. Phủ định: 对…不 感兴趣.
++ 我 对 中国 文化 很 感兴趣 。 | Tôi rất hứng thú với văn hoá Trung Quốc.
+~ Cuối tuần làm gì?
+Tiểu Lý: 周末 你 一般 做 什么 ？ | Cuối tuần bạn thường làm gì?
+Lan: 我 喜欢 去 公园 ， 一边 走 一边 照相 。 | Mình thích đi công viên, vừa đi vừa chụp ảnh.
+Tiểu Lý: 你 对 爬山 感兴趣 吗 ？ | Bạn có hứng leo núi không?
+Lan: 感兴趣 ， 但是 我 怕 累 。 | Có, nhưng mình sợ mệt.
+Tiểu Lý: 我们 可以 一边 聊天 一边 慢慢 爬 。 | Mình có thể vừa nói chuyện vừa leo từ từ.
+
+# hsk3-08 | Ngoài… ra | 除了…以外
+> Liệt kê và loại trừ; Gọi món chi tiết
+= 除了 菜单 饮料 啤酒 面包 蛋糕 香蕉 甜 饱 新鲜 服务员 一共 需要 还是
+* 除了…(以外)，还/都… :: 除了 A，还 B = ngoài A còn có cả B. 除了 A，都 B = trừ A ra, tất cả đều B.
++ 除了 汉语 ， 他 还 会 说 英语 。 | Ngoài tiếng Trung, anh ấy còn biết nói tiếng Anh.
++ 除了 小王 ， 大家 都 来 了 。 | Trừ Tiểu Vương, mọi người đều đến rồi.
+* 还是 và 或者 :: Đều là “hoặc/hay”. 还是 dùng trong CÂU HỎI lựa chọn; 或者 dùng trong câu kể.
++ 你 喝 茶 还是 喝 咖啡 ？ | Bạn uống trà hay cà phê?
++ 我 周末 看书 或者 看 电影 。 | Cuối tuần tôi đọc sách hoặc xem phim.
+~ Gọi món
+Phục vụ: 这 是 菜单 ， 你们 想 吃 什么 ？ | Đây là thực đơn, anh chị muốn ăn gì?
+Nam: 除了 鱼 以外 ， 还 有 什么 新鲜 的 ？ | Ngoài cá ra còn gì tươi không?
+Phục vụ: 羊肉 也 很 新鲜 。 喝 啤酒 还是 饮料 ？ | Thịt dê cũng rất tươi. Uống bia hay nước ngọt?
+Nam: 两 瓶 啤酒 。 一共 多少 钱 ？ | Hai chai bia. Tổng cộng bao nhiêu tiền?
+Phục vụ: 一共 一百二十 元 。 | Tổng cộng 120 tệ.
+
+# hsk3-09 | Bổ ngữ xu hướng | 他跑过来了
+> Dùng 来/去 sau động từ; Miêu tả chuyển động
+= 起来 离开 过去 搬 楼 电梯 层 行李箱 站 马上 辆 地方 帽子 拿
+* 来 / 去 chỉ hướng :: 来 = về phía người nói; 去 = ra xa người nói. 上来 (lên đây), 上去 (lên đó), 进来, 出去, 回来…
++ 外面 冷 ， 快 进来 吧 。 | Ngoài trời lạnh, vào nhanh đi.
++ 他 走 出去 了 。 | Anh ấy đi ra ngoài rồi.
+* Động từ + 起来 :: Bắt đầu và tiếp diễn: 笑 起来 (bật cười), 下 起 雨 来. Cũng dùng để nhận xét: 看 起来 (trông có vẻ).
++ 你 看 起来 很 累 。 | Trông bạn có vẻ mệt.
+~ Chuyển nhà
+Nam: 这 个 行李箱 太 重 了 ， 搬 不 上去 。 | Cái vali này nặng quá, không bê lên nổi.
+Hàng xóm: 我 帮 你 拿 上去 。 你 住 几 层 ？ | Để tôi mang lên giúp. Bạn ở tầng mấy?
+Nam: 六 层 ， 电梯 坏 了 。 | Tầng 6, thang máy hỏng rồi.
+Hàng xóm: 没关系 ， 慢慢 走 上去 。 | Không sao, đi lên từ từ.
+Nam: 太 谢谢 你 了 ！ 进来 喝 杯 茶 吧 。 | Cảm ơn bạn nhiều! Vào uống chén trà nhé.
+
+# hsk3-10 | Được hay không được | 听得懂，听不懂
+> Dùng bổ ngữ khả năng; Nói trình độ của mình
+= 清楚 句子 词典 黑板 声音 懂 明白 清楚 教 记得 容易 难 耳朵 眼镜
+* Bổ ngữ khả năng :: Động từ + 得 + kết quả = làm được; động từ + 不 + kết quả = không làm được: 听 得 懂 / 听 不 懂, 看 得 见 / 看 不 见, 做 得 完 / 做 不 完.
++ 你 说 得 太 快 ， 我 听 不 懂 。 | Bạn nói nhanh quá, tôi nghe không hiểu.
++ 黑板 上 的 字 你 看 得 清楚 吗 ？ | Chữ trên bảng bạn nhìn rõ không?
+* Phân biệt với 不能 :: 听 不 懂 = nghe không hiểu (không đủ khả năng). 不 能 听 = không được nghe (không cho phép). Hai cách nói khác nghĩa.
++ 作业 太 多 ， 今天 做 不 完 。 | Bài tập nhiều quá, hôm nay làm không xong.
+~ Trong giờ học
+Cô Lý: 后面 的 同学 听 得 清楚 吗 ？ | Các em ngồi sau nghe rõ không?
+Nam: 听 得 清楚 ， 但是 看 不 清楚 黑板 。 | Nghe rõ ạ, nhưng nhìn bảng không rõ.
+Cô Lý: 你 坐 到 前面 来 吧 。 | Em lên phía trước ngồi đi.
+Nam: 谢谢 老师 。 这 个 句子 是 什么 意思 ？ | Cảm ơn cô. Câu này nghĩa là gì ạ?
+Cô Lý: 你 先 查 词典 ， 不 明白 再 问 我 。 | Em tra từ điển trước, không hiểu hãy hỏi cô.
+
+# hsk3-11 | Lên kế hoạch | 你打算去哪儿？
+> Nói dự định; Đặt vé, chuẩn bị giấy tờ
+= 打算 护照 地图 银行 信用卡 换 南 北方 起飞 季节 世界 国家 准备 照相机
+* 打算 + động từ :: Dự định làm gì (kế hoạch khá chắc). 想 nhẹ hơn – mới là mong muốn.
++ 我 打算 明年 去 中国 留学 。 | Tôi dự định sang năm đi du học Trung Quốc.
+* 为了 – để, vì :: 为了 + mục đích, mệnh đề chính. Đứng đầu câu: 为了 学 好 汉语，他 去 了 北京.
++ 为了 健康 ， 他 每天 锻炼 。 | Để khoẻ mạnh, ngày nào anh ấy cũng tập thể dục.
+~ Kế hoạch đi Trung Quốc
+Lan: 你 打算 什么 时候 去 中国 ？ | Bạn định khi nào đi Trung Quốc?
+Nam: 春天 ， 北方 的 春天 不 太 冷 。 | Mùa xuân, mùa xuân miền Bắc không lạnh lắm.
+Lan: 护照 准备 好 了 吗 ？ | Hộ chiếu chuẩn bị xong chưa?
+Nam: 准备 好 了 ， 明天 去 银行 换 钱 。 | Xong rồi, mai ra ngân hàng đổi tiền.
+Lan: 别 忘 了 带 地图 和 照相机 。 | Đừng quên mang bản đồ và máy ảnh.
+
+# hsk3-12 | Kể chuyện và cảm xúc | 他一看见我就笑了
+> Kể sự việc theo trình tự; Dùng 一…就…, 不但…而且…
+= 故事 生气 哭 难过 害怕 奇怪 礼物 结婚 见面 不但 而且 突然 终于 认真
+* 一…就… :: Vừa… là… ngay: hai việc nối tiếp tức thì. Mỗi vế có chủ ngữ riêng thì 就 đứng sau chủ ngữ thứ hai.
++ 他 一 下班 就 回家 。 | Anh ấy vừa tan làm là về nhà ngay.
+* 不但…而且… :: Không những… mà còn…: cùng chủ ngữ thì chủ ngữ đứng trước 不但.
++ 她 不但 聪明 ， 而且 很 努力 。 | Cô ấy không những thông minh mà còn rất chăm chỉ.
+~ Chuyện tình của đồng nghiệp
+Lan: 你 听说 了 吗 ？ 小李 终于 要 结婚 了 ！ | Bạn nghe tin chưa? Tiểu Lý cuối cùng cũng sắp cưới rồi!
+Tiểu Vương: 真 的 ？ 他们 是 怎么 认识 的 ？ | Thật à? Họ quen nhau thế nào?
+Lan: 在 图书馆 ， 他 一 看见 她 就 喜欢 上 了 。 | Ở thư viện, anh ấy vừa nhìn thấy cô ấy là thích ngay.
+Tiểu Vương: 她 人 怎么样 ？ | Cô ấy là người thế nào?
+Lan: 不但 漂亮 ， 而且 很 热情 。 | Không những xinh mà còn rất nhiệt tình.
+Tiểu Vương: 那 我们 一起 送 个 礼物 吧 ！ | Vậy mình cùng tặng một món quà đi!

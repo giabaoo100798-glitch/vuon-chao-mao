@@ -1,0 +1,155 @@
+# hsk2-01 | Việc hằng ngày | 每天的生活
+> Kể một ngày của mình; Dùng 每…都…
+= 每 起床 早上 晚上 上班 跑步 开始 时间 小时 忙 手表 洗 牛奶 鸡蛋
+* 每…都… :: “Mỗi… đều…”. Sau 每 phải có lượng từ (trừ 天, 年): 每 个 人, 每天. Thường đi với 都.
++ 我 每天 早上 都 跑步 。 | Sáng nào tôi cũng chạy bộ.
++ 每 个 学生 都 有 书 。 | Học sinh nào cũng có sách.
+* Thời lượng đứng SAU động từ :: Làm gì trong bao lâu: động từ + thời lượng. 我 睡 了 八 个 小时 = Tôi ngủ tám tiếng. (Khác với “lúc mấy giờ” – đứng trước động từ.)
++ 他 每天 工作 八 个 小时 。 | Mỗi ngày anh ấy làm việc tám tiếng.
+~ Nói chuyện với đồng nghiệp mới
+Tiểu Vương: 你 每天 几 点 起床 ？ | Hằng ngày bạn dậy lúc mấy giờ?
+Nam: 六 点 起床 ， 七 点 半 上班 。 | 6 giờ dậy, 7 giờ rưỡi đi làm.
+Tiểu Vương: 早上 吃 什么 ？ | Buổi sáng ăn gì?
+Nam: 喝 一 杯 牛奶 ， 吃 两 个 鸡蛋 。 | Uống một cốc sữa, ăn hai quả trứng.
+Tiểu Vương: 晚上 做 什么 ？ | Buổi tối làm gì?
+Nam: 晚上 学习 一 个 小时 汉语 。 | Buổi tối học tiếng Trung một tiếng.
+
+# hsk2-02 | So sánh | 他比我高
+> So sánh hơn với 比; Nói mức độ chênh lệch
+= 比 高 大 快 慢 贵 便宜 最 弟弟 哥哥 姐姐 妹妹 长 一样
+* Câu chữ 比 :: “A 比 B + tính từ” = A hơn B. KHÔNG thêm 很 trước tính từ: 他 比 我 高, không nói 他比我很高.
++ 哥哥 比 我 高 。 | Anh trai cao hơn tôi.
++ 今天 比 昨天 冷 。 | Hôm nay lạnh hơn hôm qua.
+* Chênh lệch bao nhiêu :: Đặt SAU tính từ: 大 两 岁 (lớn hơn hai tuổi), 贵 一点儿 (đắt hơn một chút), 快 多 了 (nhanh hơn nhiều).
++ 姐姐 比 我 大 三 岁 。 | Chị gái hơn tôi ba tuổi.
++ 这 件 比 那 件 便宜 一点儿 。 | Cái này rẻ hơn cái kia một chút.
+~ Chọn điện thoại
+Lan: 这 个 手机 怎么样 ？ | Cái điện thoại này thế nào?
+Người bán: 很 好 ， 比 那 个 快 。 | Rất tốt, nhanh hơn cái kia.
+Lan: 也 比 那 个 贵 吧 ？ | Chắc cũng đắt hơn cái kia nhỉ?
+Người bán: 贵 两百 块 。 | Đắt hơn 200 tệ.
+Lan: 有 没有 便宜 一点儿 的 ？ | Có cái nào rẻ hơn chút không?
+Người bán: 这 个 最 便宜 。 | Cái này rẻ nhất.
+
+# hsk2-03 | Hỏi đường | 请问，怎么走？
+> Hỏi và chỉ đường; Dùng 从…到…, 离, 往
+= 走 路 左边 右边 旁边 近 远 离 从 到 往 公共汽车 宾馆 机场 问
+* 从…到… và 离 :: 从 A 到 B = từ A đến B. “A 离 B + 远/近” = A cách B xa/gần.
++ 从 我 家 到 公司 要 二十 分钟 。 | Từ nhà tôi đến công ty mất 20 phút.
++ 宾馆 离 机场 很 近 。 | Khách sạn rất gần sân bay.
+* 往 + hướng + động từ :: 往 前 走 = đi thẳng về phía trước; 往 右 走 = rẽ sang phải.
++ 往 左 走 就 到 了 。 | Rẽ trái là tới.
+~ Trên phố
+Nam: 请问 ， 火车站 怎么 走 ？ | Cho hỏi, ga tàu đi thế nào ạ?
+Người đi đường: 往 前 走 ， 在 银行 右边 。 | Đi thẳng, ở bên phải ngân hàng.
+Nam: 离 这儿 远 吗 ？ | Cách đây xa không?
+Người đi đường: 不 远 ， 走 十 分钟 就 到 。 | Không xa, đi bộ mười phút là tới.
+Nam: 可以 坐 公共汽车 吗 ？ | Có đi xe buýt được không?
+Người đi đường: 可以 ， 坐 三 路 车 。 | Được, đi xe số 3.
+
+# hsk2-04 | Bị ốm | 身体不舒服
+> Nói triệu chứng; Khuyên với 要, 别, 多
+= 身体 生病 药 医院 休息 累 觉得 因为 所以 眼睛 别 要 让 天
+* 因为…所以… :: “Vì… nên…”. Trong văn nói có thể bỏ một trong hai.
++ 因为 下雨 ， 所以 我 没 去 跑步 。 | Vì trời mưa nên tôi không đi chạy bộ.
+* 别 – đừng, 多/少 + động từ :: 别 + động từ = đừng làm gì. 多 喝水 = uống nhiều nước; 少 喝 咖啡 = bớt uống cà phê.
++ 别 说话 ， 他 在 睡觉 。 | Đừng nói chuyện, anh ấy đang ngủ.
++ 你 要 多 休息 。 | Bạn cần nghỉ ngơi nhiều.
+~ Xin nghỉ làm
+Nam: 经理 ， 我 今天 生病 了 ， 想 休息 一 天 。 | Thưa quản lý, hôm nay tôi bị ốm, muốn nghỉ một ngày.
+Quản lý: 怎么 了 ？ 去 医院 了 吗 ？ | Sao thế? Đi bệnh viện chưa?
+Nam: 去 了 ， 医生 让 我 吃 药 ， 多 休息 。 | Rồi ạ, bác sĩ bảo tôi uống thuốc, nghỉ ngơi nhiều.
+Quản lý: 好 ， 别 上班 了 ， 在 家 休息 吧 。 | Được, đừng đi làm nữa, ở nhà nghỉ đi.
+Nam: 谢谢 经理 ， 明天 我 就 来 。 | Cảm ơn quản lý, mai tôi sẽ đến ngay.
+
+# hsk2-05 | Đã từng | 你去过中国吗？
+> Nói kinh nghiệm với 过; Phân biệt 过 và 了
+= 过 次 旅游 去年 第一 非常 好吃 面条 羊肉 鱼 已经 还 送 事情
+* 过 – đã từng :: Động từ + 过 = từng trải qua. Phủ định: 没(有) + động từ + 过. Khác 了: 了 chỉ việc đã xong trong một lần cụ thể.
++ 我 去 过 北京 。 | Tôi từng đến Bắc Kinh.
++ 我 没 吃 过 羊肉 面条 。 | Tôi chưa từng ăn mì thịt dê.
+* Số lần: động từ + 过 + số + 次 :: 我 去 过 三 次 中国 = Tôi đã đi Trung Quốc ba lần. 第一 次 = lần đầu tiên.
++ 这 是 我 第一 次 坐 飞机 。 | Đây là lần đầu tôi đi máy bay.
+~ Chuyện du lịch
+Tiểu Lý: 你 去 过 中国 吗 ？ | Bạn đến Trung Quốc bao giờ chưa?
+Lan: 去 过 两 次 。 去年 我 去 北京 旅游 了 。 | Đi hai lần rồi. Năm ngoái mình đi du lịch Bắc Kinh.
+Tiểu Lý: 你 觉得 北京 怎么样 ？ | Bạn thấy Bắc Kinh thế nào?
+Lan: 非常 大 ， 也 非常 漂亮 。 | Rất rộng và cũng rất đẹp.
+Tiểu Lý: 吃 过 北京 的 面条 吗 ？ | Ăn mì Bắc Kinh chưa?
+Lan: 吃 过 ， 太 好吃 了 ！ | Ăn rồi, ngon tuyệt!
+
+# hsk2-06 | Mặc gì, màu gì | 你穿什么？
+> Miêu tả quần áo, màu sắc; Dùng 着 và 的 rút gọn
+= 穿 颜色 红 白 黑 件 新 卖 着 漂亮 觉得 可以 真 给
+* 着 – trạng thái đang duy trì :: Động từ + 着 = đang ở trạng thái: 穿 着 (đang mặc), 开 着 (đang mở), 坐 着 (đang ngồi). Khác 在: 在 nhấn hành động đang diễn ra.
++ 她 穿 着 红色 的 衣服 。 | Cô ấy đang mặc áo đỏ.
++ 门 开 着 呢 。 | Cửa đang mở.
+* 的 thay danh từ :: Đã rõ đang nói về gì thì bỏ danh từ: 红 的 = cái màu đỏ; 我 的 = của tôi.
++ 我 要 白 的 ， 不 要 黑 的 。 | Tôi lấy cái trắng, không lấy cái đen.
+~ Mua áo tặng mẹ
+Lan: 我 想 给 妈妈 买 一 件 衣服 。 | Tôi muốn mua cho mẹ một cái áo.
+Người bán: 她 喜欢 什么 颜色 ？ | Bà ấy thích màu gì?
+Lan: 她 喜欢 红色 。 | Mẹ tôi thích màu đỏ.
+Người bán: 这 件 是 新 来 的 ， 您 看看 。 | Cái này mới về, chị xem thử.
+Lan: 真 漂亮 ！ 可以 便宜 一点儿 吗 ？ | Đẹp thật! Bớt chút được không?
+Người bán: 可以 ， 给 您 便宜 二十 块 。 | Được, bớt cho chị 20 tệ.
+
+# hsk2-07 | Sắp rồi! | 快要…了
+> Diễn tả việc sắp xảy ra; Chúc mừng sinh nhật
+= 生日 快乐 准备 送 就 快 等 票 已经 希望 大家 一起 时间 姓
+* 快(要)…了 / 就要…了 :: Sắp… rồi. Nếu có thời gian cụ thể phải dùng 就要…了: 飞机 八 点 就要 起飞 了.
++ 快要 下雨 了 ， 我们 走 吧 。 | Sắp mưa rồi, mình đi thôi.
++ 他 明天 就要 回国 了 。 | Mai anh ấy về nước rồi.
+* 吧 – rủ rê, phỏng đoán :: 走 吧 = đi thôi. Với câu hỏi: 你 是 越南 人 吧? = Bạn là người Việt nhỉ?
++ 我们 一起 吃饭 吧 。 | Mình cùng ăn cơm đi.
+~ Chuẩn bị sinh nhật
+Lan: 小王 的 生日 快要 到 了 ， 我们 送 什么 ？ | Sắp đến sinh nhật Tiểu Vương rồi, mình tặng gì?
+Tiểu Lý: 送 一 本 书 怎么样 ？ | Tặng một quyển sách thì sao?
+Lan: 好 。 我 已经 买 了 电影 票 。 | Được. Mình đã mua vé xem phim rồi.
+Tiểu Lý: 太 好 了 ， 大家 一起 去 吧 ！ | Tuyệt, mọi người cùng đi đi!
+Lan: 希望 他 喜欢 。 | Mong là cậu ấy thích.
+
+# hsk2-08 | Thể thao và sở thích | 你喜欢什么运动？
+> Nói sở thích; Dùng bổ ngữ 得
+= 运动 游泳 打篮球 踢足球 跳舞 唱歌 跑步 得 快 慢 教室 男 女 一下
+* Bổ ngữ trạng thái với 得 :: Động từ + 得 + (很) + tính từ: nhận xét hành động. 他 跑 得 很 快 = Anh ấy chạy nhanh.
++ 她 唱歌 唱 得 很 好 。 | Cô ấy hát rất hay.
++ 你 说 得 太 快 了 。 | Bạn nói nhanh quá.
+* Lặp động từ khi có tân ngữ :: Có tân ngữ thì lặp lại động từ: 他 打 篮球 打 得 很 好. Hoặc đưa tân ngữ lên trước: 他 篮球 打 得 很 好.
++ 我 游泳 游 得 不 快 。 | Tôi bơi không nhanh.
+~ Rủ nhau chơi thể thao
+Nam: 你 喜欢 什么 运动 ？ | Bạn thích môn thể thao nào?
+Tiểu Minh: 我 喜欢 打篮球 ， 你 呢 ？ | Mình thích bóng rổ, còn bạn?
+Nam: 我 喜欢 踢足球 ， 也 喜欢 游泳 。 | Mình thích bóng đá, cũng thích bơi.
+Tiểu Minh: 你 游 得 怎么样 ？ | Bạn bơi thế nào?
+Nam: 游 得 很 慢 。 | Bơi chậm lắm.
+Tiểu Minh: 没关系 ， 明天 一起 去 游泳 吧 ！ | Không sao, mai cùng đi bơi nhé!
+
+# hsk2-09 | Tuy… nhưng… | 虽然很难，但是很有意思
+> Nối câu với 虽然…但是…; Nói về việc học, thi
+= 虽然 但是 考试 题 懂 错 问题 意思 课 再 帮助 铅笔 可能 知道
+* 虽然…但是… :: “Tuy… nhưng…”. Tiếng Trung thường giữ cả hai vế.
++ 虽然 汉语 很 难 ， 但是 很 有意思 。 | Tuy tiếng Trung khó nhưng rất thú vị.
+* Bổ ngữ kết quả :: Động từ + 懂/完/错/到/见: 听 懂 (nghe hiểu), 做 完 (làm xong), 写 错 (viết sai). Phủ định dùng 没: 没 听 懂.
++ 我 听 懂 了 。 | Tôi nghe hiểu rồi.
++ 对不起 ， 我 没 听 懂 ， 请 再 说 一 次 。 | Xin lỗi, tôi chưa nghe hiểu, xin nói lại một lần.
+~ Sau giờ thi
+Lan: 今天 的 考试 怎么样 ？ | Bài thi hôm nay thế nào?
+Nam: 题 太 多 了 ， 我 没 做 完 。 | Nhiều câu quá, mình chưa làm xong.
+Lan: 听力 懂 了 吗 ？ | Phần nghe có hiểu không?
+Nam: 虽然 他 说 得 很 快 ， 但是 我 都 听 懂 了 。 | Tuy người ta nói nhanh nhưng mình đều hiểu.
+Lan: 真 好 ！ 有 问题 可以 问 我 。 | Giỏi quá! Có gì cứ hỏi mình.
+
+# hsk2-10 | Đang làm gì đấy? | 正在做什么？
+> Nói việc đang diễn ra; Nghe điện thoại, nhắn việc
+= 正在 手机 找 告诉 房间 门 进 出 外 说话 笑 报纸 介绍 服务员
+* 正在…呢 :: Nhấn mạnh hành động đang diễn ra đúng lúc đó: 他 正在 开会 呢 = Anh ấy đang họp.
++ 他们 正在 教室 里 考试 呢 。 | Họ đang thi trong lớp.
+* 告诉, 给, 送, 问 + người + việc :: Người nhận đứng ngay sau động từ, không cần giới từ: 告诉 我 = nói cho tôi biết; 问 老师 = hỏi thầy. KHÔNG nói 告诉给我.
++ 请 告诉 他 我 来 过 。 | Nhờ nói với anh ấy là tôi đã đến.
+~ Tìm đồng nghiệp
+Nam: 请问 ， 王 先生 在 吗 ？ | Cho hỏi ông Vương có đây không?
+Lễ tân: 他 正在 房间 里 打电话 呢 。 您 贵姓 ？ | Ông ấy đang gọi điện trong phòng. Anh họ gì ạ?
+Nam: 我 姓 阮 ， 是 越南 公司 的 。 | Tôi họ Nguyễn, ở công ty Việt Nam.
+Lễ tân: 请 等 一下 ， 我 去 告诉 他 。 | Xin đợi một chút, tôi đi báo ông ấy.
+Nam: 好 ， 谢谢 您 。 | Vâng, cảm ơn chị.

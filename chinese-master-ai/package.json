@@ -1,0 +1,35 @@
+{
+  "name": "chinese-master-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chinese Master AI – ứng dụng học tiếng Trung cho người Việt",
+  "workspaces": [
+    "packages/*",
+    "server",
+    "app"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "content": "node scripts/build-content.ts",
+    "models": "node scripts/download-models.ts",
+    "dev:server": "npm run dev -w server",
+    "dev:app": "npm run dev -w app",
+    "build": "npm run content && npm run build -w app",
+    "typecheck": "tsc --noEmit -p packages/core && tsc --noEmit -p server && tsc --noEmit -p app",
+    "test": "vitest run",
+    "start": "npm run start -w server"
+  },
+  "devDependencies": {
+    "@leonsilicon/hsk2.0": "^0.0.1",
+    "cedict-json": "^1.3.20251213",
+    "hanzi-writer-data": "^2.0.1",
+    "hsk-sentences-audio": "^1.2.2",
+    "pinyin-pro": "^3.29.5",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

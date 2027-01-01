@@ -1,0 +1,116 @@
+# hsk5-01 | Đàm phán hợp đồng | 谈判与合同
+> Dùng từ vựng thương mại; Đề xuất, nhượng bộ lịch sự
+= 合同 谈判 合作 双方 利润 贸易 签 项目 商务 优惠 成立 方案 达到 一致 促进
+* 在…下 / 在…上 / 在…中 :: 在…下 = dưới (điều kiện, sự giúp đỡ): 在 大家 的 帮助 下. 在…上 = về mặt: 在 价格 上. 在…中 = trong quá trình.
++ 在 双方 的 努力 下 ， 合同 终于 签 了 。 | Dưới nỗ lực của hai bên, hợp đồng cuối cùng đã được ký.
++ 在 价格 上 ， 我们 可以 再 商量 。 | Về mặt giá cả, chúng ta có thể bàn thêm.
+* 与其…不如… :: Thà… còn hơn…: bỏ A chọn B. 与其 A，不如 B.
++ 与其 等待 ， 不如 主动 联系 客户 。 | Chờ đợi chẳng bằng chủ động liên hệ khách hàng.
+~ Trên bàn đàm phán
+Phía Trung Quốc: 贵 公司 对 这 个 方案 有 什么 意见 ？ | Quý công ty có ý kiến gì về phương án này?
+Lan: 总体 上 满意 ， 但是 价格 希望 能 再 优惠 一些 。 | Nhìn chung hài lòng, nhưng mong giá ưu đãi thêm chút nữa.
+Phía Trung Quốc: 如果 订 一千 件 以上 ， 可以 打 九 折 。 | Nếu đặt từ 1000 chiếc trở lên có thể giảm 10%.
+Lan: 好 ， 那 交货 日期 呢 ？ | Được, thế còn ngày giao hàng?
+Phía Trung Quốc: 签 合同 以后 三十 天 内 。 | Trong vòng 30 ngày sau khi ký hợp đồng.
+Lan: 双方 意见 一致 ， 希望 我们 合作 愉快 ！ | Hai bên đã thống nhất, mong chúng ta hợp tác vui vẻ!
+
+# hsk5-02 | Công nghệ và cuộc sống | 网络时代
+> Bàn lợi hại của mạng; Dùng 从而, 一方面…另一方面…
+= 网络 软件 下载 数据 系统 安装 功能 删除 病毒 键盘 鼠标 现代 充电器 搜索 浏览
+* 一方面…另一方面… :: Một mặt… mặt khác…: nêu hai khía cạnh song song hoặc trái ngược.
++ 网络 一方面 方便 了 生活 ， 另一方面 也 浪费 时间 。 | Mạng một mặt giúp cuộc sống tiện hơn, mặt khác cũng lãng phí thời gian.
+* 从而 :: Từ đó mà (dẫn tới kết quả, mục đích): vế sau 从而 không có chủ ngữ riêng. Văn viết.
++ 公司 改进 了 系统 ， 从而 提高 了 效率 。 | Công ty cải tiến hệ thống, từ đó nâng cao hiệu suất.
+~ Máy tính gặp sự cố
+Lan: 我 的 电脑 好像 有 病毒 ， 特别 慢 。 | Máy tính của mình hình như có virus, chậm lắm.
+Tiểu Lý: 你 最近 下载 了 什么 软件 ？ | Gần đây bạn tải phần mềm gì?
+Lan: 安装 了 一 个 看 视频 的 软件 。 | Mình cài một phần mềm xem video.
+Tiểu Lý: 先 把 它 删除 ， 再 更新 系统 。 | Xoá nó trước rồi cập nhật hệ thống.
+Lan: 数据 会 不 会 丢 ？ | Dữ liệu có mất không?
+Tiểu Lý: 先 备份 就 不 会 。 | Sao lưu trước thì không.
+
+# hsk5-03 | Gia đình và thế hệ | 两代人
+> Bàn về khác biệt thế hệ; Dùng 何况, 宁可
+= 孝顺 长辈 沟通 矛盾 观念 传统 独立 尊敬 吵架 体贴 舍不得 陪 疼爱 宁可 代替
+* 宁可…也不/也要… :: Thà… cũng không/cũng phải…: chọn cái khó hơn để tránh hoặc đạt điều gì.
++ 他 宁可 自己 辛苦 ， 也 不 让 父母 担心 。 | Anh ấy thà mình vất vả chứ không để bố mẹ lo.
+* 何况 :: Huống hồ, huống chi: 大人 都 搬 不 动，何况 孩子.
++ 这 道 题 老师 都 觉得 难 ， 何况 学生 呢 。 | Bài này thầy giáo còn thấy khó, huống chi học sinh.
+~ Tâm sự
+Nam: 我 和 爸爸 又 吵架 了 。 | Mình lại cãi nhau với bố.
+Lan: 为 什么 ？ 观念 不 一样 吗 ？ | Vì sao? Quan niệm khác nhau à?
+Nam: 他 希望 我 回 家乡 工作 ， 可是 我 想 独立 。 | Bố muốn mình về quê làm, nhưng mình muốn tự lập.
+Lan: 长辈 是 舍不得 你 ， 多 沟通 就 好 了 。 | Người lớn không nỡ xa bạn, trao đổi nhiều hơn là ổn.
+Nam: 你 说 得 对 ， 周末 我 回去 陪陪 他 。 | Bạn nói đúng, cuối tuần mình về với bố.
+
+# hsk5-04 | Lễ tết truyền thống | 传统节日
+> Kể về Tết và phong tục; So sánh Tết Việt – Trung
+= 除夕 元旦 风俗 庆祝 鞭炮 祝福 传统 团 恭喜 象征 长辈 馒头 宴会 热烈 流传
+* 以…为… :: Lấy… làm…: 以 家庭 为 中心 = lấy gia đình làm trung tâm.
++ 北方 人 以 面食 为 主 。 | Người miền Bắc ăn đồ làm từ bột mì là chính.
+* 凡是…都… / 不管…都… :: 凡是 = phàm là, tất cả những gì: 凡是 客人 都 要 热情 招待.
++ 凡是 来 的 客人 ， 奶奶 都 热情 招待 。 | Hễ khách nào đến bà cũng tiếp đãi nhiệt tình.
+~ So sánh Tết
+Tiểu Lý: 越南 也 过 春节 吗 ？ | Việt Nam cũng ăn Tết Nguyên đán à?
+Lan: 对 ， 除夕 全家 人 一起 吃饭 。 | Ừ, đêm giao thừa cả nhà cùng ăn cơm.
+Tiểu Lý: 有 什么 特别 的 风俗 ？ | Có phong tục gì đặc biệt?
+Lan: 我们 做 粽子 ， 象征 感谢 土地 。 | Nhà mình gói bánh chưng, tượng trưng cho lòng biết ơn đất trời.
+Tiểu Lý: 长辈 也 给 孩子 红包 吗 ？ | Người lớn cũng lì xì cho trẻ con chứ?
+Lan: 当然 ， 还 要 祝福 大家 新年 快乐 ！ | Tất nhiên, còn chúc mọi người năm mới vui vẻ nữa!
+
+# hsk5-05 | Chọn nghề | 就业与选择
+> Bàn về nghề nghiệp, đãi ngộ; Dùng 假如, 未必
+= 人才 简历 待遇 业务 行业 培训 竞争 辞职 失业 前途 稳定 个人 资格 实习 录取
+* 假如…就… :: Giả như… thì…: như 如果 nhưng trang trọng, giả thiết mạnh hơn.
++ 假如 有 机会 ， 我 就 去 国外 工作 。 | Giả như có cơ hội, tôi sẽ ra nước ngoài làm việc.
+* 未必 / 不见得 :: Chưa chắc, không hẳn. 未必 thiên văn viết, 不见得 thiên văn nói.
++ 工资 高 的 工作 未必 适合 你 。 | Việc lương cao chưa chắc đã hợp với bạn.
+~ Có nên nghỉ việc?
+Tiểu Vương: 我 想 辞职 ， 换 一 个 行业 。 | Mình muốn nghỉ việc, đổi ngành.
+Lan: 现在 的 待遇 不 是 很 稳定 吗 ？ | Đãi ngộ hiện giờ chẳng phải rất ổn định sao?
+Tiểu Vương: 稳定 是 稳定 ， 可是 没有 前途 。 | Ổn định thì ổn định, nhưng không có tương lai.
+Lan: 新 行业 竞争 激烈 ， 你 要 想 清楚 。 | Ngành mới cạnh tranh khốc liệt, bạn phải nghĩ kỹ.
+Tiểu Vương: 我 先 参加 培训 ， 再 决定 。 | Mình học đào tạo trước rồi mới quyết định.
+
+# hsk5-06 | Sức khoẻ tinh thần | 缓解压力
+> Nói về áp lực và cách giải toả; Dùng 免得, 何必
+= 失眠 缓解 情绪 疲劳 治疗 心理 沉默 痛苦 平静 乐观 悲观 熬夜 过敏 呼吸 休闲
+* 何必 :: Hà tất, việc gì phải: 何必 生气 呢?
++ 这 是 小事 ， 何必 生气 呢 ？ | Chuyện nhỏ thôi, việc gì phải giận?
+* 以免 / 免得 :: Để khỏi, kẻo: đứng đầu vế hai, nêu điều muốn tránh.
++ 早点儿 睡 ， 免得 明天 疲劳 。 | Ngủ sớm đi, kẻo mai mệt.
+~ Lời khuyên của bác sĩ
+Bác sĩ: 你 失眠 多 久 了 ？ | Anh mất ngủ bao lâu rồi?
+Nam: 差不多 一 个 月 ， 工作 压力 太 大 。 | Gần một tháng, áp lực công việc lớn quá.
+Bác sĩ: 别 熬夜 ， 睡 前 少 看 手机 。 | Đừng thức khuya, trước khi ngủ bớt xem điện thoại.
+Nam: 需要 吃 药 吗 ？ | Có cần uống thuốc không ạ?
+Bác sĩ: 先 调整 情绪 ， 适当 运动 ， 深 呼吸 也 能 缓解 疲劳 。 | Trước hết điều chỉnh cảm xúc, vận động vừa phải, hít thở sâu cũng giúp bớt mệt.
+
+# hsk5-07 | Bài học từ thành ngữ | 成语故事
+> Hiểu một thành ngữ và cách dùng; Kể chuyện ngắn bằng văn viết
+= 成语 农民 兔子 木头 从此 果然 结果 忽然 等待 收获 讽刺 偶然 勤奋 粮食 古代
+* 于是 / 从此 / 结果 :: Từ nối kể chuyện: 于是 = thế là; 从此 = từ đó; 结果 = kết cục.
++ 他 觉得 很 有意思 ， 于是 每天 都 来 。 | Anh ta thấy rất thú vị, thế là ngày nào cũng đến.
+* Thành ngữ 守株待兔 :: shǒu zhū dài tù – ôm cây đợi thỏ: chế giễu người chờ may mắn mà không chịu làm.
++ 成功 要 靠 勤奋 ， 不 能 守株待兔 。 | Thành công phải nhờ chăm chỉ, không thể ôm cây đợi thỏ.
+~ Kể chuyện ôm cây đợi thỏ
+Người kể: 古代 有 一 个 农民 ， 每天 在 地里 劳动 。 | Thời xưa có một người nông dân, hằng ngày làm việc ngoài đồng.
+Người kể: 有 一 天 ， 一 只 兔子 忽然 撞 在 树 上 ， 死 了 。 | Một hôm, một con thỏ bỗng đâm vào gốc cây rồi chết.
+Người kể: 他 高兴 地 把 兔子 带 回家 ， 从此 不 再 劳动 。 | Anh ta vui vẻ mang thỏ về nhà, từ đó không làm lụng nữa.
+Người kể: 他 每天 坐 在 树 下 等待 兔子 。 | Ngày nào anh ta cũng ngồi dưới gốc cây chờ thỏ.
+Người kể: 结果 ， 兔子 没 等到 ， 粮食 也 没有 收获 。 | Kết cục, thỏ không đợi được, lương thực cũng chẳng thu hoạch được.
+
+# hsk5-08 | Trình bày quan điểm | 表达观点
+> Mở đầu, nêu lý do, kết luận; Dùng 总之, 可见
+= 观点 总之 可见 强调 否定 赞成 争论 充分 证据 逻辑 客观 主观 相对 针对 结论
+* 总之 và 可见 :: 总之 = tóm lại. 可见 = có thể thấy (suy ra từ chứng cứ vừa nêu).
++ 他 每次 都 提前 到 ， 可见 他 很 重视 这 份 工作 。 | Lần nào anh ấy cũng đến sớm, có thể thấy anh ấy rất coi trọng công việc.
+* 就…而言 / 对…来说 :: Xét về… mà nói. 就 我 个人 而言 = đối với cá nhân tôi.
++ 总之 ， 我 赞成 这 个 方案 。 | Tóm lại, tôi tán thành phương án này.
+~ Tranh luận trong lớp
+Cô Lý: 在 家 工作 好 还是 在 公司 好 ？ | Làm việc ở nhà tốt hay ở công ty tốt?
+Nam: 我 赞成 在 家 工作 ， 既 自由 又 节省 时间 。 | Em tán thành làm ở nhà, vừa tự do vừa tiết kiệm thời gian.
+Lan: 我 的 观点 相反 ， 在 公司 沟通 更 方便 。 | Quan điểm của em ngược lại, ở công ty trao đổi tiện hơn.
+Cô Lý: 你们 有 充分 的 证据 吗 ？ | Các em có đủ chứng cứ không?
+Nam: 有 ， 数据 说明 在 家 工作 效率 不 低 。 | Có ạ, số liệu cho thấy làm ở nhà hiệu suất không thấp.
+Cô Lý: 总之 ， 要 看 工作 的 性质 。 | Tóm lại còn tuỳ tính chất công việc.
