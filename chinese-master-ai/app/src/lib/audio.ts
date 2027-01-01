@@ -1,4 +1,4 @@
-import { parsePinyin, type Voice } from '@cma/core'
+import { clipId, parsePinyin, type Voice } from '@cma/core'
 import { getSession, request } from './api.ts'
 import { native } from './native.ts'
 import { settings } from './store.ts'
@@ -93,7 +93,7 @@ async function deviceVoice(text: string, slow: boolean, id: number): Promise<boo
 
 const syllableUrl = (base: string, tone: number) => `/audio/s/${base.replace('ü', 'v')}${tone}.mp3`
 
-/** Phát một từ hoặc câu: người thật → giọng AI máy chủ → giọng của máy → ghép âm tiết. */
+/** Phát một từ hoặc câu: người thật → giọng AI đóng sẵn hoặc của máy chủ → giọng của máy → ghép âm tiết. */
 export async function play(u: Utterance, o: { slow?: boolean } = {}): Promise<VoiceSource | null> {
   stopAudio()
   const id = turn
@@ -102,14 +102,22 @@ export async function play(u: Utterance, o: { slow?: boolean } = {}): Promise<Vo
     try { await playUrl(`/audio/${u.a}.mp3`, slow ? 0.7 : 1, id); return 'nguoi' } catch (e) { if (e instanceof BlockedError) throw e }
     if (id !== turn) return null
   }
-  const url = await serverVoice(u.text, slow, u.v)
-  if (id !== turn) return null
-  if (url) { try { await playUrl(url, 1, id); return 'ai' } catch (e) { if (e instanceof BlockedError) throw e } }
-  if (id !== turn) return null
+  // Giọng nữ mặc định đã đóng sẵn trong ứng dụng; giọng khác thì hỏi máy chủ trước.
+  const clip = async () => { try { await playUrl(`/audio/c/${clipId(u.text)}.mp3`, slow ? 0.75 : 1, id); return true } catch (e) { if (e instanceof BlockedError) throw e; return false } }
+  const server = async () => {
+    const url = await serverVoice(u.text, slow, u.v)
+    if (!url || id !== turn) return false
+    try { await playUrl(url, 1, id); return true } catch (e) { if (e instanceof BlockedError) throw e; return false }
+  }
+  for (const from of !u.v && settings().voice === 'nu' ? [clip, server] : [server, clip]) {
+    if (await from()) return 'ai'
+    if (id !== turn) return null
+  }
   if (await deviceVoice(u.text, slow, id)) return 'may'
   if (id !== turn) return null
   const syl = parsePinyin(u.pinyin ?? '')
-  if (!syl.length) throw new Error('Chưa có giọng đọc cho câu này. Hãy đăng nhập máy chủ, hoặc cài giọng tiếng Trung trong cài đặt điện thoại.')
+  // Chỉ ghép cho từ ngắn: ghép cả câu nghe rời rạc, sai ngữ điệu, học theo sẽ hỏng tai.
+  if (!syl.length || syl.length > 4) throw new Error('Chưa có giọng đọc tự nhiên cho câu này. Hãy đăng nhập máy chủ, hoặc cài giọng tiếng Trung trong cài đặt điện thoại.')
   for (const s of syl) {
     if (id !== turn) return null
     await playUrl(syllableUrl(s.base, s.tone), slow ? 0.8 : 1.15, id).catch(() => {})

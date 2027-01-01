@@ -20,3 +20,17 @@ export function similarity(a: string, b: string, lang: 'zh' | 'vi'): number {
   const m = Math.max(x.length, y.length)
   return m ? 1 - levenshtein(x, y) / m : 1
 }
+
+/** Tên tệp giọng đọc đóng sẵn của một câu, tính từ chính câu đó (băm cyrb53). */
+export function clipId(text: string): string {
+  let a = 0xdeadbeef
+  let b = 0x41c6ce57
+  for (const ch of text.normalize('NFC')) {
+    const c = ch.codePointAt(0)!
+    a = Math.imul(a ^ c, 2654435761)
+    b = Math.imul(b ^ c, 1597334677)
+  }
+  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909)
+  b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909)
+  return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36)
+}

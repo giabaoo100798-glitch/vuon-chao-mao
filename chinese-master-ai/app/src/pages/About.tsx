@@ -15,7 +15,7 @@ const SRC: Array<[string, string, string]> = [
 export function About() {
   return (
     <Page title="Giới thiệu" back="/toi">
-      <section className="card stack"><h2>Chinese Master AI</h2><p>Phiên bản 1.0.0. Bài học, ngữ pháp, hội thoại và nghĩa tiếng Việt được biên soạn riêng cho ứng dụng, theo danh sách 5.000 từ HSK 1–6 (phiên bản HSK 2.0).</p><p className="muted">Ứng dụng không liên kết với đơn vị tổ chức thi HSK. Nội dung chưa qua thẩm định của một hội đồng giáo viên; nếu thấy chỗ chưa đúng, hãy đối chiếu giáo trình chính thức.</p></section>
+      <section className="card stack"><h2>Chinese Master AI</h2><p>Phiên bản 1.0.1. Bài học, ngữ pháp, hội thoại và nghĩa tiếng Việt được biên soạn riêng cho ứng dụng, theo danh sách 5.000 từ HSK 1–6 (phiên bản HSK 2.0).</p><p className="muted">Ứng dụng không liên kết với đơn vị tổ chức thi HSK. Nội dung chưa qua thẩm định của một hội đồng giáo viên; nếu thấy chỗ chưa đúng, hãy đối chiếu giáo trình chính thức.</p></section>
       <section className="card stack"><h2>Quyền riêng tư</h2><ul className="stack tight">
         <li>Ở chế độ khách, mọi dữ liệu học chỉ nằm trên máy bạn.</li>
         <li>Khi đăng nhập, tiến độ được đồng bộ về máy chủ bạn chọn trong mục Tôi → Máy chủ.</li>

@@ -19,16 +19,18 @@ export function Toaster() {
 
 /** Tải dữ liệu bất đồng bộ kèm trạng thái lỗi và nút thử lại. */
 export function useLoad<T>(fn: () => Promise<T>, deps: readonly unknown[]): { data: T | undefined; error: string | null; retry: () => void } {
-  const [s, set] = useState<{ data: T | undefined; error: string | null }>({ data: undefined, error: null })
   const [n, setN] = useState(0)
+  const key = [...deps, n]
+  const [s, set] = useState<{ key: readonly unknown[]; data: T | undefined; error: string | null }>({ key, data: undefined, error: null })
+  // Khi tham số đổi, lần dựng hình đầu tiên vẫn còn kết quả cũ: coi như chưa có để không lẫn dữ liệu.
+  const fresh = s.key.length === key.length && s.key.every((x, i) => Object.is(x, key[i]))
   useEffect(() => {
     let live = true
-    set({ data: undefined, error: null })
-    fn().then((data) => live && set({ data, error: null }), (e) => live && set({ data: undefined, error: errorText(e) }))
+    fn().then((data) => live && set({ key, data, error: null }), (e) => live && set({ key, data: undefined, error: errorText(e) }))
     return () => { live = false }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [...deps, n])
-  return { ...s, retry: () => setN(n + 1) }
+  }, key)
+  return { data: fresh ? s.data : undefined, error: fresh ? s.error : null, retry: () => setN(n + 1) }
 }
 export function Loading({ error, retry }: { error?: string | null; retry?: () => void }) {
   if (error) return <div className="empty"><p>{error}</p>{retry && <button className="btn soft" onClick={retry}>Thử lại</button>}</div>
@@ -93,7 +95,7 @@ export function useSay() {
     setBusy(k)
     try {
       const src = await play(u, { slow })
-      if (src === 'ghep' && !told.has(src)) { told.add(src); toast('Đang ghép từng âm tiết vì máy chưa có giọng đọc cả câu.') }
+      if (src === 'ghep' && !told.has(src)) { told.add(src); toast('Đang ghép từng âm tiết vì máy chưa có giọng đọc từ này.') }
     } catch (e) { toast(errorText(e)) } finally { if (live.current) setBusy((b) => (b === k ? null : b)) }
   }, [])
   return { busy, say }

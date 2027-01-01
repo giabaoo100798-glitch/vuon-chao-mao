@@ -1,3 +1,4 @@
+import { clipId } from '@cma/core'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
@@ -55,6 +56,70 @@ describe.skipIf(!ready)('ứng dụng trên trình duyệt', () => {
     await p.getByRole('button', { name: 'Kiểm tra' }).click()
     expect(Number(await p.locator('.score').textContent())).toBeLessThan(60)
     await p.getByText('Viết theo mẫu').click(); await p.getByText('Viết nét 1').waitFor()
+    await c.close()
+  }, 40000)
+
+  it('đổi chữ khi luyện viết: hiện đúng nét của chữ mới kể cả khi mạng chậm', async () => {
+    const [c, p] = await open()
+    await start(p)
+    await p.route('**/content/strokes/*.json', async (r) => { await new Promise((ok) => setTimeout(ok, 400)); await r.continue() })
+    await p.goto(`${base}/bai/goc-01?phan=viet`)
+    const outline = p.locator('g.writer svg g, g.writer g').first()
+    await outline.waitFor({ state: 'attached' })
+    for (const ch of ['马', '骂', '爸', '妈', '骂']) {
+      await p.locator('.scrollx .chip', { hasText: ch }).click()
+      const want = (JSON.parse(readFileSync(join(ROOT, `app/public/content/strokes/${ch.codePointAt(0)!.toString(16)}.json`), 'utf8')) as { strokes: string[] }).strokes.length
+      await p.getByRole('img', { name: `Chữ ${ch}, ${want} nét` }).waitFor()
+      // Ba lớp của hanzi-writer (mẫu mờ, chữ, nét đang tô), mỗi lớp đủ số nét của đúng chữ này.
+      expect(await p.locator('g.writer path').count() % want).toBe(0)
+      expect(await p.locator('.scrollx .tian').count()).toBe(want)
+      const first = await p.locator('g.writer clipPath path, g.writer path').first().getAttribute('d')
+      expect(first).toBeTruthy()
+    }
+    await c.close()
+  }, 40000)
+
+  it('viết theo mẫu bằng ngón tay: nhận nét ở mọi chỗ trong khung, không gãy khi có ngón thứ hai', async () => {
+    const [c, p] = await open()
+    await start(p)
+    await p.goto(`${base}/bai/goc-01?phan=viet`)
+    await p.locator('.scrollx .chip', { hasText: '骂' }).click()
+    await p.getByRole('button', { name: 'Viết theo mẫu' }).click()
+    const pad = p.getByTestId('guided')
+    await p.getByText('Viết nét 1 theo mẫu mờ.').waitFor()
+    await pad.locator('g.writer path').first().waitFor({ state: 'attached' })
+    await pad.scrollIntoViewIfNeeded()
+    const box = (await pad.boundingBox())!
+    const cdp = await c.newCDPSession(p)
+    const touch = (type: 'touchStart' | 'touchMove' | 'touchEnd', pts: number[][]) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y], id) => ({ x: x!, y: y!, id })) })
+    // Góc trống của khung, không có mực nào bên dưới.
+    await touch('touchStart', [[box.x + 12, box.y + box.height - 12]])
+    await touch('touchMove', [[box.x + 50, box.y + box.height - 20]])
+    await touch('touchMove', [[box.x + 90, box.y + box.height - 12]])
+    await touch('touchEnd', [])
+    await p.getByText('Chưa đúng. Nhìn lại').waitFor({ timeout: 3000 })
+    const { medians } = JSON.parse(readFileSync(join(ROOT, 'app/public/content/strokes/9a82.json'), 'utf8')) as { medians: [number, number][][] }
+    const k = box.width / 300
+    const at = ([x, y]: [number, number]) => [box.x + (14 + (x * 272) / 1024) * k + 5, box.y + (14 + ((900 - y) * 272) / 1024) * k - 5]
+    for (const [i, m] of medians.entries()) {
+      const palm = [box.x + box.width - 8, box.y + box.height - 8]
+      await touch('touchStart', [at(m[0]!)])
+      for (const [n, q] of m.slice(1).entries()) await touch(n === 0 && i % 2 ? 'touchStart' : 'touchMove', i % 2 ? [at(q), palm] : [at(q)])
+      await touch('touchEnd', [])
+      await p.getByText(i < medians.length - 1 ? `Đúng! Tiếp nét ${i + 2}.` : /^Xong!/).waitFor({ timeout: 3000 })
+    }
+    await c.close()
+  }, 40000)
+
+  it('câu ví dụ đọc bằng giọng đóng sẵn khi ở chế độ khách', async () => {
+    const [c, p] = await open()
+    await start(p)
+    const got: string[] = []
+    p.on('response', (r) => { if (r.url().includes('/audio/')) got.push(`${r.status()} ${new URL(r.url()).pathname}`) })
+    await p.goto(`${base}/bai/goc-01?phan=tu`)
+    await p.getByRole('button', { name: 'Nghe: 妈妈骂马吗？' }).first().click()
+    await p.waitForTimeout(1500)
+    expect(got.map((x) => x.replace(/^20[06]/, 'ok'))).toContain(`ok /audio/c/${clipId('妈妈骂马吗？')}.mp3`)
     await c.close()
   }, 40000)
 

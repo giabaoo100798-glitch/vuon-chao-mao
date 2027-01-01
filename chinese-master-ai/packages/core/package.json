@@ -1,2 +1,2 @@
-{ "name": "@cma/core", "version": "1.0.0", "private": true, "type": "module",
+{ "name": "@cma/core", "version": "1.0.1", "private": true, "type": "module",
   "exports": { ".": "./src/index.ts" }, "dependencies": { "ts-fsrs": "^6.0.1" } }

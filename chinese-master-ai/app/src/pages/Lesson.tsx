@@ -3,7 +3,7 @@ import { BookText, Check, ChevronRight, ClipboardCheck, GraduationCap, MessagesS
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { play, stopAudio } from '../lib/audio.ts'
-import { findLesson, getWords } from '../lib/content.ts'
+import { findLesson, getStrokes, getWords } from '../lib/content.ts'
 import { addWord, cardOf, lessonOf, setSettings, touchLesson, useSettings, useStore } from '../lib/store.ts'
 import { Loading, Page, Pinyin, Say, SaySyllable, SentenceView, sentenceSound, Tian, toast, useLoad, WordBody, wordSound } from '../ui/kit.tsx'
 import { SpeakPad } from '../ui/SpeakPad.tsx'
@@ -116,6 +116,8 @@ function Writing({ words }: { words: Word[] }) {
   const chars = [...new Set(words.flatMap((w) => [...w.h]))].filter((c) => /\p{Script=Han}/u.test(c))
   const [c, setC] = useState(chars[0]!)
   const [ok, setOk] = useState<Set<string>>(new Set())
+  // Tải sẵn nét của cả bài để đổi chữ là hiện ngay.
+  useEffect(() => { for (const x of chars) void getStrokes(x).catch(() => {}) }, [chars.join('')]) // eslint-disable-line react-hooks/exhaustive-deps
   const w = words.find((x) => x.h.includes(c))!
   return (
     <>

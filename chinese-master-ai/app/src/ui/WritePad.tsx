@@ -1,4 +1,4 @@
-import { checkWriting, type Pt, type WritingReport } from '@cma/core'
+import { checkWriting, resamplePath, type Pt, type WritingReport } from '@cma/core'
 import HanziWriter from 'hanzi-writer'
 import { Eraser, Play, Undo2 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
@@ -13,13 +13,13 @@ type Mode = 'xem' | 'tap' | 'tu-viet'
 export function WritePad({ c, onScore }: { c: string; onScore?: (score: number) => void }) {
   const { data, error, retry } = useLoad(() => getStrokes(c), [c])
   const [mode, setMode] = useState<Mode>('xem')
-  if (!data) return <Loading error={error} retry={retry} />
+  if (error) return <Loading error={error} retry={retry} />
   return (
     <div className="stack">
       <div className="chips" role="group" aria-label="Chế độ viết">
         {([['xem', 'Xem nét'], ['tap', 'Viết theo mẫu'], ['tu-viet', 'Tự viết']] as const).map(([k, t]) => <button key={k} className="chip" aria-pressed={mode === k} onClick={() => setMode(k)}>{t}</button>)}
       </div>
-      {mode === 'tu-viet' ? <FreeWrite key={c} c={c} data={data} {...(onScore ? { onScore } : {})} /> : <Guided key={c + mode} c={c} data={data} quiz={mode === 'tap'} {...(onScore ? { onScore } : {})} />}
+      {!data ? <div className="padwait" aria-busy="true" /> : mode === 'tu-viet' ? <FreeWrite key={c} c={c} data={data} {...(onScore ? { onScore } : {})} /> : <Guided key={c + mode} c={c} data={data} quiz={mode === 'tap'} {...(onScore ? { onScore } : {})} />}
     </div>
   )
 }
@@ -32,19 +32,72 @@ const Grid = () => (
   </g>
 )
 
+/**
+ * Nhận nét vẽ bằng ngón tay, bút hoặc chuột trên toàn khung.
+ * Mực được vẽ thẳng vào DOM theo từng khung hình, không qua React, để bám sát đầu ngón tay.
+ * Chỉ theo một ngón: lòng bàn tay hay ngón thứ hai chạm vào không làm gãy nét.
+ */
+function useInk(active: boolean, onStroke: (s: Pt[]) => void) {
+  const svg = useRef<SVGSVGElement>(null)
+  const line = useRef<SVGPolylineElement>(null)
+  const cur = useRef<{ id: number; pts: Pt[]; box: DOMRect; frame: number } | null>(null)
+  const paint = () => { const c = cur.current; if (c) { c.frame = 0; line.current?.setAttribute('points', c.pts.map((p) => p.join(',')).join(' ')) } }
+  const add = (e: { clientX: number; clientY: number }) => {
+    const c = cur.current!
+    c.pts.push([((e.clientX - c.box.left) / c.box.width) * SIZE, ((e.clientY - c.box.top) / c.box.height) * SIZE])
+  }
+  const end = (e: React.PointerEvent) => {
+    const c = cur.current
+    if (!c || c.id !== e.pointerId) return
+    cancelAnimationFrame(c.frame)
+    cur.current = null
+    line.current?.setAttribute('points', '')
+    onStroke(c.pts)
+  }
+  useEffect(() => () => { if (cur.current) cancelAnimationFrame(cur.current.frame) }, [])
+  const on = {
+    onPointerDown: (e: React.PointerEvent<SVGSVGElement>) => {
+      if (!active || cur.current || e.button > 0) return
+      e.currentTarget.setPointerCapture(e.pointerId)
+      cur.current = { id: e.pointerId, pts: [], box: e.currentTarget.getBoundingClientRect(), frame: 0 }
+      add(e)
+      paint()
+    },
+    onPointerMove: (e: React.PointerEvent) => {
+      const c = cur.current
+      if (!c || c.id !== e.pointerId) return
+      const all = e.nativeEvent.getCoalescedEvents?.() ?? []
+      for (const x of all.length ? all : [e]) add(x)
+      c.frame ||= requestAnimationFrame(paint)
+    },
+    onPointerUp: end, onPointerCancel: end, onLostPointerCapture: end,
+  }
+  return { svg, on, ink: <polyline ref={line} className="ink" /> }
+}
+
 function Guided({ c, data, quiz, onScore }: { c: string; data: StrokeData; quiz: boolean; onScore?: (s: number) => void }) {
-  const box = useRef<SVGSVGElement>(null)
   const w = useRef<HanziWriter | null>(null)
   const [step, setStep] = useState(quiz ? 0 : data.strokes.length)
   const [msg, setMsg] = useState<string | null>(null)
   const [run, setRun] = useState(0)
+  const { svg, on, ink } = useInk(quiz && step < data.strokes.length, (pts) => {
+    // hanzi-writer chỉ chấm nét; phần nhận cảm ứng của nó bỏ sót chỗ trống nên không dùng.
+    const q = w.current?._quiz
+    if (!q) return
+    const size = Math.hypot(...[0, 1].map((k) => Math.max(...pts.map((p) => p[k]!)) - Math.min(...pts.map((p) => p[k]!))))
+    if (size < 6) { setMsg('Đặt ngón tay ở đầu nét rồi kéo theo nét, đừng chỉ chạm.'); return }
+    const [first, ...rest] = resamplePath(pts, 24).map(([x, y]) => ({ x, y }))
+    void q.startUserStroke(first!)
+    for (const p of rest) void q.continueUserStroke(p)
+    void q.endUserStroke()
+  })
   useEffect(() => {
-    const host = box.current!.querySelector('g.writer')! as SVGGElement
+    const host = svg.current!.querySelector('g.writer')! as SVGGElement
     host.replaceChildren()
     const hw = HanziWriter.create(host as unknown as HTMLElement, c, {
       width: SIZE, height: SIZE, padding: 14, showOutline: true, showCharacter: false,
       strokeColor: token('--ink'), radicalColor: token('--jade'), outlineColor: token('--line'), drawingColor: token('--ink'), highlightColor: token('--jade'),
-      drawingWidth: 22, strokeAnimationSpeed: 1.1, delayBetweenStrokes: 220, showHintAfterMisses: 2, charDataLoader: () => data as never,
+      drawingWidth: 22, strokeAnimationSpeed: 1.1, delayBetweenStrokes: 220, showHintAfterMisses: 2, leniency: 1.2, drawingFadeDuration: 180, strokeFadeDuration: 180, charDataLoader: () => data as never,
     })
     w.current = hw
     let live = true
@@ -65,7 +118,7 @@ function Guided({ c, data, quiz, onScore }: { c: string; data: StrokeData; quiz:
         },
       })
     } else void hw.animateCharacter()
-    return () => { live = false; hw.cancelQuiz(); host.replaceChildren() }
+    return () => { live = false; hw.cancelQuiz(); void hw.pauseAnimation(); host.replaceChildren() }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [c, quiz, run])
 
@@ -78,13 +131,14 @@ function Guided({ c, data, quiz, onScore }: { c: string; data: StrokeData; quiz:
   }
   return (
     <div className="stack">
-      <svg ref={box} viewBox={`0 0 ${SIZE} ${SIZE}`} style={{ width: '100%', maxWidth: 340, margin: '0 auto', background: 'var(--surface)', touchAction: 'none', borderRadius: 4 }} role="img" aria-label={`Chữ ${c}, ${data.strokes.length} nét`}>
+      <svg ref={svg} {...(quiz ? on : {})} className="pad" viewBox={`0 0 ${SIZE} ${SIZE}`} data-testid="guided" style={{ touchAction: quiz ? 'none' : undefined }} role="img" aria-label={`Chữ ${c}, ${data.strokes.length} nét`}>
         <Grid />
         {!quiz && step < data.strokes.length && <g transform={`translate(14 ${SIZE - 14 - ((SIZE - 28) * 124) / 1024}) scale(${(SIZE - 28) / 1024} ${-(SIZE - 28) / 1024})`}>{data.strokes.slice(0, step - 1).map((d, i) => <path key={i} d={d} fill="var(--ink)" />)}</g>}
         <g className="writer" />
+        {ink}
       </svg>
       {quiz ? (
-        <div className="row between"><p aria-live="polite">{msg}</p><button className="btn soft sm" onClick={() => { setStep(0); setRun(run + 1) }}>Viết lại</button></div>
+        <div className="row between"><p aria-live="polite">{msg}</p><button className="btn soft sm" style={{ whiteSpace: 'nowrap' }} onClick={() => { setStep(0); setRun(run + 1) }}>Viết lại</button></div>
       ) : (
         <>
           <div className="row" style={{ justifyContent: 'center' }}><button className="btn soft sm" onClick={() => { setStep(data.strokes.length); setRun(run + 1) }}><Play size={17} />Xem cả chữ</button></div>
@@ -104,17 +158,7 @@ function Guided({ c, data, quiz, onScore }: { c: string; data: StrokeData; quiz:
 function FreeWrite({ c, data, onScore }: { c: string; data: StrokeData; onScore?: (s: number) => void }) {
   const [strokes, setStrokes] = useState<Pt[][]>([])
   const [r, setR] = useState<WritingReport | null>(null)
-  const live = useRef<Pt[] | null>(null)
-  const svg = useRef<SVGSVGElement>(null)
-  const line = useRef<SVGPolylineElement>(null)
-  const at = (e: React.PointerEvent): Pt => { const b = svg.current!.getBoundingClientRect(); return [((e.clientX - b.left) / b.width) * SIZE, ((e.clientY - b.top) / b.height) * SIZE] }
-  const draw = () => line.current?.setAttribute('points', (live.current ?? []).map((p) => p.join(',')).join(' '))
-  const end = () => {
-    const s = live.current
-    live.current = null
-    draw()
-    if (s && s.length) setStrokes((x) => [...x, s])
-  }
+  const { svg, on, ink } = useInk(!r, (p) => setStrokes((x) => [...x, p]))
   const check = () => {
     const x = checkWriting(strokes, data.medians as Pt[][])
     setR(x)
@@ -128,13 +172,11 @@ function FreeWrite({ c, data, onScore }: { c: string; data: StrokeData; onScore?
   return (
     <div className="stack">
       <p className="muted small">Viết chữ <span className="zh">{c}</span> từ trí nhớ, không có mẫu. Xong bấm Kiểm tra.</p>
-      <svg ref={svg} viewBox={`0 0 ${SIZE} ${SIZE}`} style={{ width: '100%', maxWidth: 340, margin: '0 auto', background: 'var(--surface)', touchAction: 'none', borderRadius: 4, cursor: 'crosshair' }} aria-label="Khung viết chữ" data-testid="free-write"
-        onPointerDown={(e) => { if (r || live.current) return; e.currentTarget.setPointerCapture(e.pointerId); live.current = [at(e)] }}
-        onPointerMove={(e) => { if (!live.current) return; live.current.push(at(e)); draw() }} onPointerUp={end} onPointerCancel={end}>
+      <svg ref={svg} {...on} className="pad" viewBox={`0 0 ${SIZE} ${SIZE}`} style={{ touchAction: 'none', cursor: 'crosshair' }} aria-label="Khung viết chữ" data-testid="free-write">
         <Grid />
         {r && <g transform={`translate(14 ${SIZE - 14 - ((SIZE - 28) * 124) / 1024}) scale(${(SIZE - 28) / 1024} ${-(SIZE - 28) / 1024})`}>{data.strokes.map((d, i) => <path key={i} d={d} fill="var(--jade)" opacity=".2" />)}</g>}
         {strokes.map((s, i) => <polyline key={i} points={(s.length > 1 ? s : [s[0]!, [s[0]![0] + 1, s[0]![1] + 1]]).map((p) => p!.join(',')).join(' ')} fill="none" stroke={r && bad.has(i) ? 'var(--red)' : 'var(--ink)'} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />)}
-        <polyline ref={line} fill="none" stroke="var(--ink)" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+        {ink}
       </svg>
       <div className="row" style={{ justifyContent: 'center' }}>
         {r ? <button className="btn soft" onClick={reset}>Viết lại</button> : <>

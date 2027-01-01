@@ -1,6 +1,6 @@
 {
   "name": "@cma/app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -23,7 +23,7 @@
     "@capacitor/status-bar": "^9.0.4",
     "@cma/core": "*",
     "@fontsource/be-vietnam-pro": "^6.0.2",
-    "hanzi-writer": "^3.7.3",
+    "hanzi-writer": "3.7.3",
     "idb": "^8.0.4",
     "lucide-react": "^1.98.0",
     "react": "^19.3.1",

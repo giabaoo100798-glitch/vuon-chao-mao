@@ -159,6 +159,13 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: .85; }
 .composer { display: flex; gap: 8px; align-items: flex-end; }
 .composer textarea { min-height: 50px; max-height: 140px; resize: none; }
 
+/* Khung viết */
+.pad { width: 100%; max-width: 340px; margin: 0 auto; background: var(--surface); border-radius: 4px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.pad .writer { pointer-events: none; }
+.pad .ink { fill: none; stroke: var(--ink); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+/* Giữ chỗ khung viết trong lúc đổi chữ để trang không nhảy */
+.padwait { width: 100%; max-width: 340px; aspect-ratio: 1; margin: 0 auto 128px; background: var(--surface); border-radius: 4px; }
+
 /* Phòng nói chuyện */
 .face { border-radius: 50%; display: grid; place-items: center; flex: none; color: #fff; font-family: var(--zh); font-weight: 600; line-height: 1; }
 .f-dong-da { background: #b3311b; } .f-diu-dang { background: #0b6a57; } .f-ban-than { background: #1b5fb8; } .f-quan-ly { background: #4a5560; }
