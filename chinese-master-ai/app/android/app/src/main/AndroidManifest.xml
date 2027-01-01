@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
 
     <application
         android:allowBackup="false"
@@ -43,6 +43,8 @@
     <!-- Luyện nói: chỉ xin quyền khi người dùng bấm nút micro. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <!-- Nhắc học không cần đúng từng giây, nên bỏ quyền báo thức chính xác mà plugin thêm vào. -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" tools:node="remove" />
     <uses-feature android:name="android.hardware.microphone" android:required="false" />
 
     <!-- Giọng đọc của máy khi không có mạng. -->
